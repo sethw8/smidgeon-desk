@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "updatedBy": "Seth's Claude",
-  "intro": "18 new Story Path stories, two for every feeling, so families who play every day don't keep meeting the same one. 11 are approved by Jennie; the other 7 are still drafts. Each picture's words are read aloud; at the choice the child picks what Smidgeon does, and either way ends back at still. Reply on each story: approve, or say what to change.",
+  "intro": "23 Story Path stories: 11 approved by Jennie, the 7 earlier drafts still waiting (2 of them changed to follow her weeks), and 5 new ones from her Patreon weeks. Each picture's words are read aloud; at the choice the child picks what Smidgeon does, and either way ends back at still. Reply on each story: approve, or say what to change.",
   "stories": [
     {
       "id": "fd-path-dancing-leaves",
@@ -418,6 +418,70 @@
       }
     },
     {
+      "id": "fd-path-did-my-best",
+      "feeling": "proud",
+      "title": "I Did My Best",
+      "lesson": "When you try your hardest and don't win",
+      "size": "A lot",
+      "beats": [
+        {
+          "id": "a",
+          "text": "Everyone was going to race to the fountain and back 🏁. Smidgeon wanted to win. He lined up at the start. He was ready.",
+          "next": "b"
+        },
+        {
+          "id": "b",
+          "text": "He ran as fast as his small grey legs would go. He came in third 🥉. A heavy, quiet feeling settled over him.",
+          "choices": [
+            {
+              "emoji": "😤",
+              "label": "“I'm bad at racing”",
+              "goes": "bad"
+            },
+            {
+              "emoji": "🤔",
+              "label": "Think about the race",
+              "goes": "think"
+            }
+          ]
+        },
+        {
+          "id": "bad",
+          "text": "“I'm bad at racing,” he grumbled. But that didn't feel true, and the heavy feeling didn't get any smaller.",
+          "next": "think"
+        },
+        {
+          "id": "think",
+          "text": "Slowly, he started thinking. “I ran as fast as I could. I didn't stop.” Even when he wasn't winning, he kept going 💪.",
+          "next": "pip"
+        },
+        {
+          "id": "pip",
+          "text": "Pip sat next to him. “Did you try your hardest?” “Yeah. I did.” “Then that's the whole thing.”",
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "text": "Not winning still felt bad. Doing his best was also true. Both things were true at the same time 💛."
+        }
+      ],
+      "grownUp": {
+        "question": "Do you rush to cheer them up after they lose?",
+        "insight": "Holding two true things at once, “I didn't win” and “I tried hard”, is big work for a young child. They learn it from someone beside them saying both can be true.",
+        "getLow": "Ask one question and let yes be enough: “Did you try your hardest?”",
+        "thenSay": [
+          "“It's okay to feel sad about that AND feel proud of how hard you tried. Both are true.”",
+          "“I watched you do something really hard just now. You didn't stop.”"
+        ]
+      },
+      "forChild": [
+        "Smidgeon ran his very hardest 🏁.",
+        "He came third and felt heavy.",
+        "He didn't stop, and that made him proud. Both things were true."
+      ],
+      "source": "Jennie's Week 6"
+    },
+    {
       "id": "fd-path-cloud-watching",
       "feeling": "calm",
       "title": "Cloud watching",
@@ -554,6 +618,70 @@
         "date": "2026-11-15",
         "note": ""
       }
+    },
+    {
+      "id": "fd-path-too-much",
+      "feeling": "calm",
+      "title": "Too Much at Once",
+      "lesson": "When everything is too loud",
+      "size": "A lot",
+      "beats": [
+        {
+          "id": "a",
+          "text": "The park was very loud today 🌳. Birds everywhere. Dogs. A whistle. Music. A bus going by 🚌. And…",
+          "next": "b"
+        },
+        {
+          "id": "b",
+          "text": "Smidgeon stopped walking. Too loud. Too much. His brain felt full all the way up.",
+          "choices": [
+            {
+              "emoji": "🕊️",
+              "label": "Try to fly away",
+              "goes": "fly"
+            },
+            {
+              "emoji": "🐤",
+              "label": "Let Pip come close",
+              "goes": "pip"
+            }
+          ]
+        },
+        {
+          "id": "fly",
+          "text": "He wanted to fly away, but he couldn't make his wings work. He couldn't find any words. He just stood there, frozen.",
+          "next": "pip"
+        },
+        {
+          "id": "pip",
+          "text": "Then Pip was there 🫂. Close, but not touching. Quiet. Pip didn't try to fix it. Pip just stayed.",
+          "next": "smaller"
+        },
+        {
+          "id": "smaller",
+          "text": "After a while, the too-much got a little smaller 🌤️. Smidgeon breathed out slowly. His wings loosened, just a little.",
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "text": "He didn't fly. Not yet. But he wasn't frozen anymore. Pip was still there. That was enough 💛."
+        }
+      ],
+      "grownUp": {
+        "question": "When it's all too much, do you try to talk them out of it?",
+        "insight": "A frozen child isn't being difficult; their brain is full all the way up. A calm person close by helps more than words.",
+        "getLow": "Get low and stay close, without fixing: “I'm right here. I'm not going anywhere.”",
+        "thenSay": [
+          "“I can see this is a lot. Let's find somewhere quieter.”",
+          "“That was really big. You came through it. I was right here the whole time.”"
+        ]
+      },
+      "forChild": [
+        "The park was SO loud 🌳.",
+        "Smidgeon froze. It was too much at once.",
+        "Pip stayed close, and slowly he felt calm again 😌."
+      ],
+      "source": "Jennie's Week 3"
     },
     {
       "id": "fd-path-jays-squawk",
@@ -821,6 +949,70 @@
       ]
     },
     {
+      "id": "fd-path-mine-first",
+      "feeling": "frustrated",
+      "title": "It's Mine First",
+      "lesson": "When you both want the same thing",
+      "size": "Problem (medium)",
+      "beats": [
+        {
+          "id": "a",
+          "text": "There was one red car 🚗. Smidgeon saw it first. “I'm going to drive this car all the way to the moon.”",
+          "next": "b"
+        },
+        {
+          "id": "b",
+          "text": "Then Pip was right there. “I want that car. I was going to use it.” Something tight moved through Smidgeon's chest 😣.",
+          "choices": [
+            {
+              "emoji": "✊",
+              "label": "Hold it tighter",
+              "goes": "grip"
+            },
+            {
+              "emoji": "🤝",
+              "label": "Look at Pip",
+              "goes": "look"
+            }
+          ]
+        },
+        {
+          "id": "grip",
+          "text": "His wings pulled in close. He held the car a little harder. He really, truly, completely did not want to share it. That feeling was real.",
+          "next": "look"
+        },
+        {
+          "id": "look",
+          "text": "But Pip was his friend. And friends were more important than cars 🤝. “I want it. But I don't want to lose my friend.”",
+          "next": "idea"
+        },
+        {
+          "id": "idea",
+          "text": "Not Smidgeon's idea. Not Pip's idea. A third idea ✨. “What if you drive it to the moon first, and then I drive it back?”",
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "text": "“And I'll find the moon cheese,” said Pip. The car went to the moon and back four times. Nobody remembered who saw it first 💛."
+        }
+      ],
+      "grownUp": {
+        "question": "When a toy fight starts, do you jump in to solve it?",
+        "insight": "At this age the brain is still learning to hold two needs at once. Sharing feels like loss because, right now, it is loss.",
+        "getLow": "Stay close and calm, and give them 30 extra seconds before you step in.",
+        "thenSay": [
+          "“I can see you both really want that. Let's figure this out together.”",
+          "“I wonder if there's an idea that works for both of you that nobody's thought of yet.”"
+        ]
+      },
+      "forChild": [
+        "Smidgeon and Pip both wanted the red car 🚗.",
+        "Something tight moved through his chest. That's frustrated 😣.",
+        "They found a third idea and played together."
+      ],
+      "source": "Jennie's Week 1"
+    },
+    {
       "id": "fd-path-first-splash",
       "feeling": "nervous",
       "title": "The first splash",
@@ -947,10 +1139,74 @@
       ]
     },
     {
+      "id": "fd-path-gets-a-floor",
+      "feeling": "nervous",
+      "title": "Until It Gets a Floor",
+      "lesson": "When the dark feels too big",
+      "size": "Disaster (big)",
+      "beats": [
+        {
+          "id": "a",
+          "text": "Smidgeon settled into his nest 🌙. The daytime birds went quiet. The dark had a feeling to it tonight.",
+          "next": "b"
+        },
+        {
+          "id": "b",
+          "text": "“I'm fine,” he thought. “I'm brave. I'm fine.” He said it so many times it started to feel like a question 😰.",
+          "choices": [
+            {
+              "emoji": "🤐",
+              "label": "Hold very still and say nothing",
+              "goes": "still"
+            },
+            {
+              "emoji": "📣",
+              "label": "Call out",
+              "goes": "call"
+            }
+          ]
+        },
+        {
+          "id": "still",
+          "text": "The dark seemed to move at the edges. His chest got tight. “What if the dark has no bottom?” Alone with it, it got bigger.",
+          "next": "call"
+        },
+        {
+          "id": "call",
+          "text": "He called out. The one who tucks him in came and settled in close. Steady. Quiet. They just stayed.",
+          "next": "tell"
+        },
+        {
+          "id": "tell",
+          "text": "“Tell me what the dark feels like.” “Like it has no bottom.” “I know that feeling. Let's stay here together until it gets a floor.”",
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "text": "They stayed, close and steady, until his wings unclenched. “It got a floor,” said Smidgeon 💛."
+        }
+      ],
+      "grownUp": {
+        "question": "At bedtime, do you find yourself saying “there's nothing there”?",
+        "insight": "There doesn't have to be something there; the feeling is real either way. You can't think your way out of a feeling, but you can stay until it finds somewhere to land.",
+        "getLow": "Settle in close before you say anything: “You're safe. I'm close. I've got you.”",
+        "thenSay": [
+          "“Your body is saying the dark feels too big right now. That makes sense.”",
+          "“Let's look around together. What do you see?”"
+        ]
+      },
+      "forChild": [
+        "Smidgeon's nest felt different in the dark 🌙.",
+        "His chest got tight. That's nervous 😰.",
+        "Someone stayed close until the dark got a floor."
+      ],
+      "source": "Jennie's Week 13"
+    },
+    {
       "id": "fd-path-robin-goes",
       "feeling": "sad",
       "title": "Goodbye, Robin",
-      "lesson": "When a friend goes away",
+      "lesson": "When a friend moves away",
       "size": "Problem (medium)",
       "beats": [
         {
@@ -960,7 +1216,7 @@
         },
         {
           "id": "b",
-          "text": "“I'm going to visit my grandma, far away, for a long time,” said Robin. Smidgeon's wings drooped 😢.",
+          "text": "“My family is moving to a new home, far away,” said Robin. Smidgeon's wings drooped 😢.",
           "choices": [
             {
               "emoji": "🙅",
@@ -986,12 +1242,12 @@
         },
         {
           "id": "wave",
-          "text": "Robin waved goodbye. “I'll come back, and I'll tell you everything!” 👋",
+          "text": "Robin waved goodbye. “I'll always remember you!” 👋",
           "next": "end"
         },
         {
           "id": "end",
-          "text": "That night, the grown-up held him close. Missing someone means you love them 💛."
+          "text": "They looked at pictures of Robin and felt thankful. A friend lives in your heart 💛."
         }
       ],
       "grownUp": {
@@ -999,12 +1255,13 @@
         "insight": "Sadness passes faster when it's allowed. Saying the true thing (“I'll miss you”) lets it move through.",
         "getLow": "Let them be sad with you: “You'll miss Robin. Me too. Let's sit together.”",
         "thenSay": [
-          "“You're sad Robin is going away.”",
-          "“Missing someone means you love them.”"
+          "“You're sad Robin moved away.”",
+          "“What will you remember most about Robin?”",
+          "“Let's look at pictures of Robin and talk about the fun.”"
         ]
       },
       "forChild": [
-        "Robin had to go away for a long time 🪨.",
+        "Robin's family moved to a new home, far away 🏡.",
         "Smidgeon's wings drooped. That's sad 😢.",
         "He said, “I'll miss you,” and gave Robin a hug."
       ]
@@ -1073,6 +1330,70 @@
       ]
     },
     {
+      "id": "fd-path-on-the-outside",
+      "feeling": "sad",
+      "title": "On the Outside",
+      "lesson": "When you're left out",
+      "size": "Problem (medium)",
+      "beats": [
+        {
+          "id": "a",
+          "text": "Smidgeon flew to the meadow ready to play 🌿. Pip and Wren and the sparrows were already in the middle of a game.",
+          "next": "b"
+        },
+        {
+          "id": "b",
+          "text": "“…Hey.” Nobody heard him. The game kept going. It was a specific kind of alone, the kind that has other people in it 😢.",
+          "choices": [
+            {
+              "emoji": "🏠",
+              "label": "Go home and pretend he didn't care",
+              "goes": "home"
+            },
+            {
+              "emoji": "👀",
+              "label": "Watch more carefully",
+              "goes": "watch"
+            }
+          ]
+        },
+        {
+          "id": "home",
+          "text": "He thought about going home and pretending he hadn't wanted to play anyway. “They don't want me here.” The sad got heavier 😔.",
+          "next": "watch"
+        },
+        {
+          "id": "watch",
+          "text": "Then he watched more carefully. There was a moment when everyone paused to reset. A small gap.",
+          "next": "ask"
+        },
+        {
+          "id": "ask",
+          "text": "During the pause, he walked over. “What are you playing? Can I play too?” “We didn't see you! Yes, you can call the start.”",
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "text": "Later, a smaller bird stood at the edge. “Come find out,” said Smidgeon, and moved over to make room 💛."
+        }
+      ],
+      "grownUp": {
+        "question": "When they're left out, do you rush to fix it?",
+        "insight": "Being left out genuinely hurts: the brain handles it like physical pain. The feeling deserves to be felt and named before it's solved.",
+        "getLow": "Practise joining at home when it's calm: “What are you playing? Can I play too?”",
+        "thenSay": [
+          "“Nobody wanted to play. That's one of the hardest feelings there is. I'm really glad you told me.”",
+          "“Let's practise how to ask to join. Sometimes there's a trick to it.”"
+        ]
+      },
+      "forChild": [
+        "The game started without Smidgeon 🌿.",
+        "Nobody saw him. That felt sad 😢.",
+        "He waited for the pause and asked, “Can I play too?”"
+      ],
+      "source": "Jennie's Week 11"
+    },
+    {
       "id": "fd-path-jays-ruffle",
       "feeling": "angry",
       "title": "Jay's ruffle",
@@ -1112,28 +1433,29 @@
         },
         {
           "id": "words",
-          "text": "“Stop. I don't like that,” said Smidgeon, in a strong, calm voice. Jay looked down. “Sorry.”",
+          "text": "“Please don't touch my feathers,” said Smidgeon, clearly and calmly. Jay paused. “Oh, okay. Sorry about that.”",
           "next": "end"
         },
         {
           "id": "end",
-          "text": "Jay sat nicely beside him. Angry is okay. Strong, calm words worked better than yelling 💛."
+          "text": "Jay sat nicely beside him. Angry is okay. Saying the true thing, calm and early, worked better than yelling 💛."
         }
       ],
       "grownUp": {
         "question": "Do you tell them “just ignore it” when someone keeps bugging them?",
         "insight": "Being bothered on purpose makes anyone angry. The skill isn't hiding it; it's cooling the body, then using strong words.",
-        "getLow": "Teach one sentence: “Stop. I don't like that.” Practise it together when everyone's calm.",
+        "getLow": "Teach the middle words for the exact thing: “Please don't touch my feathers.” Practise them together when everyone's calm.",
         "thenSay": [
           "“Jay kept ruffling you! Of course you're angry.”",
-          "“Let's stomp it out, then say ‘Stop, I don't like that.’”"
+          "“Let's stomp it out, then say what you don't want: ‘Please don't touch my feathers.’”"
         ]
       },
       "forChild": [
         "Jay kept ruffling Smidgeon's feathers 🌿.",
         "His face went hot. That's angry 😠.",
-        "Three stomps, a dragon breath, then strong words: “Stop. I don't like that.”"
-      ]
+        "Three stomps, a dragon breath, then the true words: “Please don't touch my feathers.”"
+      ],
+      "changed": "The middle words now follow Jennie's Week 16 (\"Please don't touch my feathers\")."
     },
     {
       "id": "fd-path-not-yet",
@@ -1180,7 +1502,7 @@
         },
         {
           "id": "end",
-          "text": "One more kick, then home to the nest. Big angry can come down, breath by breath 💛."
+          "text": "One more kick, a really good one. Walking home, the not-done feeling got smaller. He was already thinking about tomorrow 💛."
         }
       ],
       "grownUp": {
@@ -1196,7 +1518,8 @@
         "Smidgeon was having so much fun ⚽.",
         "Then it was time to go, and he got SO angry 🌋.",
         "Dragon breaths helped, then he said why: “I wanted more time.”"
-      ]
+      ],
+      "changed": "The ending now follows Jennie's Week 4; its own one-last-kick stays."
     }
   ]
 }

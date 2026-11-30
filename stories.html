@@ -137,7 +137,7 @@ function card(s) {
   while (id && byId[id] && !helpful.has(id)) { helpful.add(id); const b = byId[id]; id = b.choices ? b.choices[b.choices.length - 1].goes : b.next; }
   const label = Object.fromEntries(s.beats.flatMap(b => (b.choices || []).map(c => [c.goes, c])));
   el.innerHTML = `<div class="feel">${esc(s.feeling)} · ${esc(s.size)}</div>
-    <h2></h2><div class="detail lesson"></div>
+    <h2></h2><div class="detail lesson"></div>${s.source || s.changed ? `<div class="detail origin">${s.source ? "New · " + esc(s.source) : "Changed · " + esc(s.changed)}</div>` : ""}
     <ol class="beats">${s.beats.map(b => `<li class="${helpful.has(b.id) ? "" : "branch"}">
       ${!helpful.has(b.id) && label[b.id] ? `<span class="tag">if they pick “${esc(label[b.id].label)}”</span><br>` : ""}${esc(b.text)}
       ${b.choices ? `<div class="choices">${b.choices.map(c => `<span class="choice">${esc(c.emoji)} ${esc(c.label)}</span>`).join("")}</div>` : ""}</li>`).join("")}</ol>
