@@ -88,6 +88,7 @@ footer { color: var(--soft); font-size: 13px; }
 .feel { font: 700 12px var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
 .beats { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
 .beats li { padding-left: 2px; }
+.beat-img { display: block; width: 100%; max-width: 360px; height: auto; border-radius: 14px; margin: 2px 0 6px; }
 .beats li.branch { color: var(--soft); }
 .beats li.branch::marker { color: var(--soft); }
 .tag { font: 700 11px var(--body); background: var(--chip); border-radius: 999px; padding: 1px 8px; margin-left: 6px; color: var(--soft); white-space: nowrap; }
@@ -139,7 +140,7 @@ function card(s) {
   el.innerHTML = `<div class="feel">${esc(s.feeling)} · ${esc(s.size)}</div>
     <h2></h2><div class="detail lesson"></div>${s.source || s.changed ? `<div class="detail origin">${s.source ? "New · " + esc(s.source) : "Changed · " + esc(s.changed)}</div>` : ""}
     <ol class="beats">${s.beats.map(b => `<li class="${helpful.has(b.id) ? "" : "branch"}">
-      ${!helpful.has(b.id) && label[b.id] ? `<span class="tag">if they pick “${esc(label[b.id].label)}”</span><br>` : ""}${esc(b.text)}
+      ${b.image ? `<img class="beat-img" src="${esc(b.image)}" alt="" loading="lazy">` : ""}${!helpful.has(b.id) && label[b.id] ? `<span class="tag">if they pick “${esc(label[b.id].label)}”</span><br>` : ""}${esc(b.text)}
       ${b.choices ? `<div class="choices">${b.choices.map(c => `<span class="choice">${esc(c.emoji)} ${esc(c.label)}</span>`).join("")}</div>` : ""}</li>`).join("")}</ol>
     <details class="more"><summary>For the grown-up</summary>
       <p><b>${esc(s.grownUp.question)}</b></p><p>${esc(s.grownUp.insight)}</p><p><b>Try:</b> ${esc(s.grownUp.getLow)}</p>

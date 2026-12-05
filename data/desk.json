@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "updatedBy": "Seth's Claude",
   "app": {
     "version": "0.2.50 with the team; going to Apple for outside testers",
@@ -48,6 +48,16 @@
     }
   ],
   "tasks": [
+    {
+      "id": "letters-sounds-blocker",
+      "title": "Blocker: replace the letter and phonics sounds before we charge",
+      "for": "Both",
+      "area": "Learning games",
+      "kind": "do",
+      "order": 0,
+      "added": "2026-12-04",
+      "detail": "Priority. The sounds in the letters and phonics games need replacing before the subscription goes on sale; we won't start charging until they're done. Next step: decide who records them (Jennie, or a voice we pick) and list every sound the games use."
+    },
     {
       "id": "scr-smidgeon-lines",
       "for": "Jennie",
