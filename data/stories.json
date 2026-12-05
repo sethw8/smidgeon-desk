@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "updatedBy": "Seth's Claude",
   "intro": "23 Story Path stories: 11 approved by Jennie, the 7 earlier drafts still waiting (2 of them changed to follow her weeks), and 5 new ones from her Patreon weeks. Each picture's words are read aloud; at the choice the child picks what Smidgeon does, and either way ends back at still. Reply on each story: approve, or say what to change.",
   "stories": [
@@ -427,7 +427,8 @@
         {
           "id": "a",
           "text": "Everyone was going to race to the fountain and back 🏁. Smidgeon wanted to win. He lined up at the start. He was ready.",
-          "next": "b"
+          "next": "b",
+          "image": "img/stories/fd-path-did-my-best-a.jpg"
         },
         {
           "id": "b",
@@ -443,26 +444,31 @@
               "label": "Think about the race",
               "goes": "think"
             }
-          ]
+          ],
+          "image": "img/stories/fd-path-did-my-best-b.jpg"
         },
         {
           "id": "bad",
           "text": "“I'm bad at racing,” he grumbled. But that didn't feel true, and the heavy feeling didn't get any smaller.",
-          "next": "think"
+          "next": "think",
+          "image": "img/stories/fd-path-did-my-best-bad.jpg"
         },
         {
           "id": "think",
           "text": "Slowly, he started thinking. “I ran as fast as I could. I didn't stop.” Even when he wasn't winning, he kept going 💪.",
-          "next": "pip"
+          "next": "pip",
+          "image": "img/stories/fd-path-did-my-best-think.jpg"
         },
         {
           "id": "pip",
           "text": "Pip sat next to him. “Did you try your hardest?” “Yeah. I did.” “Then that's the whole thing.”",
-          "next": "end"
+          "next": "end",
+          "image": "img/stories/fd-path-did-my-best-pip.jpg"
         },
         {
           "id": "end",
-          "text": "Not winning still felt bad. Doing his best was also true. Both things were true at the same time 💛."
+          "text": "Not winning still felt bad. Doing his best was also true. Both things were true at the same time 💛.",
+          "image": "img/stories/fd-path-did-my-best-end.jpg"
         }
       ],
       "grownUp": {
@@ -629,7 +635,8 @@
         {
           "id": "a",
           "text": "The park was very loud today 🌳. Birds everywhere. Dogs. A whistle. Music. A bus going by 🚌. And…",
-          "next": "b"
+          "next": "b",
+          "image": "img/stories/fd-path-too-much-a.jpg"
         },
         {
           "id": "b",
@@ -645,26 +652,31 @@
               "label": "Let Pip come close",
               "goes": "pip"
             }
-          ]
+          ],
+          "image": "img/stories/fd-path-too-much-b.jpg"
         },
         {
           "id": "fly",
           "text": "He wanted to fly away, but he couldn't make his wings work. He couldn't find any words. He just stood there, frozen.",
-          "next": "pip"
+          "next": "pip",
+          "image": "img/stories/fd-path-too-much-fly.jpg"
         },
         {
           "id": "pip",
           "text": "Then Pip was there 🫂. Close, but not touching. Quiet. Pip didn't try to fix it. Pip just stayed.",
-          "next": "smaller"
+          "next": "smaller",
+          "image": "img/stories/fd-path-too-much-pip.jpg"
         },
         {
           "id": "smaller",
           "text": "After a while, the too-much got a little smaller 🌤️. Smidgeon breathed out slowly. His wings loosened, just a little.",
-          "next": "end"
+          "next": "end",
+          "image": "img/stories/fd-path-too-much-smaller.jpg"
         },
         {
           "id": "end",
-          "text": "He didn't fly. Not yet. But he wasn't frozen anymore. Pip was still there. That was enough 💛."
+          "text": "He didn't fly. Not yet. But he wasn't frozen anymore. Pip was still there. That was enough 💛.",
+          "image": "img/stories/fd-path-too-much-end.jpg"
         }
       ],
       "grownUp": {
@@ -958,7 +970,8 @@
         {
           "id": "a",
           "text": "There was one red car 🚗. Smidgeon saw it first. “I'm going to drive this car all the way to the moon.”",
-          "next": "b"
+          "next": "b",
+          "image": "img/stories/fd-path-mine-first-a.jpg"
         },
         {
           "id": "b",
@@ -974,26 +987,31 @@
               "label": "Look at Pip",
               "goes": "look"
             }
-          ]
+          ],
+          "image": "img/stories/fd-path-mine-first-b.jpg"
         },
         {
           "id": "grip",
           "text": "His wings pulled in close. He held the car a little harder. He really, truly, completely did not want to share it. That feeling was real.",
-          "next": "look"
+          "next": "look",
+          "image": "img/stories/fd-path-mine-first-grip.jpg"
         },
         {
           "id": "look",
           "text": "But Pip was his friend. And friends were more important than cars 🤝. “I want it. But I don't want to lose my friend.”",
-          "next": "idea"
+          "next": "idea",
+          "image": "img/stories/fd-path-mine-first-look.jpg"
         },
         {
           "id": "idea",
           "text": "Not Smidgeon's idea. Not Pip's idea. A third idea ✨. “What if you drive it to the moon first, and then I drive it back?”",
-          "next": "end"
+          "next": "end",
+          "image": "img/stories/fd-path-mine-first-idea.jpg"
         },
         {
           "id": "end",
-          "text": "“And I'll find the moon cheese,” said Pip. The car went to the moon and back four times. Nobody remembered who saw it first 💛."
+          "text": "“And I'll find the moon cheese,” said Pip. The car went to the moon and back four times. Nobody remembered who saw it first 💛.",
+          "image": "img/stories/fd-path-mine-first-end.jpg"
         }
       ],
       "grownUp": {
@@ -1148,7 +1166,8 @@
         {
           "id": "a",
           "text": "Smidgeon settled into his nest 🌙. The daytime birds went quiet. The dark had a feeling to it tonight.",
-          "next": "b"
+          "next": "b",
+          "image": "img/stories/fd-path-gets-a-floor-a.jpg"
         },
         {
           "id": "b",
@@ -1164,26 +1183,31 @@
               "label": "Call out",
               "goes": "call"
             }
-          ]
+          ],
+          "image": "img/stories/fd-path-gets-a-floor-b.jpg"
         },
         {
           "id": "still",
           "text": "The dark seemed to move at the edges. His chest got tight. “What if the dark has no bottom?” Alone with it, it got bigger.",
-          "next": "call"
+          "next": "call",
+          "image": "img/stories/fd-path-gets-a-floor-still.jpg"
         },
         {
           "id": "call",
           "text": "He called out. The one who tucks him in came and settled in close. Steady. Quiet. They just stayed.",
-          "next": "tell"
+          "next": "tell",
+          "image": "img/stories/fd-path-gets-a-floor-call.jpg"
         },
         {
           "id": "tell",
           "text": "“Tell me what the dark feels like.” “Like it has no bottom.” “I know that feeling. Let's stay here together until it gets a floor.”",
-          "next": "end"
+          "next": "end",
+          "image": "img/stories/fd-path-gets-a-floor-tell.jpg"
         },
         {
           "id": "end",
-          "text": "They stayed, close and steady, until his wings unclenched. “It got a floor,” said Smidgeon 💛."
+          "text": "They stayed, close and steady, until his wings unclenched. “It got a floor,” said Smidgeon 💛.",
+          "image": "img/stories/fd-path-gets-a-floor-end.jpg"
         }
       ],
       "grownUp": {
@@ -1339,7 +1363,8 @@
         {
           "id": "a",
           "text": "Smidgeon flew to the meadow ready to play 🌿. Pip and Wren and the sparrows were already in the middle of a game.",
-          "next": "b"
+          "next": "b",
+          "image": "img/stories/fd-path-on-the-outside-a.jpg"
         },
         {
           "id": "b",
@@ -1355,26 +1380,31 @@
               "label": "Watch more carefully",
               "goes": "watch"
             }
-          ]
+          ],
+          "image": "img/stories/fd-path-on-the-outside-b.jpg"
         },
         {
           "id": "home",
           "text": "He thought about going home and pretending he hadn't wanted to play anyway. “They don't want me here.” The sad got heavier 😔.",
-          "next": "watch"
+          "next": "watch",
+          "image": "img/stories/fd-path-on-the-outside-home.jpg"
         },
         {
           "id": "watch",
           "text": "Then he watched more carefully. There was a moment when everyone paused to reset. A small gap.",
-          "next": "ask"
+          "next": "ask",
+          "image": "img/stories/fd-path-on-the-outside-watch.jpg"
         },
         {
           "id": "ask",
           "text": "During the pause, he walked over. “What are you playing? Can I play too?” “We didn't see you! Yes, you can call the start.”",
-          "next": "end"
+          "next": "end",
+          "image": "img/stories/fd-path-on-the-outside-ask.jpg"
         },
         {
           "id": "end",
-          "text": "Later, a smaller bird stood at the edge. “Come find out,” said Smidgeon, and moved over to make room 💛."
+          "text": "Later, a smaller bird stood at the edge. “Come find out,” said Smidgeon, and moved over to make room 💛.",
+          "image": "img/stories/fd-path-on-the-outside-end.jpg"
         }
       ],
       "grownUp": {

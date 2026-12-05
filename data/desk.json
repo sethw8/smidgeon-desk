@@ -50,13 +50,13 @@
   "tasks": [
     {
       "id": "letters-sounds-blocker",
-      "title": "Blocker: replace all the app's sounds before we charge",
+      "title": "Launch blocker: replace every letter and phonics sound",
       "for": "Both",
       "area": "Learning games",
       "kind": "do",
       "order": 0,
       "added": "2026-12-04",
-      "detail": "Priority. All the sounds in the app need replacing before the subscription goes on sale, not just the letters and phonics games: sound effects, music and game sounds too. We won't start charging until they're done. Next step: list every sound the app plays, then decide who makes or records each kind."
+      "detail": "Priority, and a launch blocker. The letter and phonics sounds in the learning games are inaccurate, and wrong sounds would undermine trust in the app's teaching. They all need replacing before the subscription goes on sale; the rest of the app's sounds can stay. That's about 140 clips: the 26 letter sounds, the 26 'meet the letter' and 26 letter-word lines, 56 blending words (at, bed, box…) and a handful of game prompts. Next step: decide who records them (Jennie, or a voice we choose), with each sound checked by an educator."
     },
     {
       "id": "scr-smidgeon-lines",
@@ -1496,7 +1496,7 @@
       "status": "open",
       "added": "2026-11-30",
       "title": "Five new Story Paths from your Patreon weeks, and two edits",
-      "detail": "We turned five of your Patreon weeks into Story Paths, keeping your words, characters and endings, cut to Story Path length. The choice in each one and a few joining words are ours. Read each on the stories page and approve, or say what to change.\n\nProposed steam levels (change any):\n• It's Mine First (Week 1), frustrated: Problem\n• Too Much at Once (Week 3), calm: Problem (\"A lot\")\n• I Did My Best (Week 6), proud: Problem (\"A lot\")\n• On the Outside (Week 11), sad: Problem\n• Until It Gets a Floor (Week 13), nervous: Disaster\n\nThe grown-up notes come from each week's \"Phrases that actually work\".\n\nTwo earlier stories changed: Jay's ruffle now uses your Week 16 middle words (\"Please don't touch my feathers\"), and Not time to go! ends with your Week 4 ending (the not-done feeling gets smaller; he's already thinking about tomorrow), keeping its one last kick.\n\nOne question: Pip is \"she\" in your weeks but \"he\" everywhere in the app so far. Which should Pip be? The new stories avoid the word until you say.\n\nPictures are placeholders from the kit for now (a ball stands in for the red car) and will be drawn later. All words are drafts.",
+      "detail": "We turned five of your Patreon weeks into Story Paths, keeping your words, characters and endings, cut to Story Path length. The choice in each one and a few joining words are ours. Read each on the stories page and approve, or say what to change.\n\nProposed steam levels (change any):\n• It's Mine First (Week 1), frustrated: Problem\n• Too Much at Once (Week 3), calm: Problem (\"A lot\")\n• I Did My Best (Week 6), proud: Problem (\"A lot\")\n• On the Outside (Week 11), sad: Problem\n• Until It Gets a Floor (Week 13), nervous: Disaster\n\nThe grown-up notes come from each week's \"Phrases that actually work\".\n\nTwo earlier stories changed: Jay's ruffle now uses your Week 16 middle words (\"Please don't touch my feathers\"), and Not time to go! ends with your Week 4 ending (the not-done feeling gets smaller; he's already thinking about tomorrow), keeping its one last kick.\n\nOne question: Pip is \"she\" in your weeks but \"he\" everywhere in the app so far. Which should Pip be? The new stories avoid the word until you say.\n\nThe new pictures are drawn now (the red car, the dog and the little finch among them) and show with each beat's words on the stories page. Flag any picture that doesn't fit. All words are drafts.",
       "link": "https://sethw8.github.io/smidgeon-desk/stories.html"
     }
   ],
