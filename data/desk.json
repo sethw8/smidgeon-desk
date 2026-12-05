@@ -50,13 +50,13 @@
   "tasks": [
     {
       "id": "letters-sounds-blocker",
-      "title": "Blocker: replace the letter and phonics sounds before we charge",
+      "title": "Blocker: replace all the app's sounds before we charge",
       "for": "Both",
       "area": "Learning games",
       "kind": "do",
       "order": 0,
       "added": "2026-12-04",
-      "detail": "Priority. The sounds in the letters and phonics games need replacing before the subscription goes on sale; we won't start charging until they're done. Next step: decide who records them (Jennie, or a voice we pick) and list every sound the games use."
+      "detail": "Priority. All the sounds in the app need replacing before the subscription goes on sale, not just the letters and phonics games: sound effects, music and game sounds too. We won't start charging until they're done. Next step: list every sound the app plays, then decide who makes or records each kind."
     },
     {
       "id": "scr-smidgeon-lines",
