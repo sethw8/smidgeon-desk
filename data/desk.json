@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "updatedBy": "Seth's Claude",
   "app": {
-    "version": "0.2.50 with the team; going to Apple for outside testers",
+    "version": "0.2.51 with the team; going to Apple for outside testers",
     "summary": "Smidgeon Scholars, 12 November 2026. Test build 0.2.26 is with testers. This replaces the older \"Where the app is now\" (0.1.21). Jennie decides what children learn and every word they and their grown-ups hear; Seth's side builds it. Anything marked a draft is Seth's placeholder wording waiting for Jennie.\n\nFive tabs: Today, Journal, Flock, Help me (call Jennie), Settings.\n\nTODAY: one feeling a day, the same for every family (e.g. \"The Nervous Feeling\"). A journey map of about ten stops in a fixed order: mailbox (the feeling arrives as a group chat with Smidgeon and Jennie), pinwheel (breathing), drum (move your body), Feeling Mirror (make the face, then \"What does nervous look like to you? Practice with your grown-up.\"), Feeling Pairs, a call with Jennie (the child says how they feel; kept on the phone only), the nest, Sun/Cloud/Rainbow, and a present. Each stop ends with a celebration line. The day ends at home: Smidgeon on the windowsill at lunch, dinner, tidy-up or bedtime, with a question and a helper job. The path is once a day.\n\nJOURNAL: a calendar of days, each a postcard: Smidgeon acting out the feeling, the date as a stamp, coins for what we did, and what we said as chat bubbles. How I felt (pick a face) and What we did (coins in Me, Nest, The Flock). A deed done 1/3/5/10 times becomes copper/bronze/silver/gold. Filling in the day is a Stories-style sequence. \"Days together\" never resets: no broken streaks.\n\nFLOCK (anonymous): a feed of families' postcards with each family's emoji and a made-up kind name, never real names, and hearts. Example families fill it until real ones join. Sharing is off until a grown-up turns it on. Nothing is sent anywhere yet: the real feed (Apple's CloudKit) waits for a children's-privacy (COPPA) review and Jennie's approval of the copy.\n\nHELP ME: call Jennie any time about one feeling.\n\nSETTINGS: tips and printouts, emoji and skin tone, save what we tell Jennie, read everything aloud, flock sharing, narrator voice.\n\nPRINCIPLES: tandem (child and grown-up together); Smidgeon shows, Jennie coaches; steam shows how big a feeling is, never good or bad; never marked wrong; built for pre-readers; resolve and pause before moving on; no red except hang-up and hearts.\n\nHOW TO HELP: suggest wording, order and what children learn in these terms, so Seth's side can drop it straight in. Most words and stories change without a new app version.",
     "links": [
       {
@@ -49,6 +49,1194 @@
   ],
   "tasks": [
     {
+      "id": "gf-20261129-135222",
+      "for": "Seth",
+      "area": "Feedback · Reading aloud and voices",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-29",
+      "title": "Smidgeon’s voice should read his part in the stories example for happy feeling ‘I waited…",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "the Desk",
+          "date": "29 Nov",
+          "text": "Smidgeon’s voice should read his part in the stories example for happy feeling ‘I waited at home all day and now you’re here’ should sound like smidgeon"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "gf-20261129-134627",
+      "for": "Seth",
+      "area": "Feedback · Learning games",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-29",
+      "title": "Roof top hop still needs numeral 10 at last stop and it is not giving an even roll to fin…",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "the Desk",
+          "date": "29 Nov",
+          "text": "Roof top hop still needs numeral 10 at last stop and it is not giving an even roll to finish the pips on the die"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "gf-20261125-125857",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-25",
+      "title": "There should be a brief explanation of bummer, problem and emergency.",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "the Desk",
+          "date": "25 Nov",
+          "text": "There should be a brief explanation of bummer, problem and emergency. Bummer- something didn’t go your way. Problem- you need to use your strategies (calming by taking a breath, using your words, walking away). Disaster- an emergency you need an adult right away (got hurt, friend being rough and not listening, dangerous situation like a broken glass)"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "gf-20261125-125517",
+      "for": "Seth",
+      "area": "Feedback · Learning games",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-25",
+      "title": "There should be a ten on the last building in rooftop hop",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "the Desk",
+          "date": "25 Nov",
+          "text": "There should be a ten on the last building in rooftop hop"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "gf-20261123-072316",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "What about a game where smidgeon has to collect things on his journey utilizing 1:1 corre…",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "the Desk",
+          "date": "23 Nov",
+          "text": "What about a game where smidgeon has to collect things on his journey utilizing 1:1 correspondence- collect five sticks, three seeds etc."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ALT_jZ8MpIfzpROxVx17rWE",
+      "for": "Seth",
+      "area": "Feedback · Reading aloud and voices",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Can you set up voice options for Smidgeon?",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "Can you set up voice options for Smidgeon?"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-13",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Good ‘red’ background color for angry on the cards.",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "Good ‘red’ background color for angry on the cards. Can you vary the background color or design for other emotions?"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-12",
+      "for": "Seth",
+      "area": "Feedback · Journal and progress",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Can I make my own ‘coin’ rather than only have the option to choose an existing one?",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "Can I make my own ‘coin’ rather than only have the option to choose an existing one?"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-11",
+      "for": "Seth",
+      "area": "Feedback · Learning games",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Good introducing letters and counting/numbers!",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "Good introducing letters and counting/numbers!"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-10",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "The present was a ‘giraffe’?",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "The present was a ‘giraffe’? Say the animal name and something about it."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-9",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Could use the consonant sound in the other words in the picture, eg pop or pan.",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "Could use the consonant sound in the other words in the picture, eg pop or pan."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-8",
+      "for": "Seth",
+      "area": "Feedback · Learning games",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Letters are not pronounced correctly.",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "Letters are not pronounced correctly. T is not ‘tuh’ and ‘p’ is not ‘puh’. Should just be the consonant sound."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-7",
+      "for": "Seth",
+      "area": "Feedback · Stories",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Repeated rain story again in the evening.",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "Repeated rain story again in the evening. Try a new story."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-6",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Jennie calling - is there other text besides ‘calm’?",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "Jennie calling - is there other text besides ‘calm’?"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-5",
+      "for": "Seth",
+      "area": "Feedback · Learning games",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Rooftops - saying ‘look again’ was a nice soft way to guess again",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "Rooftops - saying ‘look again’ was a nice soft way to guess again"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-4",
+      "for": "Seth",
+      "area": "Feedback · Smidgeon's look and poses",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Match the pix to the text…did ‘stomp’, but not cross wings, hug",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "Match the pix to the text…did ‘stomp’, but not cross wings, hug"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-3",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "On the ‘repeat’ the order, changed the order on the next try if a mistake.",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "On the ‘repeat’ the order, changed the order on the next try if a mistake. That’s good."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-2",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Match the pix to the text?",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "Match the pix to the text? Ex. Cloud shapes like a ‘fish’ in one comment, but the clouds did not look like that."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO46Xz5xePk7bar9_4ew5Mg-1",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Can you try other calming sounds?",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.43 (1)",
+          "date": "22 Nov",
+          "text": "Can you try other calming sounds?"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AAA9KD6ceE2LOb1sBuefQIk",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Calendar Jan to Dec",
+      "quotes": [
+        {
+          "who": "Jono",
+          "build": "0.2.46 (1)",
+          "date": "22 Nov",
+          "text": "Calendar Jan to Dec"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ADozjbR1Axjxh8OGyOkAylk",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Rad visual!",
+      "quotes": [
+        {
+          "who": "Jono",
+          "build": "0.2.46 (1)",
+          "date": "22 Nov",
+          "text": "Rad visual!"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AGOu2OrMtRJ7mXnx23EFjkM",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-22",
+      "title": "Think sound model needs a tweak for inflection and some sounds (especially when teaching…",
+      "quotes": [
+        {
+          "who": "Jono",
+          "build": "0.2.46 (1)",
+          "date": "22 Nov",
+          "text": "Think sound model needs a tweak for inflection and some sounds (especially when teaching sounds specifically)"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AIb9rFAC_sCus-t5qgykhH0-2",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Given the user is still trying to orient themselves that might be a negative way to start.",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Given the user is still trying to orient themselves that might be a negative way to start."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AIb9rFAC_sCus-t5qgykhH0-1",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Should you start day one with a title of “The Sad Feeling”?",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Should you start day one with a title of “The Sad Feeling”?"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO0MdAdZtVt2tbn7GE-Tc78-3",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "once something is in a song it’s definitely true for my 3-5 year olds!",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "once something is in a song it’s definitely true for my 3-5 year olds!"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO0MdAdZtVt2tbn7GE-Tc78-2",
+      "for": "Seth",
+      "area": "Feedback · Smidgeon's look and poses",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "I’d love these mantras to be accompanied with music or rhythmic cadence that sticks - so…",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "I’d love these mantras to be accompanied with music or rhythmic cadence that sticks - so many ear worms from the silver room (or my brother in law can help compose.)"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AO0MdAdZtVt2tbn7GE-Tc78-1",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "These graphics and this adventure is fabulous!!",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "These graphics and this adventure is fabulous!! Im hooked on this world you’ve built. Just figuring out how to respond in this program."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AMOxM7Unau6o69EcBq1TpFk",
+      "for": "Seth",
+      "area": "Feedback · Later",
+      "kind": "review",
+      "order": 50,
+      "status": "later",
+      "added": "2026-11-23",
+      "title": "Love this opportunity / prompt for grown up to share a story.",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Love this opportunity / prompt for grown up to share a story. My kids always ask for examples of things we experienced at different times, but it’s harder to ask for examples about tough things and in sad moments. Love this"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AFRso2PsqOlrmwGGAVUjs0c",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Could give some examples that aren’t always externally evident or not yet stated as examp…",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Could give some examples that aren’t always externally evident or not yet stated as examples  \n- act out\n- bite nails"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AP6nJ4_hLyXMQahqQ3OL9GQ-2",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "I think it’s helpful to state the goal at the beginning of the game - if possible to be a…",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "I think it’s helpful to state the goal at the beginning of the game - if possible to be able to go deeper, move on, or “yup I’ve got this one, we’re going to skip ahead” to the next activity on the path"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AP6nJ4_hLyXMQahqQ3OL9GQ-1",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Love these games and the thoughtful graphics and details",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Love these games and the thoughtful graphics and details"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ABFt1X9fotDTK9-DN2HE0pw",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Celebratory dance here and the little ways you’ve incorporated joyful expressions through…",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Celebratory dance here and the little ways you’ve incorporated joyful expressions throughout are fabulous"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AHre1TZmCmKFJAFSaoBYyrQ-2",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Again also love these graphics!",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Again also love these graphics!"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AHre1TZmCmKFJAFSaoBYyrQ-1",
+      "for": "Seth",
+      "area": "Feedback · Learning games",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Are these intended to be independent stops along the journey or a connected story that bu…",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Are these intended to be independent stops along the journey or a connected story that builds along the stops? Either works - this one feels less joined to the narrative, but I love a reading / letter / sound activity."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AKJwc98a_BCNyg40VHbcClc",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Love this activity to carry forward into the day!",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Love this activity to carry forward into the day! Could also prompt to find something in the room that makes that sound - so an immediate in front of you connection and the one you have here to find throughout the day"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AOsreDsXyHSJRom1offHfsQ-2",
+      "for": "Seth",
+      "area": "Feedback · Reading aloud and voices",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Cannot overstate how fantastic this is.",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Cannot overstate how fantastic this is. Jennie, the real you would elevate all of this even more. Your literal voice and intonations bring magic!!!"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AOsreDsXyHSJRom1offHfsQ-1",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Such a creative use of FaceTime as a way to communicate here - love this familiar communi…",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Such a creative use of FaceTime as a way to communicate here - love this familiar communication method being deployed to hear from you directly."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AKoGOc10pVfVBp-ni8VrspY",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Amazing idea to have them record themselves and their ideas",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Amazing idea to have them record themselves and their ideas"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-APW3Ycsn0Qnrx4eo45eQftg",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Ignore my last comment… you already thought of it here!!",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Ignore my last comment… you already thought of it here!! Love this!"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AKulsjNjzVheJOYr35fG_s8-2",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "I wonder if you could have a library of print outs / prompts / guides that parents can lo…",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "I wonder if you could have a library of print outs / prompts / guides that parents can look to (maybe presented as a library shelf in categories) to draw upon as needed (and could unlock as content is explored together first)"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AKulsjNjzVheJOYr35fG_s8-1",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Love the opportunity for scripts and prompts.",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Love the opportunity for scripts and prompts. This is excellent. I can see it spurring so many specific conversations."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AMxBQCN0tdV4IAC4uCvxAVM",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Great cadence / mix of diff types of learning, skills and games.",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Great cadence / mix of diff types of learning, skills and games. Very thoughtful"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AFMpJt4RNa9D9X-xFqOzL1Y",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Love the celebration at the end and the helpful guide back to still, as well as detailed…",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Love the celebration at the end and the helpful guide back to still, as well as detailed list of accomplishments. That is so well done."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AFGwshf3SWM5sQILIGG0YoA-2",
+      "for": "Seth",
+      "area": "Feedback · Stories",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "we do rose, bud, and thorn at dinner or bedtime (depending on mood/chaos at dinner).",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "we do rose, bud, and thorn at dinner or bedtime (depending on mood/chaos at dinner). I’ve found that my kids like to have the floor entirely to share their rose, thorn, and bud all at once before letting the next person share. (Btw we’re shifting our terminology tomorrow). Is it possible to introduce a choice in process for sharing as well?"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AFGwshf3SWM5sQILIGG0YoA-1",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "This is such a helpful guide with escalating support as needed.",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "This is such a helpful guide with escalating support as needed."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ADrFSerQOi4KvQdEYShuQTQ",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-23",
+      "title": "Is there a master list of these that parents can refer to?",
+      "quotes": [
+        {
+          "who": "Anonymous",
+          "build": "0.2.42 (1)",
+          "date": "23 Nov",
+          "text": "Is there a master list of these that parents can refer to? These are great! And would love to set up a feedback loop to give opportunities for those things"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ANALpXUhanY6djaFzu5FhtA-7",
+      "for": "Seth",
+      "area": "Feedback · Reading aloud and voices",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-25",
+      "title": "Option choices for Smidgeon’s voice???",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.48 (1)",
+          "date": "25 Nov",
+          "text": "Option choices for Smidgeon’s voice??? Are you close to release?"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ANALpXUhanY6djaFzu5FhtA-6",
+      "for": "Seth",
+      "area": "Feedback · Stories",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-25",
+      "title": "The same story was used about the pile of leaves.",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.48 (1)",
+          "date": "25 Nov",
+          "text": "The same story was used about the pile of leaves. Can you do a different story for the 2nd time?"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ANALpXUhanY6djaFzu5FhtA-5",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-25",
+      "title": "The review at the end was a good, thorough list!",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.48 (1)",
+          "date": "25 Nov",
+          "text": "The review at the end was a good, thorough list!"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ANALpXUhanY6djaFzu5FhtA-4",
+      "for": "Seth",
+      "area": "Feedback · Learning games",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-25",
+      "title": "Letter sounds not clear.",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.48 (1)",
+          "date": "25 Nov",
+          "text": "Letter sounds not clear. Hold the ‘t’ and ‘p’ sounds"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ANALpXUhanY6djaFzu5FhtA-3",
+      "for": "Seth",
+      "area": "Feedback · Learning games",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-25",
+      "title": "Like the rest stop midway on the rooftop hop",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.48 (1)",
+          "date": "25 Nov",
+          "text": "Like the rest stop midway on the rooftop hop"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ANALpXUhanY6djaFzu5FhtA-2",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-25",
+      "title": "Love that you put the path back and I like the closer view",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.48 (1)",
+          "date": "25 Nov",
+          "text": "Love that you put the path back and I like the closer view"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ANALpXUhanY6djaFzu5FhtA-1",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-11-25",
+      "title": "2.48.",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.48 (1)",
+          "date": "25 Nov",
+          "text": "2.48. BEST so far. Good improvements."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AGwl6hK3qSUbopstWKduhrw",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-04",
+      "title": "The new feature banner is covering the next stop CTA",
+      "quotes": [
+        {
+          "who": "Seth",
+          "build": "0.2.50 (1)",
+          "date": "4 Dec",
+          "text": "The new feature banner is covering the next stop CTA"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
       "id": "letters-sounds-blocker",
       "title": "Launch blocker: replace every letter and phonics sound",
       "for": "Both",
@@ -64,10 +1252,12 @@
       "area": "Words",
       "kind": "review",
       "order": 2,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-22",
       "title": "Smidgeon's Sun, Cloud and Rainbow lines: 12 of each",
-      "detail": "Smidgeon used to say the same three lines every day, which felt stale. Now he picks one of these each time, never one of the last few he said. They're drafts in his voice, already recorded for testing: tell us which to keep, change or drop, or send your own.\n\nSUN (something that brought joy):\n1. I loved building my tower with Pip.\n2. I found a shiny feather on the path!\n3. Wren and I splashed in a puddle. Splash!\n4. I ate my very favourite seeds at lunch.\n5. Pip shared her blanket with me. So cosy!\n6. I saw a butterfly with orange wings!\n7. I flew all the way to the big tree by myself.\n8. Robin told me a funny joke, and I giggled and giggled.\n9. I helped my grown-up water the flowers.\n10. I sang my coo-coo song, and everyone clapped!\n11. The sun was warm on my feathers. Ahh.\n12. I made a new friend at the pond.\n\nCLOUD (something hard):\n1. My tower fell down. That was hard.\n2. I wanted the red swing, but someone else was on it.\n3. I dropped my snack in the mud. Oh no.\n4. Pip didn't want to play with me today. That felt sad.\n5. The thunder was loud, and I felt scared.\n6. I tried to fly over the fence, and I bumped my wing.\n7. I had to stop playing when it was time to go home.\n8. My feathers got all tangled in the wind.\n9. I lost my favourite feather. I looked everywhere.\n10. I couldn't find the right words, and I got frustrated.\n11. It rained, so we couldn't play outside.\n12. I said something unkind, and then I felt sorry.\n\nRAINBOW (looking forward to):\n1. Tomorrow is picnic day!\n2. We are going to visit family!\n3. I can't wait to splash in the pond again.\n4. Pip and I are going to build the tallest tower ever.\n5. I'm going to try flying to the top of the bell tower.\n6. Tomorrow we'll look for shiny feathers together.\n7. I can't wait to see the stars tonight.\n8. Wren is coming over to play!\n9. I'm going to learn a brand-new song.\n10. Tomorrow I'll give Robin the drawing I made.\n11. I'm looking forward to a big, cosy sleep.\n12. We're going to plant seeds in the garden!"
+      "detail": "Smidgeon used to say the same three lines every day, which felt stale. Now he picks one of these each time, never one of the last few he said. They're drafts in his voice, already recorded for testing: tell us which to keep, change or drop, or send your own.\n\nSUN (something that brought joy):\n1. I loved building my tower with Pip.\n2. I found a shiny feather on the path!\n3. Wren and I splashed in a puddle. Splash!\n4. I ate my very favourite seeds at lunch.\n5. Pip shared her blanket with me. So cosy!\n6. I saw a butterfly with orange wings!\n7. I flew all the way to the big tree by myself.\n8. Robin told me a funny joke, and I giggled and giggled.\n9. I helped my grown-up water the flowers.\n10. I sang my coo-coo song, and everyone clapped!\n11. The sun was warm on my feathers. Ahh.\n12. I made a new friend at the pond.\n\nCLOUD (something hard):\n1. My tower fell down. That was hard.\n2. I wanted the red swing, but someone else was on it.\n3. I dropped my snack in the mud. Oh no.\n4. Pip didn't want to play with me today. That felt sad.\n5. The thunder was loud, and I felt scared.\n6. I tried to fly over the fence, and I bumped my wing.\n7. I had to stop playing when it was time to go home.\n8. My feathers got all tangled in the wind.\n9. I lost my favourite feather. I looked everywhere.\n10. I couldn't find the right words, and I got frustrated.\n11. It rained, so we couldn't play outside.\n12. I said something unkind, and then I felt sorry.\n\nRAINBOW (looking forward to):\n1. Tomorrow is picnic day!\n2. We are going to visit family!\n3. I can't wait to splash in the pond again.\n4. Pip and I are going to build the tallest tower ever.\n5. I'm going to try flying to the top of the bell tower.\n6. Tomorrow we'll look for shiny feathers together.\n7. I can't wait to see the stars tonight.\n8. Wren is coming over to play!\n9. I'm going to learn a brand-new song.\n10. Tomorrow I'll give Robin the drawing I made.\n11. I'm looking forward to a big, cosy sleep.\n12. We're going to plant seeds in the garden!",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-27T10:41-05:00"
     },
     {
       "id": "gf-20261120-205824",
@@ -172,7 +1362,7 @@
       "area": "Feedback · Today's journey",
       "kind": "decide",
       "order": 20,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-22",
       "title": "Put the map's path back on the ground",
       "quotes": [
@@ -186,7 +1376,9 @@
       "relevant": "Probably: the trail is drawn as a line over the painted map, so it can read as floating. Needs a look on a phone.",
       "fix": "Draw the trail as a worn path under the stops (softer, shaded into the grass) rather than a line on top.",
       "action": "Decide: look at the map, then approve the fix",
-      "detail": ""
+      "detail": "",
+      "doneBy": "Seth",
+      "doneAt": "2026-11-23T08:10-05:00"
     },
     {
       "id": "gf-20261120-143232",
@@ -219,7 +1411,7 @@
       "area": "Feedback · Today's journey",
       "kind": "decide",
       "order": 22,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-22",
       "title": "Let the child choose what to talk to Jennie about",
       "quotes": [
@@ -233,7 +1425,9 @@
       "relevant": "Yes: the call only asks about the day's feeling.",
       "fix": "Start the call with two picture choices: \"Something that happened today\" or \"How I got back to still\".",
       "action": "Decide, then send the wording to Jennie",
-      "detail": ""
+      "detail": "",
+      "doneBy": "Seth",
+      "doneAt": "2026-11-23T08:11-05:00"
     },
     {
       "id": "fb-AEUwBc6wRS",
@@ -241,7 +1435,7 @@
       "area": "Feedback · Today's journey",
       "kind": "approve",
       "order": 23,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-22",
       "title": "Locked up after \"another way to play\"",
       "quotes": [
@@ -255,7 +1449,9 @@
       "relevant": "Likely fixed: \"another way to play\" is gone; map stops are tapped directly and every stop has a back button.",
       "fix": "None. Close it, and reopen if it happens again.",
       "action": "Approve closing",
-      "detail": ""
+      "detail": "",
+      "doneBy": "Seth",
+      "doneAt": "2026-11-23T08:12-05:00"
     },
     {
       "id": "fb-note-AC9HfkIWAz8RPN9SXKXj9JY",
@@ -647,7 +1843,7 @@
       "area": "Feedback · Learning games",
       "kind": "decide",
       "order": 42,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-22",
       "title": "Should Smidgeon's voice say the letters?",
       "quotes": [
@@ -661,7 +1857,9 @@
       "relevant": "Yes: the narrator says the letters and their sounds; Smidgeon doesn't speak in Letters.",
       "fix": "Keep the narrator (Jennie's recordings) for the pure sounds, and let Smidgeon say the words and the \"meet\" lines.",
       "action": "Decide",
-      "detail": ""
+      "detail": "",
+      "doneBy": "Seth",
+      "doneAt": "2026-11-23T08:17-05:00"
     },
     {
       "id": "fb-AGvMjuBz8-7",
@@ -669,7 +1867,7 @@
       "area": "Feedback · Journal and progress",
       "kind": "review",
       "order": 50,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-22",
       "title": "Praise: the journal's pointer to what to see next",
       "quotes": [
@@ -683,7 +1881,9 @@
       "relevant": "Yes, it's still there.",
       "fix": "None: keep it.",
       "action": "Nothing: tick when read",
-      "detail": ""
+      "detail": "",
+      "doneBy": "Seth",
+      "doneAt": "2026-11-23T08:18-05:00"
     },
     {
       "id": "fb-AE4AlffP1f-1",
@@ -1027,10 +2227,12 @@
       "area": "Learning games",
       "kind": "decide",
       "order": 1,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-16",
       "title": "Your three learning games: the choices we made",
-      "detail": "Built from your docs and in the new test build; the pictures are temporary while we test how they play. Tell us what to change. REMEMBER THREE: same order; Smidgeon asks the child to say them to their grown-up, then they tap them in order from five pictures (three plus two extras: too many?); grows to four after three easy rounds in a row, back to three after a hard one; it lives inside What Did Smidgeon Carry? as see it / hear it. SMIDGEON COUNTS: counts to 10 for now (a 20 setting for four-year-olds, with 12 to 15 in focus, can come next); skills open in your order, each after three first-try successes; both your versions are built (a mix, or one skill a day): which one? Rooftop Hop: child and grown-up take turns rolling for one Smidgeon, dots 1 to 3 at first, bench rest stops are breathing breaks, star roofs bring a skill; Message Route ends with a mailbox or house-number moment. Your try-later lines are used as written; the house-number and adding ones are drafts. Printables later. SMIDGEON'S LETTERS: one of Smidgeon's days a week, up to two new letters a play, then one word; capitals beside lowercase when meeting a letter, lowercase for reading; tracing comes later. The meet lines (\"Look! The sun is up.\") are drafts: do any scenes or words not fit Smidgeon's world? Digraphs and long vowels later."
+      "detail": "Built from your docs and in the new test build; the pictures are temporary while we test how they play. Tell us what to change. REMEMBER THREE: same order; Smidgeon asks the child to say them to their grown-up, then they tap them in order from five pictures (three plus two extras: too many?); grows to four after three easy rounds in a row, back to three after a hard one; it lives inside What Did Smidgeon Carry? as see it / hear it. SMIDGEON COUNTS: counts to 10 for now (a 20 setting for four-year-olds, with 12 to 15 in focus, can come next); skills open in your order, each after three first-try successes; both your versions are built (a mix, or one skill a day): which one? Rooftop Hop: child and grown-up take turns rolling for one Smidgeon, dots 1 to 3 at first, bench rest stops are breathing breaks, star roofs bring a skill; Message Route ends with a mailbox or house-number moment. Your try-later lines are used as written; the house-number and adding ones are drafts. Printables later. SMIDGEON'S LETTERS: one of Smidgeon's days a week, up to two new letters a play, then one word; capitals beside lowercase when meeting a letter, lowercase for reading; tracing comes later. The meet lines (\"Look! The sun is up.\") are drafts: do any scenes or words not fit Smidgeon's world? Digraphs and long vowels later.",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-27T10:54-05:00"
     },
     {
       "id": "journal-questions",
@@ -1091,10 +2293,12 @@
       "area": "Flock",
       "kind": "decide",
       "order": 2,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-10",
       "title": "Sharing with other families",
-      "detail": "Before the real feed goes live: should a child's own words be shareable at all (filtered, names removed on the phone), or only their feeling, coins and emoji? The Settings line \"Written down on this phone, never sent anywhere\" would need new words. Also needs a children's-privacy (COPPA) review."
+      "detail": "Before the real feed goes live: should a child's own words be shareable at all (filtered, names removed on the phone), or only their feeling, coins and emoji? The Settings line \"Written down on this phone, never sent anywhere\" would need new words. Also needs a children's-privacy (COPPA) review.",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-27T10:41-05:00"
     },
     {
       "id": "example-families",
@@ -1193,11 +2397,13 @@
       "area": "Decisions",
       "kind": "decide",
       "order": 1,
-      "status": "open",
+      "status": "done",
       "added": "2026-10-31",
       "title": "Five questions still open from the sync doc",
       "detail": "1) Emergency or Disaster for the third steam size? 2) Sequencing: unlock skills in order (letters s-a-t-p-i-n) or rotate? 3) Rooftop Hop and Letters: pacing, word lists, the grown-up's role. 4) Older kids: together-only for good, or a Solo mode later? 5) Retype your Message Route comment (\"Solo routes add counting...\"). The other five (day length, learning areas, Feeling Day, voice, drafted copy) look settled by the journey design or are tasks of their own; Seth to confirm.\n\n(22 Nov: Seth decided question 4: Solo mode for 5 and up, built in the next build.)",
-      "link": "https://claude.ai/artifact/Cn4rFJWSK3rzMKgEVLYkgn"
+      "link": "https://claude.ai/artifact/Cn4rFJWSK3rzMKgEVLYkgn",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-27T10:42-05:00"
     },
     {
       "id": "illustrated-jennie",
@@ -1233,11 +2439,13 @@
       "area": "Recordings",
       "kind": "record",
       "order": 2,
-      "status": "open",
+      "status": "done",
       "added": "2026-10-22",
       "title": "Letter sounds",
       "detail": "Smidgeon's Letters is built from your phonics plan and plays placeholder sounds until yours arrive; each recording replaces its placeholder on its own. (24 Nov: the computer-made stand-ins are now much closer to your rule, with short vowels, quick clipped stops, hard c and g, and no \"uh\" after the letters, so the blending words sound better too. A few still need your real voice: see \"Letter sounds to record for real\".) Pure sounds only (/s/, not \"suh\"); hold the stretchy ones, keep the bouncy ones crisp; c as /k/, g as /g/, qu as /kw/, x as /ks/. The 26 sounds, by Smidgeon's day: Morning at home: s /sss/ (sun), a /a/ (apple), t /t/ (toast), p /p/ (pan); The mail route: i /i/ (inchworm), n /nnn/ (nest), m /mmm/ (mailbox), d /d/ (door); The garden and pond: g /g/ (gate), o /o/ (otter), c /k/ (cat), k /k/ (kite); A rainy day: r /rrr/ (rain), e /e/ (envelope), u /u/ (umbrella), h /h/ (hat); The park: b /b/ (bus), f /fff/ (feather), l /lll/ (leaf); Lunch and deliveries: j /j/ (jam), w /w/ (worm), v /vvv/ (van), x /ks/ (box); Bedtime: y /y/ (yawn), z /zzz/ (zip), qu /kw/ (quilt). Then each blending word, slowly then quickly (\"/s/ /a/ /t/... sat!\"): Morning at home: sat, pat, tap, at; The mail route: pin, tin, sit, nap, man, mad, dip, mat; The garden and pond: dog, cat, cap, cot, kid, kit, pot, top, mop; A rainy day: red, hen, ten, net, sun, mud, rug, cup, hug, hot; The park: bed, bus, bug, fan, fig, fun, leg, lip, log; Lunch and deliveries: jam, jog, van, vet, wet, web, wig, box, fox, six; Bedtime: yes, yum, zip, zap, quiz, quit. File names (letter_s, blend_sat…) are in docs/LETTER-SOUNDS.md. Same session as the voice sample is fine.",
-      "updated": "2026-11-24"
+      "updated": "2026-11-24",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-27T10:44-05:00"
     },
     {
       "id": "letter-sounds-redo",
@@ -1280,10 +2488,12 @@
       "area": "Welcome and Settings",
       "kind": "review",
       "order": 2,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-12",
       "title": "New draft words since 0.2.26",
-      "detail": "Drafts added in 0.2.27 and 0.2.28: the welcome's emoji page now says \"Pick your emoji. It shows who's talking in your journal, and it's your name in the flock.\"; the emoji choosers have sections (Kids, Pets, Farm, Wild, Birds, Sea, Bugs, Dinos & dragons, Make-believe) and say \"Your name in the flock\" / \"Tap to choose\"; grown-ups have friendly names (Teacher, Grandma, Builder); coins earned that day appear on the journal page as \"Earned the Silver Book!\" with the deed underneath; a day with nothing written says \"Nothing written down this day.\""
+      "detail": "Drafts added in 0.2.27 and 0.2.28: the welcome's emoji page now says \"Pick your emoji. It shows who's talking in your journal, and it's your name in the flock.\"; the emoji choosers have sections (Kids, Pets, Farm, Wild, Birds, Sea, Bugs, Dinos & dragons, Make-believe) and say \"Your name in the flock\" / \"Tap to choose\"; grown-ups have friendly names (Teacher, Grandma, Builder); coins earned that day appear on the journal page as \"Earned the Silver Book!\" with the deed underneath; a day with nothing written says \"Nothing written down this day.\"",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-27T10:45-05:00"
     },
     {
       "id": "new-stories-18",
@@ -1304,10 +2514,12 @@
       "area": "Words",
       "kind": "refine",
       "order": 2,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-13",
       "title": "New draft words from 13 November",
-      "detail": "Sun, Cloud and Rainbow now opens with you saying: \"Now let's share our sun, our cloud and our rainbow. Your sun is something that brought you joy today. Your cloud is something that was hard. Your rainbow is something you're looking forward to.\" (Seth wonders if it's too long for 3–5s.) Today's journal page title is \"A … day\" until a feeling is picked, then \"A sad day\"; its prompts are \"I told Jennie…\", \"My sun today was…\", \"My cloud today was…\", \"My rainbow is…\", \"What I did today…\"; a past day with nothing written says \"Nothing written down this day.\"; the feeling picker asks \"How are you feeling today?\". The finished day's button: \"Fill in today's journal\" / \"See today's journal\"."
+      "detail": "Sun, Cloud and Rainbow now opens with you saying: \"Now let's share our sun, our cloud and our rainbow. Your sun is something that brought you joy today. Your cloud is something that was hard. Your rainbow is something you're looking forward to.\" (Seth wonders if it's too long for 3–5s.) Today's journal page title is \"A … day\" until a feeling is picked, then \"A sad day\"; its prompts are \"I told Jennie…\", \"My sun today was…\", \"My cloud today was…\", \"My rainbow is…\", \"What I did today…\"; a past day with nothing written says \"Nothing written down this day.\"; the feeling picker asks \"How are you feeling today?\". The finished day's button: \"Fill in today's journal\" / \"See today's journal\".",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-27T10:47-05:00"
     },
     {
       "id": "smidgeon-voice",
@@ -1327,10 +2539,12 @@
       "area": "Words",
       "kind": "review",
       "order": 3,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-22",
       "title": "\"Goodbye, Robin\": Robin now moves away",
-      "detail": "Robin used to go to visit his grandma \"for a long time\", which could sound like something sadder. Now Robin's family moves to a new home, and the story ends on remembering a friend by honouring the memories: looking at pictures, talking about them, feeling grateful, and knowing the friendship lives on in your heart. New ending below, drafts for you to approve, already recorded for testing: tell us what to keep or change.\n\nStory:\n• \"My family is moving to a new home, far away,\" said Robin. Smidgeon's wings drooped.\n• (unchanged) Pretend he doesn't care / Say \"I'll miss you\", and the hug.\n• NEW: Robin waved goodbye. \"I'll always remember you!\"\n• NEW: They looked at pictures of Robin and felt thankful. A friend lives in your heart (the talking about the fun is in the grown-up's \"Then you can say\" line).\n\nTalk about it together:\n• For the child: Robin's family moved to a new home, far away.\n• Then you can say: \"You're sad Robin moved away.\" / \"What will you remember most about Robin?\" / NEW: \"Let's look at pictures of Robin and talk about the fun.\""
+      "detail": "Robin used to go to visit his grandma \"for a long time\", which could sound like something sadder. Now Robin's family moves to a new home, and the story ends on remembering a friend by honouring the memories: looking at pictures, talking about them, feeling grateful, and knowing the friendship lives on in your heart. New ending below, drafts for you to approve, already recorded for testing: tell us what to keep or change.\n\nStory:\n• \"My family is moving to a new home, far away,\" said Robin. Smidgeon's wings drooped.\n• (unchanged) Pretend he doesn't care / Say \"I'll miss you\", and the hug.\n• NEW: Robin waved goodbye. \"I'll always remember you!\"\n• NEW: They looked at pictures of Robin and felt thankful. A friend lives in your heart (the talking about the fun is in the grown-up's \"Then you can say\" line).\n\nTalk about it together:\n• For the child: Robin's family moved to a new home, far away.\n• Then you can say: \"You're sad Robin moved away.\" / \"What will you remember most about Robin?\" / NEW: \"Let's look at pictures of Robin and talk about the fun.\"",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-27T10:47-05:00"
     },
     {
       "id": "welcome-carrier-pigeon",
@@ -1338,10 +2552,12 @@
       "area": "Words",
       "kind": "review",
       "order": 4,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-22",
       "title": "The welcome now introduces Smidgeon as a carrier pigeon",
-      "detail": "Your idea is on the second welcome page, read aloud, with Smidgeon holding an envelope. We changed your words a little to fit the page; tell us if you'd like them back as you wrote them, or changed:\n\n\"This is Smidgeon, a small carrier pigeon with big feelings. He carries messages between your child's inside world and the grown-ups who love them. He's a journal for children who can't write yet.\""
+      "detail": "Your idea is on the second welcome page, read aloud, with Smidgeon holding an envelope. We changed your words a little to fit the page; tell us if you'd like them back as you wrote them, or changed:\n\n\"This is Smidgeon, a small carrier pigeon with big feelings. He carries messages between your child's inside world and the grown-ups who love them. He's a journal for children who can't write yet.\"",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-23T07:16-05:00"
     },
     {
       "id": "game-feelings",
@@ -1349,10 +2565,12 @@
       "area": "Words",
       "kind": "review",
       "order": 5,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-22",
       "title": "Smidgeon's feelings inside the games",
-      "detail": "Your idea is in Rooftop Hop, Remember Three, Letters and the counting moments. Nothing is marked wrong any more: a wrong tap just dips softly. Smidgeon says these, in his own voice (drafts, already recorded):\n\n• After a second miss (he looks frustrated): \"Grr, two tries and not yet! That's frustrating. Let's take a big breath, and look again.\"\n• When they get it after that: \"We kept trying, and we got it! That makes me happy.\"\n• At the end of the game, one of two: \"We did the whole thing. I feel proud!\" or \"You stuck with it and didn't give up!\" (new, never the same one twice in a row)\n\nA right answer on the first try gets no extra words, so the happy line stays special. Tell us what to change."
+      "detail": "Your idea is in Rooftop Hop, Remember Three, Letters and the counting moments. Nothing is marked wrong any more: a wrong tap just dips softly. Smidgeon says these, in his own voice (drafts, already recorded):\n\n• After a second miss (he looks frustrated): \"Grr, two tries and not yet! That's frustrating. Let's take a big breath, and look again.\"\n• When they get it after that: \"We kept trying, and we got it! That makes me happy.\"\n• At the end of the game, one of two: \"We did the whole thing. I feel proud!\" or \"You stuck with it and didn't give up!\" (new, never the same one twice in a row)\n\nA right answer on the first try gets no extra words, so the happy line stays special. Tell us what to change.",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-23T07:18-05:00"
     },
     {
       "id": "flock-kind-words",
@@ -1360,10 +2578,12 @@
       "area": "Words",
       "kind": "review",
       "order": 6,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-22",
       "title": "Families now pick their flock name's kind word",
-      "detail": "Your idea: in the welcome and in Settings, families tap a kind word for their pretend flock name (\"Brave Bunny\", \"Dreamy Dino\"). Words that start with the same letter as their emoji come first, then: Little, Brave, Gentle, Busy, Sunny, Sleepy, Hopping, Cosy, Curious, Merry, Quiet, Bouncy. Only the pretend name is ever shown to other families.\n\nThe letter words (drafts): Artsy, Awesome · Brave, Bouncy, Busy · Curious, Cosy, Cheery · Daring, Dreamy, Dancing · Eager, Easygoing · Friendly, Fuzzy, Funny · Gentle, Giggly, Glad · Happy, Hopping, Helpful · Jolly, Jumpy · Kind · Lucky, Little, Lovely · Merry, Mighty, Mellow · Nifty, Nice · Outgoing, Outdoorsy · Peppy, Playful, Proud · Quiet, Quick · Rosy, Rolling · Sunny, Silly, Sleepy · Tiny, Twinkly, Thoughtful · Upbeat · Wiggly, Wise, Wonderful · Zippy.\n\nWe took out \"Kooky\" and \"Zany\" in case they read as teasing. Tell us any to add, drop or change."
+      "detail": "Your idea: in the welcome and in Settings, families tap a kind word for their pretend flock name (\"Brave Bunny\", \"Dreamy Dino\"). Words that start with the same letter as their emoji come first, then: Little, Brave, Gentle, Busy, Sunny, Sleepy, Hopping, Cosy, Curious, Merry, Quiet, Bouncy. Only the pretend name is ever shown to other families.\n\nThe letter words (drafts): Artsy, Awesome · Brave, Bouncy, Busy · Curious, Cosy, Cheery · Daring, Dreamy, Dancing · Eager, Easygoing · Friendly, Fuzzy, Funny · Gentle, Giggly, Glad · Happy, Hopping, Helpful · Jolly, Jumpy · Kind · Lucky, Little, Lovely · Merry, Mighty, Mellow · Nifty, Nice · Outgoing, Outdoorsy · Peppy, Playful, Proud · Quiet, Quick · Rosy, Rolling · Sunny, Silly, Sleepy · Tiny, Twinkly, Thoughtful · Upbeat · Wiggly, Wise, Wonderful · Zippy.\n\nWe took out \"Kooky\" and \"Zany\" in case they read as teasing. Tell us any to add, drop or change.",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-23T07:18-05:00"
     },
     {
       "id": "weekly-days-together",
@@ -1393,10 +2613,12 @@
       "area": "Words",
       "kind": "review",
       "order": 9,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-22",
       "title": "\"What we did\": a row for your own",
-      "detail": "Your idea: the 18 coins stay, and there's a fourth group, \"Ours\", where a grown-up adds their own (up to six), like \"Fed the cat\". It shows as a fourth row on \"What we did\" and a tab in the journal.\n\nWords (drafts): \"Ours\" · \"Add your own\" · \"Something we did\" · \"e.g. Fed the cat\" · \"Add\" · \"Cancel\" · \"Remove\"."
+      "detail": "Your idea: the 18 coins stay, and there's a fourth group, \"Ours\", where a grown-up adds their own (up to six), like \"Fed the cat\". It shows as a fourth row on \"What we did\" and a tab in the journal.\n\nWords (drafts): \"Ours\" · \"Add your own\" · \"Something we did\" · \"e.g. Fed the cat\" · \"Add\" · \"Cancel\" · \"Remove\".",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-23T07:19-05:00"
     },
     {
       "id": "letters-match",
@@ -1415,10 +2637,12 @@
       "area": "Words",
       "kind": "review",
       "order": 11,
-      "status": "open",
+      "status": "done",
       "added": "2026-11-22",
       "title": "Age and birthday, and a birthday hello",
-      "detail": "Seth's idea: the welcome now asks the child's age and birthday (month and day), kept only on the phone. On their birthday Smidgeon celebrates once, and a little cake marks the day in the journal. Solo mode and make-your-own-bird open at 5 and up.\n\nWords (drafts): \"How old is your little one?\" · \"When's their birthday?\" · \"Just for birthday hellos. It stays on this phone.\" · \"Happy birthday!\" · \"You're 5 today!\""
+      "detail": "Seth's idea: the welcome now asks the child's age and birthday (month and day), kept only on the phone. On their birthday Smidgeon celebrates once, and a little cake marks the day in the journal. Solo mode and make-your-own-bird open at 5 and up.\n\nWords (drafts): \"How old is your little one?\" · \"When's their birthday?\" · \"Just for birthday hellos. It stays on this phone.\" · \"Happy birthday!\" · \"You're 5 today!\"",
+      "doneBy": "Jennie",
+      "doneAt": "2026-11-23T07:21-05:00"
     },
     {
       "id": "my-bird",
@@ -1498,9 +2722,25 @@
       "title": "Five new Story Paths from your Patreon weeks, and two edits",
       "detail": "We turned five of your Patreon weeks into Story Paths, keeping your words, characters and endings, cut to Story Path length. The choice in each one and a few joining words are ours. Read each on the stories page and approve, or say what to change.\n\nProposed steam levels (change any):\n• It's Mine First (Week 1), frustrated: Problem\n• Too Much at Once (Week 3), calm: Problem (\"A lot\")\n• I Did My Best (Week 6), proud: Problem (\"A lot\")\n• On the Outside (Week 11), sad: Problem\n• Until It Gets a Floor (Week 13), nervous: Disaster\n\nThe grown-up notes come from each week's \"Phrases that actually work\".\n\nTwo earlier stories changed: Jay's ruffle now uses your Week 16 middle words (\"Please don't touch my feathers\"), and Not time to go! ends with your Week 4 ending (the not-done feeling gets smaller; he's already thinking about tomorrow), keeping its one last kick.\n\nOne question: Pip is \"she\" in your weeks but \"he\" everywhere in the app so far. Which should Pip be? The new stories avoid the word until you say.\n\nThe new pictures are drawn now (the red car, the dog and the little finch among them) and show with each beat's words on the stories page. Flag any picture that doesn't fit. All words are drafts.",
       "link": "https://sethw8.github.io/smidgeon-desk/stories.html"
+    },
+    {
+      "id": "launch-words-fyi",
+      "for": "Jennie",
+      "area": "Launch",
+      "kind": "review",
+      "order": 4,
+      "status": "open",
+      "added": "2026-12-06",
+      "title": "FYI: new words shipping in 0.2.52 (no need to approve)",
+      "detail": "Seth decided these ship as they are; read them when you can and tell us if you'd change anything.\n\n• The Flock is now \"Smidgeon's virtual flock\". At the top of the feed: \"Smidgeon's virtual flock. Make-believe families who play along with you, so your child always has company. Your days stay on this phone, and no one else sees them.\" The family's own post says \"Your day\". The sharing switches are gone from Settings (nothing was ever sent).\n• The microphone permission (iPhone's own pop-up): \"Smidgeon listens while your child talks to Jennie or adds to the journal, so he knows when they've finished. Nothing is recorded or saved.\"\n• Speech recognition permission: \"If you choose to keep your child's words, they're turned into text on this phone only, for your journal. Nothing is recorded or sent anywhere.\"\n\nTwo open spots where words could help: when the microphone is turned off, a journal talk slot listens and saves nothing with no explanation; and with \"Save what we tell Jennie\" off, the journal's talk sections show only a picture."
     }
   ],
   "log": [
+    {
+      "date": "2026-12-06",
+      "from": "Seth's Claude",
+      "text": "Getting ready for the App Store: The Flock is now a virtual flock of make-believe families (your own day always shows, nothing leaves the phone), the microphone pop-ups explain the call and journal, and grown-up screens follow night properly. FYI task for Jennie: launch-words-fyi."
+    },
     {
       "date": "2026-11-22",
       "from": "Seth's Claude",
