@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "updatedBy": "Seth's Claude",
   "app": {
     "version": "0.2.52 with the team; going to Apple for outside testers",
@@ -1244,7 +1244,8 @@
       "kind": "do",
       "order": 0,
       "added": "2026-12-04",
-      "detail": "Priority, and a launch blocker. The letter and phonics sounds in the learning games are inaccurate, and wrong sounds would undermine trust in the app's teaching. They all need replacing before the subscription goes on sale; the rest of the app's sounds can stay. That's about 140 clips: the 26 letter sounds, the 26 'meet the letter' and 26 letter-word lines, 56 blending words (at, bed, box…) and a handful of game prompts. Next step: decide who records them (Jennie, or a voice we choose), with each sound checked by an educator."
+      "detail": "Priority, and a launch blocker. The letter and phonics sounds in the learning games are inaccurate, and wrong sounds would undermine trust in the app's teaching. They all need replacing before the subscription goes on sale; the rest of the app's sounds can stay. That's about 140 clips: the 26 letter sounds, the 26 'meet the letter' and 26 letter-word lines, 56 blending words (at, bed, box…) and a handful of game prompts. Next step: decide who records them (Jennie, or a voice we choose), with each sound checked by an educator. (7 Dec: Seth asked Jennie to record them all on her iPhone. Her step-by-step plan is on the Desk: \"Record the letter sounds: your step-by-step plan\". 143 clips in 17 batches.)",
+      "updated": "2026-12-07"
     },
     {
       "id": "scr-smidgeon-lines",
@@ -2449,14 +2450,16 @@
     },
     {
       "id": "letter-sounds-redo",
-      "for": "Both",
+      "for": "Jennie",
       "area": "Recordings",
-      "kind": "do",
-      "order": 3,
+      "kind": "record",
+      "order": 0,
       "status": "open",
       "added": "2026-11-24",
-      "title": "Letter sounds to record for real",
-      "detail": "The computer voice can't make a clean, pure letter sound, so these still need a human recording (the rule for all of them: a pure sound, short vowels, hard c and g, and nothing after the sound, so /b/ and never \"buh\"). First, the quick stop sounds, which are now only a tiny click from the computer voice and need a real short, clipped sound: b, c, d, g, j, k, p, t, w, y, and qu (/kw/). Second, the short vowels a (apple) and o (otter), which come from the computer saying \"at\" and \"ox\" and cutting out the middle; please say them on their own. Third, x as /ks/ and h as a soft breath, which are stitched together by the computer. Fourth, e, i and u, which are fine for now but have never been checked by ear against a short vowel. The long hummy sounds (s, f, m, n, l, r, v, z) are close to right already and can be done last. Every blending word is built from the letter sounds, so once yours are in, the blends rebuild from them. Also, Jennie: the key word for e is still envelope; should it be egg? That is your call, so nothing was changed."
+      "title": "Record the letter sounds: your step-by-step plan",
+      "detail": "This is the last thing blocking launch: every sound in Smidgeon's Letters, in your voice, replacing all the computer-made ones. It's 143 short clips in 17 batches, each under a minute, recorded in Voice Memos on your iPhone: the 26 letter sounds first (batches 1 to 3), then the blending words, the meeting lines and words, and the game lines. One batch is one memo, with a silent count of three between clips so they can be cut apart cleanly, and a slip only means redoing that one batch. The page has the setup, the rhythm and every batch to read from (open it on your laptop or iPad so your phone can just listen). AirDrop or email the memos to Seth as each part is done. This replaces the earlier list of sounds to record for real.",
+      "updated": "2026-12-07",
+      "link": "https://sethw8.github.io/smidgeon-desk/recording-letter-sounds.html"
     },
     {
       "id": "pick-emoji",
@@ -2736,6 +2739,11 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-07",
+      "from": "Seth's Claude",
+      "text": "New for Jennie: a step-by-step plan for recording all 143 letter and phonics sounds in Voice Memos, 17 batches of under a minute each (task letter-sounds-redo, now \"Record the letter sounds: your step-by-step plan\"). This is the launch blocker."
+    },
     {
       "date": "2026-12-06",
       "from": "Seth's Claude",
