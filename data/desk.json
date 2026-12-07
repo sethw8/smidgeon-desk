@@ -2,7 +2,7 @@
   "updated": "2026-12-07",
   "updatedBy": "Seth's Claude",
   "app": {
-    "version": "0.2.52 with the team; going to Apple for outside testers",
+    "version": "0.2.50 with the team; going to Apple for outside testers",
     "summary": "Smidgeon Scholars, 12 November 2026. Test build 0.2.26 is with testers. This replaces the older \"Where the app is now\" (0.1.21). Jennie decides what children learn and every word they and their grown-ups hear; Seth's side builds it. Anything marked a draft is Seth's placeholder wording waiting for Jennie.\n\nFive tabs: Today, Journal, Flock, Help me (call Jennie), Settings.\n\nTODAY: one feeling a day, the same for every family (e.g. \"The Nervous Feeling\"). A journey map of about ten stops in a fixed order: mailbox (the feeling arrives as a group chat with Smidgeon and Jennie), pinwheel (breathing), drum (move your body), Feeling Mirror (make the face, then \"What does nervous look like to you? Practice with your grown-up.\"), Feeling Pairs, a call with Jennie (the child says how they feel; kept on the phone only), the nest, Sun/Cloud/Rainbow, and a present. Each stop ends with a celebration line. The day ends at home: Smidgeon on the windowsill at lunch, dinner, tidy-up or bedtime, with a question and a helper job. The path is once a day.\n\nJOURNAL: a calendar of days, each a postcard: Smidgeon acting out the feeling, the date as a stamp, coins for what we did, and what we said as chat bubbles. How I felt (pick a face) and What we did (coins in Me, Nest, The Flock). A deed done 1/3/5/10 times becomes copper/bronze/silver/gold. Filling in the day is a Stories-style sequence. \"Days together\" never resets: no broken streaks.\n\nFLOCK (anonymous): a feed of families' postcards with each family's emoji and a made-up kind name, never real names, and hearts. Example families fill it until real ones join. Sharing is off until a grown-up turns it on. Nothing is sent anywhere yet: the real feed (Apple's CloudKit) waits for a children's-privacy (COPPA) review and Jennie's approval of the copy.\n\nHELP ME: call Jennie any time about one feeling.\n\nSETTINGS: tips and printouts, emoji and skin tone, save what we tell Jennie, read everything aloud, flock sharing, narrator voice.\n\nPRINCIPLES: tandem (child and grown-up together); Smidgeon shows, Jennie coaches; steam shows how big a feeling is, never good or bad; never marked wrong; built for pre-readers; resolve and pause before moving on; no red except hang-up and hearts.\n\nHOW TO HELP: suggest wording, order and what children learn in these terms, so Seth's side can drop it straight in. Most words and stories change without a new app version.",
     "links": [
       {
@@ -48,6 +48,72 @@
     }
   ],
   "tasks": [
+    {
+      "id": "fb-AMQDhxmsJncdWm9cP56sfR8",
+      "for": "Seth",
+      "area": "Feedback · Learning games",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-06",
+      "title": "Wow!",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.51 (1)",
+          "date": "6 Dec",
+          "text": "Wow! I love choosing my own pigeon. Really good improvement. Letters still not pronounced correctly. This could be improved. No ‘blue button’ to go back I used the back arrow in upper left corner to go back."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AC0wDHKtqKf91y39261r5iA",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-06",
+      "title": "The text for happy doesn’t need help, but rather could Jennie compliment me for feeling ‘…",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.51 (1)",
+          "date": "6 Dec",
+          "text": "The text for happy doesn’t need help, but rather could Jennie compliment me for feeling ‘happy’?"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-APiOPb2_YyjZ4QRV3NUMkik",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-06",
+      "title": "Jennie’s mouth moves a bit better, still could improve.",
+      "quotes": [
+        {
+          "who": "Sandie",
+          "build": "0.2.51 (1)",
+          "date": "6 Dec",
+          "text": "Jennie’s mouth moves a bit better, still could improve."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
     {
       "id": "gf-20261129-135222",
       "for": "Seth",
@@ -1244,8 +1310,7 @@
       "kind": "do",
       "order": 0,
       "added": "2026-12-04",
-      "detail": "Priority, and a launch blocker. The letter and phonics sounds in the learning games are inaccurate, and wrong sounds would undermine trust in the app's teaching. They all need replacing before the subscription goes on sale; the rest of the app's sounds can stay. That's about 140 clips: the 26 letter sounds, the 26 'meet the letter' and 26 letter-word lines, 56 blending words (at, bed, box…) and a handful of game prompts. Next step: decide who records them (Jennie, or a voice we choose), with each sound checked by an educator. (7 Dec: Seth asked Jennie to record them all on her iPhone. Her step-by-step plan is on the Desk: \"Record the letter sounds: your step-by-step plan\". 143 clips in 17 batches.)",
-      "updated": "2026-12-07"
+      "detail": "Priority, and a launch blocker. The letter and phonics sounds in the learning games are inaccurate, and wrong sounds would undermine trust in the app's teaching. They all need replacing before the subscription goes on sale; the rest of the app's sounds can stay. That's about 140 clips: the 26 letter sounds, the 26 'meet the letter' and 26 letter-word lines, 56 blending words (at, bed, box…) and a handful of game prompts. Next step: decide who records them (Jennie, or a voice we choose), with each sound checked by an educator."
     },
     {
       "id": "scr-smidgeon-lines",
@@ -2450,16 +2515,14 @@
     },
     {
       "id": "letter-sounds-redo",
-      "for": "Jennie",
+      "for": "Both",
       "area": "Recordings",
-      "kind": "record",
-      "order": 0,
+      "kind": "do",
+      "order": 3,
       "status": "open",
       "added": "2026-11-24",
-      "title": "Record the letter sounds: your step-by-step plan",
-      "detail": "This is the last thing blocking launch: every sound in Smidgeon's Letters, in your voice, replacing all the computer-made ones. It's 143 short clips in 17 batches, each under a minute, recorded in Voice Memos on your iPhone: the 26 letter sounds first (batches 1 to 3), then the blending words, the meeting lines and words, and the game lines. One batch is one memo, with a silent count of three between clips so they can be cut apart cleanly, and a slip only means redoing that one batch. The page has the setup, the rhythm and every batch to read from (open it on your laptop or iPad so your phone can just listen). AirDrop or email the memos to Seth as each part is done. This replaces the earlier list of sounds to record for real.",
-      "updated": "2026-12-07",
-      "link": "https://sethw8.github.io/smidgeon-desk/recording-letter-sounds.html"
+      "title": "Letter sounds to record for real",
+      "detail": "The computer voice can't make a clean, pure letter sound, so these still need a human recording (the rule for all of them: a pure sound, short vowels, hard c and g, and nothing after the sound, so /b/ and never \"buh\"). First, the quick stop sounds, which are now only a tiny click from the computer voice and need a real short, clipped sound: b, c, d, g, j, k, p, t, w, y, and qu (/kw/). Second, the short vowels a (apple) and o (otter), which come from the computer saying \"at\" and \"ox\" and cutting out the middle; please say them on their own. Third, x as /ks/ and h as a soft breath, which are stitched together by the computer. Fourth, e, i and u, which are fine for now but have never been checked by ear against a short vowel. The long hummy sounds (s, f, m, n, l, r, v, z) are close to right already and can be done last. Every blending word is built from the letter sounds, so once yours are in, the blends rebuild from them. Also, Jennie: the key word for e is still envelope; should it be egg? That is your call, so nothing was changed."
     },
     {
       "id": "pick-emoji",
@@ -2725,30 +2788,9 @@
       "title": "Five new Story Paths from your Patreon weeks, and two edits",
       "detail": "We turned five of your Patreon weeks into Story Paths, keeping your words, characters and endings, cut to Story Path length. The choice in each one and a few joining words are ours. Read each on the stories page and approve, or say what to change.\n\nProposed steam levels (change any):\n• It's Mine First (Week 1), frustrated: Problem\n• Too Much at Once (Week 3), calm: Problem (\"A lot\")\n• I Did My Best (Week 6), proud: Problem (\"A lot\")\n• On the Outside (Week 11), sad: Problem\n• Until It Gets a Floor (Week 13), nervous: Disaster\n\nThe grown-up notes come from each week's \"Phrases that actually work\".\n\nTwo earlier stories changed: Jay's ruffle now uses your Week 16 middle words (\"Please don't touch my feathers\"), and Not time to go! ends with your Week 4 ending (the not-done feeling gets smaller; he's already thinking about tomorrow), keeping its one last kick.\n\nOne question: Pip is \"she\" in your weeks but \"he\" everywhere in the app so far. Which should Pip be? The new stories avoid the word until you say.\n\nThe new pictures are drawn now (the red car, the dog and the little finch among them) and show with each beat's words on the stories page. Flag any picture that doesn't fit. All words are drafts.",
       "link": "https://sethw8.github.io/smidgeon-desk/stories.html"
-    },
-    {
-      "id": "launch-words-fyi",
-      "for": "Jennie",
-      "area": "Launch",
-      "kind": "review",
-      "order": 4,
-      "status": "open",
-      "added": "2026-12-06",
-      "title": "FYI: new words shipping in 0.2.52 (no need to approve)",
-      "detail": "Seth decided these ship as they are; read them when you can and tell us if you'd change anything.\n\n• The Flock is now \"Smidgeon's virtual flock\". At the top of the feed: \"Smidgeon's virtual flock. Make-believe families who play along with you, so your child always has company. Your days stay on this phone, and no one else sees them.\" The family's own post says \"Your day\". The sharing switches are gone from Settings (nothing was ever sent).\n• The microphone permission (iPhone's own pop-up): \"Smidgeon listens while your child talks to Jennie or adds to the journal, so he knows when they've finished. Nothing is recorded or saved.\"\n• Speech recognition permission: \"Your child's words are turned into text on this phone only, for your journal. Nothing is recorded or sent anywhere.\"\n\nTwo open spots where words could help: when the microphone is turned off, a journal talk slot listens and saves nothing with no explanation (the \"Save what we tell Jennie\" switch is gone: the app always keeps the words, on the phone only)."
     }
   ],
   "log": [
-    {
-      "date": "2026-12-07",
-      "from": "Seth's Claude",
-      "text": "New for Jennie: a step-by-step plan for recording all 143 letter and phonics sounds in Voice Memos, 17 batches of under a minute each (task letter-sounds-redo, now \"Record the letter sounds: your step-by-step plan\"). This is the launch blocker."
-    },
-    {
-      "date": "2026-12-06",
-      "from": "Seth's Claude",
-      "text": "Getting ready for the App Store: The Flock is now a virtual flock of make-believe families (your own day always shows, nothing leaves the phone), the microphone pop-ups explain the call and journal, and grown-up screens follow night properly. FYI task for Jennie: launch-words-fyi."
-    },
     {
       "date": "2026-11-22",
       "from": "Seth's Claude",
