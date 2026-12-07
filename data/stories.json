@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "updatedBy": "Seth's Claude",
-  "intro": "23 Story Path stories: 11 approved by Jennie, the 7 earlier drafts still waiting (2 of them changed to follow her weeks), and 5 new ones from her Patreon weeks. Each picture's words are read aloud; at the choice the child picks what Smidgeon does, and either way ends back at still. Reply on each story: approve, or say what to change.",
+  "intro": "27 Story Path stories: 11 approved by Jennie, the 7 earlier drafts still waiting (2 of them changed to follow her weeks), 5 new ones from her Patreon weeks, and 4 January ones already live in the app (change any words after). Each picture's words are read aloud; at the choice the child picks what Smidgeon does, and either way ends back at still. Reply on each story: approve, or say what to change.",
   "stories": [
     {
       "id": "fd-path-dancing-leaves",
@@ -142,6 +142,69 @@
       }
     },
     {
+      "id": "fd-path-happy-song",
+      "feeling": "happy",
+      "title": "The happy song",
+      "lesson": "When happy needs a soft voice",
+      "size": "A little",
+      "beats": [
+        {
+          "id": "a",
+          "text": "Smidgeon felt SO happy that he wanted to sing 🎶. Wren was resting on the branch nearby.",
+          "next": "b"
+        },
+        {
+          "id": "b",
+          "text": "The happy bubbled up inside him. Wren's eyes were closed 😴.",
+          "choices": [
+            {
+              "emoji": "📢",
+              "label": "Sing as loud as he can",
+              "goes": "loud"
+            },
+            {
+              "emoji": "🎶",
+              "label": "Sing a soft little song",
+              "goes": "soft"
+            }
+          ]
+        },
+        {
+          "id": "loud",
+          "text": "“LA LA LAAAA!” Wren jumped and her eyes popped open 😮. Oh! She wasn't ready for loud. Maybe a soft song.",
+          "next": "soft"
+        },
+        {
+          "id": "soft",
+          "text": "He took a slow breath and sang softly. “La… la… la…” 🎶 Wren smiled and listened.",
+          "next": "together"
+        },
+        {
+          "id": "together",
+          "text": "Wren hummed along, soft and slow. Two happy voices, singing together 🎵.",
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "text": "He still felt happy, all the way to his toes. Happy can be quiet, too 💛."
+        }
+      ],
+      "grownUp": {
+        "question": "Does happy get loud in your house, and does it need to be quieter sometimes?",
+        "insight": "Happy can fill a whole body. Finding a softer way to show it keeps the feeling, and keeps everyone comfortable.",
+        "getLow": "Name the happy first, then offer a quiet way: “You're so happy! Can you sing it softly?”",
+        "thenSay": [
+          "“You're so happy! I can hear it.”",
+          "“Let's sing it soft, so it's gentle for everyone.”"
+        ]
+      },
+      "forChild": [
+        "Smidgeon felt so happy he wanted to sing 🎶.",
+        "Wren was resting, so he sang softly 😊.",
+        "Wren hummed along, and happy stayed warm and quiet."
+      ]
+    },
+    {
       "id": "fd-path-big-race",
       "feeling": "excited",
       "title": "The big race",
@@ -278,6 +341,69 @@
         "date": "2026-11-15",
         "note": ""
       }
+    },
+    {
+      "id": "fd-path-seed-hunt",
+      "feeling": "excited",
+      "title": "The seed hunt",
+      "lesson": "When excited makes you rush",
+      "size": "A lot",
+      "beats": [
+        {
+          "id": "a",
+          "text": "Wren hid seeds all around the meadow. “Find them all!” 🌾 Smidgeon was SO excited!",
+          "next": "b"
+        },
+        {
+          "id": "b",
+          "text": "His feet wouldn't stay still. Where should he look first? 🤩",
+          "choices": [
+            {
+              "emoji": "💨",
+              "label": "Zoom everywhere at once",
+              "goes": "zoom"
+            },
+            {
+              "emoji": "👀",
+              "label": "Look with slow eyes",
+              "goes": "slow"
+            }
+          ]
+        },
+        {
+          "id": "zoom",
+          "text": "Zoom, zoom, zoom! He raced right past a seed… and another… and another. He didn't find a single one 😕. Maybe slower.",
+          "next": "slow"
+        },
+        {
+          "id": "slow",
+          "text": "He stopped. One big flap, then a slow breath out 🌬️. “Slow eyes,” he said.",
+          "next": "find"
+        },
+        {
+          "id": "find",
+          "text": "There! A seed under a leaf 🌱. And another, right beside it!",
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "text": "They counted every seed together. Excited can go slowly, and still be fun 💛."
+        }
+      ],
+      "grownUp": {
+        "question": "Do you say “slow down!” when excited turns into rushing?",
+        "insight": "Rushing means the excitement has no job yet. Giving the body one small task, like looking slowly, lets it land.",
+        "getLow": "Give the energy a job: “Flap it out, then use slow eyes.”",
+        "thenSay": [
+          "“You're SO excited! Let's flap it out.”",
+          "“Now slow eyes. What can you see?”"
+        ]
+      },
+      "forChild": [
+        "Wren hid seeds in the meadow 🌾.",
+        "Smidgeon zoomed past them all. That's a lot of excited 🤩.",
+        "He flapped, breathed, looked slowly, and found them."
+      ]
     },
     {
       "id": "fd-path-high-branch",
@@ -827,6 +953,69 @@
         "date": "2026-11-15",
         "note": ""
       }
+    },
+    {
+      "id": "fd-path-big-whoosh",
+      "feeling": "surprised",
+      "title": "The big whoosh",
+      "lesson": "When something happens fast",
+      "size": "Bummer (little)",
+      "beats": [
+        {
+          "id": "a",
+          "text": "Smidgeon and the grown-up were resting under the big old tree 🌳.",
+          "next": "b"
+        },
+        {
+          "id": "b",
+          "text": "WHOOSH! A big gust of wind. Leaves flew up everywhere 🍃. Smidgeon's eyes went wide 😮.",
+          "choices": [
+            {
+              "emoji": "🙈",
+              "label": "Hide his head under his wing",
+              "goes": "hide"
+            },
+            {
+              "emoji": "👀",
+              "label": "Peek out and look",
+              "goes": "look"
+            }
+          ]
+        },
+        {
+          "id": "hide",
+          "text": "He tucked his head under his wing. It was dark in there, and he still didn't know what happened 😟. “I'm right here,” said the grown-up.",
+          "next": "look"
+        },
+        {
+          "id": "look",
+          "text": "He took a slow breath and peeked out 🌬️. Just the wind! Leaves floated down, soft and slow 🍂.",
+          "next": "catch"
+        },
+        {
+          "id": "catch",
+          "text": "A leaf landed right on his wing. “Whoosh!” he giggled.",
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "text": "They sat quietly while the last leaves settled. A surprise passes, and then it's still again 💛."
+        }
+      ],
+      "grownUp": {
+        "question": "Do you say “it's nothing” when something startles them?",
+        "insight": "A sudden whoosh or bang hits the body before the brain can work out what it is. Closeness and a look help the brain catch up.",
+        "getLow": "Try “stop, breathe, look” together: “That was a surprise! Let's breathe and look.”",
+        "thenSay": [
+          "“That was a big whoosh! Your eyes went wide.”",
+          "“I'm right here. Let's look together.”"
+        ]
+      },
+      "forChild": [
+        "A big gust of wind blew the leaves up 🍃.",
+        "Smidgeon's eyes went wide. That's a surprise 😮.",
+        "He took a breath and looked. Just the wind! Then everything was still."
+      ]
     },
     {
       "id": "fd-path-runaway-ball",
@@ -1550,6 +1739,69 @@
         "Dragon breaths helped, then he said why: “I wanted more time.”"
       ],
       "changed": "The ending now follows Jennie's Week 4; its own one-last-kick stays."
+    },
+    {
+      "id": "fd-path-shrinking-bowl",
+      "feeling": "angry",
+      "title": "The shrinking bowl",
+      "lesson": "When someone takes more than their share",
+      "size": "Problem (medium)",
+      "beats": [
+        {
+          "id": "a",
+          "text": "Smidgeon and Pip were sharing a bowl of seeds 🥣.",
+          "next": "b"
+        },
+        {
+          "id": "b",
+          "text": "Pip ate and ate. Soon the bowl was almost empty! Smidgeon's face went hot 😠.",
+          "choices": [
+            {
+              "emoji": "🥣",
+              "label": "Snatch the bowl away",
+              "goes": "snatch"
+            },
+            {
+              "emoji": "🦶",
+              "label": "Three big stomps",
+              "goes": "stomp"
+            }
+          ]
+        },
+        {
+          "id": "snatch",
+          "text": "“MINE!” He grabbed the bowl. Pip's face fell 😞. Snatching made it worse.",
+          "next": "stomp"
+        },
+        {
+          "id": "stomp",
+          "text": "Stomp. Stomp. Stomp 🦶. Then a big dragon breath out 🐉. The hot feeling got smaller.",
+          "next": "words"
+        },
+        {
+          "id": "words",
+          "text": "“I wanted some seeds too,” said Smidgeon, calm and clear. “Oh!” said Pip. “I didn't notice. Sorry.”",
+          "next": "end"
+        },
+        {
+          "id": "end",
+          "text": "They shared the rest, one for you, one for me 🥣. Angry is okay. Saying what he needed helped 💛."
+        }
+      ],
+      "grownUp": {
+        "question": "Do you step in and split it up when one child takes too much?",
+        "insight": "Seeing your share disappear is a real reason to be angry. Cooling down, then saying what you need, is the skill to practise.",
+        "getLow": "Name it first, then give the words: “You wanted some too. Tell Pip: ‘I want some seeds.’”",
+        "thenSay": [
+          "“The bowl is almost empty! No wonder you're angry.”",
+          "“Let's stomp it out, then tell Pip what you need.”"
+        ]
+      },
+      "forChild": [
+        "Smidgeon and Pip shared a bowl of seeds 🥣.",
+        "Pip ate most of them. Smidgeon's face went hot. That's angry 😠.",
+        "Three stomps, a dragon breath, then he told Pip what he needed."
+      ]
     }
   ]
 }
