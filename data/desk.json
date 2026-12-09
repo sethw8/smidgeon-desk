@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "updatedBy": "Seth's Claude",
   "app": {
     "version": "0.2.52 with the team; going to Apple for outside testers",
@@ -48,6 +48,17 @@
     }
   ],
   "tasks": [
+    {
+      "id": "gf-20261205-231017",
+      "for": "Seth",
+      "area": "General feedback",
+      "kind": "review",
+      "order": 90,
+      "status": "open",
+      "added": "2026-12-05",
+      "title": "Jennie's feedback, 5 Dec: Smidgeon’s voice should read his part in the stories example for happ…",
+      "detail": "Smidgeon’s voice should read his part in the stories example for happy feeling ‘I waited at home all day and now you’re here’ should sound like smidgeon\n\nSent from the Desk's feedback box, 5 Dec, 11:10 PM."
+    },
     {
       "id": "fb-AMQDhxmsJncdWm9cP56sfR8",
       "for": "Seth",
