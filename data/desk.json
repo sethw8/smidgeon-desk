@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "updatedBy": "Seth's Claude",
   "app": {
     "version": "0.2.54 with the team; going to Apple for outside testers",
@@ -2832,6 +2832,17 @@
       "added": "2026-12-10",
       "title": "New for next month: 10 scenes and 3 Story Path stories",
       "detail": "Fresh stories for next month, so families who play every day keep meeting new ones. They're drafts: change any words you like, and your words always win. They go to phones only when Seth says so.\n\n10 new scenes (one for each feeling, two for nervous):\n• Happy: Robin says hello\n• Excited: Almost home\n• Proud: I filled the bowl\n• Calm: Counting pebbles\n• Surprised: Who is in the shelter?\n• Sad: Too tired to play\n• Nervous: The busy park · The new berry\n• Angry: No more seeds\n• Frustrated: The flippy umbrella\n\n3 new Story Path stories, on the Stories page of the Desk:\n• Calm: The slow walk\n• Proud: Finch's turn\n• Sad: Goodbye for today\n\nSeven new places so the world isn't all forest: the waterfront, a town street, a rooftop, a bus stop in the rain, a child's room, a classroom and a kitchen, painted to match. Most of these stories now happen there, so a few words changed (e.g. \"by the pond\" → \"by the water\", \"the park\" → \"the street\"). In stories, the picture now glides gently between moments in the same place. Every line is read aloud, so changes to words mean a new recording on our side."
+    },
+    {
+      "id": "old-stories-new-places",
+      "for": "Jennie",
+      "area": "Stories",
+      "kind": "review",
+      "order": 2,
+      "status": "open",
+      "added": "2026-12-11",
+      "title": "Some older stories moved to town and indoors: a few place words changed",
+      "detail": "So the world isn't all forest, 15 older stories now happen in the new places (waterfront, town street, rooftop, bus stop, a child's room, a classroom, a kitchen). In every story the picture now glides gently between moments in the same place. They reach phones with the next app build.\n\nYour 3 approved stories that moved kept every word (only the picture changed): The big race (waterfront), Cloud watching (rooftop), The dancing leaves (town street).\n\nDrafts where a place word changed (old → new):\n• I tidied up (child's room): \"The playroom floor was covered in blocks\" → \"The floor was covered in blocks\"\n• Pip's sleepover (child's room): \"Pip is sleeping at my nest!\" → \"Pip is sleeping in my room!\"; \"snuggled into the nest\" → \"snuggled into bed\"\n• After the rain (child's room): \"Rain tapped on the leaves\" → \"Rain tapped on the window\"\n• Cut in line (bus stop): \"waited in line for the fountain\" → \"waited in line for the bus\"\n• Sunny seeds (kitchen): \"By the blanket was a bowl of seeds\" → \"By the table…\"\n• The big splash (town street): \"along the park path\" → \"along the street\"\n• The loud bark (waterfront): \"along the park path\" → \"along the water\"\n• Pip went home (bus stop): \"The meadow felt big and quiet\" → \"The street felt big and quiet\"\n• Off to the park (child's room, then town): \"On the path, he wanted to run ahead\" → \"On the way…\"\n\nMoved with no word changes: The puzzle and The tall tower (classroom), The surprise berries (rooftop).\n\nChange any words you like; we'll re-record them."
     },
     {
       "id": "january-content",
