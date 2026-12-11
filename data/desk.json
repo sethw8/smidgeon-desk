@@ -2818,6 +2818,42 @@
       "detail": "Seth's plan for bringing parents to Smidgeon leans on the App Store itself: the store page, the words parents search for, asking Apple to feature the app, and a small ad test. So you don't need to make social videos or be on camera. Your part is under an hour in all. 1) Send a one-page sheet about Smidgeon (what it teaches, ages, price, a QR code to the App Store) once to the pre-K and kindergarten teachers and families you already know, and hand it out at Smidgeon sessions. Seth's side makes the sheet; you check the words. 2) On launch day, tell your Patreon community first and ask for honest ratings. 3) One question for you: which ages should the App Store page and the sheet name? The site says 3 to 5 in one place and \"toddlers through early grade school\" in another. Reply here with your pick. Seth can share the full plan with you."
     },
     {
+      "id": "paywall-words",
+      "for": "Jennie",
+      "area": "Launch",
+      "kind": "do",
+      "order": 2,
+      "status": "open",
+      "added": "2026-12-11",
+      "priority": "high",
+      "title": "Write the paywall words (the screen after the free days)",
+      "detail": "Launch blocker. After a family's 3 free days, a grown-up sees a screen inviting them to subscribe: $6.99 a month or $49.99 a year, with the yearly plan highlighted and a button to restore an earlier purchase. While the founding-family offer runs (about the first two months), the yearly plan is $29.99 for the first year. The words on that screen are yours to write: a short headline, a line or two on what the family gets, and the button labels. Apple's required lines about price, renewal and cancelling stay as they are. The Subscription row in Settings needs a few words from you too. Write them here and Seth's side will put them in the app."
+    },
+    {
+      "id": "patreon-launch-post",
+      "for": "Jennie",
+      "area": "Launch",
+      "kind": "do",
+      "order": 3,
+      "status": "open",
+      "added": "2026-12-11",
+      "priority": "high",
+      "title": "Write the Patreon launch post and the founding-family offer words",
+      "detail": "On launch day, your Patreon community hears about Smidgeon first. The post is yours to write, in your own voice. It can cover what Smidgeon is, the founding-family offer ($29.99 for the first year instead of $49.99, for about the first two months after launch) and a request for honest App Store ratings. The offer also needs a short line of its own that can appear in the app and on the store page: write that here too. The launch plan has the post ready by Dec 15. Seth will tell you the launch day once Apple approves the app."
+    },
+    {
+      "id": "read-privacy-support",
+      "for": "Jennie",
+      "area": "Launch",
+      "kind": "review",
+      "order": 4,
+      "status": "open",
+      "added": "2026-12-11",
+      "priority": "high",
+      "title": "Read the privacy policy and support page before they go up",
+      "detail": "Smidgeon's site has a privacy policy and a support page that parents and Apple will read. The privacy policy says the app collects no data and everything stays on the family's iPhone or iPad; the support page tells parents how to reach you both, at hello@smidgeonscholars.com. Please read both and say here if anything sounds wrong or not like you. Ask Seth for the pages if they aren't on the site yet."
+    },
+    {
       "id": "launch-words-fyi",
       "for": "Jennie",
       "area": "Launch",
@@ -2875,6 +2911,11 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-11",
+      "from": "Seth's Claude",
+      "text": "Three more launch cards for Jennie, high priority at Seth's ask: the paywall words (paywall-words), the Patreon launch post and founding-family offer words (patreon-launch-post), and a read of the privacy policy and support page (read-privacy-support)."
+    },
     {
       "date": "2026-12-11",
       "from": "Seth's Claude",
