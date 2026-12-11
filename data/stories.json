@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "updatedBy": "Seth's Claude",
-  "intro": "27 Story Path stories: 11 approved by Jennie, the 7 earlier drafts still waiting (2 of them changed to follow her weeks), 5 new ones from her Patreon weeks, and 4 January ones already live in the app (change any words after). Each picture's words are read aloud; at the choice the child picks what Smidgeon does, and either way ends back at still. Reply on each story: approve, or say what to change.",
+  "intro": "30 Story Path stories: 11 approved by Jennie, the 7 earlier drafts still waiting (2 of them changed to follow her weeks), 5 new ones from her Patreon weeks, and 4 January ones already live in the app, and 3 new ones for next month (change any words after). Each picture's words are read aloud; at the choice the child picks what Smidgeon does, and either way ends back at still. Reply on each story: approve, or say what to change.",
   "stories": [
     {
       "id": "fd-path-dancing-leaves",
@@ -614,6 +614,75 @@
       "source": "Jennie's Week 6"
     },
     {
+      "id": "fd-path-finchs-turn",
+      "feeling": "proud",
+      "title": "Finch's turn",
+      "lesson": "Proud of being kind",
+      "size": "A lot",
+      "beats": [
+        {
+          "id": "a",
+          "text": "Smidgeon had a ball, and he was having fun ⚽. Finch watched from the edge.",
+          "next": "b",
+          "image": "img/stories/fd-path-finchs-turn-a.jpg"
+        },
+        {
+          "id": "b",
+          "text": "Finch looked at the ball, but didn't say a word. What should Smidgeon do?",
+          "choices": [
+            {
+              "emoji": "⚽",
+              "label": "Keep playing alone",
+              "goes": "alone"
+            },
+            {
+              "emoji": "🤝",
+              "label": "Offer Finch a turn",
+              "goes": "offer"
+            }
+          ],
+          "image": "img/stories/fd-path-finchs-turn-b.jpg"
+        },
+        {
+          "id": "alone",
+          "text": "Kick, kick. It was fun… but a bit lonely. Finch looked away 😔. Smidgeon noticed.",
+          "next": "offer",
+          "image": "img/stories/fd-path-finchs-turn-alone.jpg"
+        },
+        {
+          "id": "offer",
+          "text": "“Do you want a turn?” Finch gave a tiny smile 🙂.",
+          "next": "play",
+          "image": "img/stories/fd-path-finchs-turn-offer.jpg"
+        },
+        {
+          "id": "play",
+          "text": "They rolled the ball back and forth. Finch's smile got bigger ⚽.",
+          "next": "end",
+          "image": "img/stories/fd-path-finchs-turn-play.jpg"
+        },
+        {
+          "id": "end",
+          "text": "His chest felt warm and tall. “I was kind,” he said 🌟.",
+          "image": "img/stories/fd-path-finchs-turn-end.jpg"
+        }
+      ],
+      "grownUp": {
+        "question": "Do you notice when your child includes someone?",
+        "insight": "Kindness feels good in the body. Naming it, “You were kind,” helps a child feel proud of who they are, not just what they did.",
+        "getLow": "Name the kind thing, and how it felt: “You gave Finch a turn. How does that feel?”",
+        "thenSay": [
+          "“You gave Finch a turn! That was kind.”",
+          "“Your chest feels tall. That's proud.”"
+        ]
+      },
+      "forChild": [
+        "Smidgeon had a ball, and Finch was watching ⚽.",
+        "He played alone, but it felt lonely. Then he offered a turn.",
+        "They played together, and he felt proud: “I was kind.”"
+      ]
+    },
+    {
       "id": "fd-path-cloud-watching",
       "feeling": "calm",
       "title": "Cloud watching",
@@ -820,6 +889,75 @@
         "Pip stayed close, and slowly he felt calm again 😌."
       ],
       "source": "Jennie's Week 3"
+    },
+    {
+      "id": "fd-path-slow-walk",
+      "feeling": "calm",
+      "title": "The slow walk",
+      "lesson": "Noticing what's around you",
+      "size": "A little",
+      "beats": [
+        {
+          "id": "a",
+          "text": "Smidgeon and the grown-up went for a walk on the park path 🌳.",
+          "next": "b",
+          "image": "img/stories/fd-path-slow-walk-a.jpg"
+        },
+        {
+          "id": "b",
+          "text": "The path was long, and his feet wanted to go fast!",
+          "choices": [
+            {
+              "emoji": "🏃",
+              "label": "Run ahead",
+              "goes": "run"
+            },
+            {
+              "emoji": "🚶",
+              "label": "Walk slowly",
+              "goes": "slow"
+            }
+          ],
+          "image": "img/stories/fd-path-slow-walk-b.jpg"
+        },
+        {
+          "id": "run",
+          "text": "Zoom! He ran so fast he didn't see a thing. Puff, puff 😮‍💨. He was out of breath. Maybe slower.",
+          "next": "slow",
+          "image": "img/stories/fd-path-slow-walk-run.jpg"
+        },
+        {
+          "id": "slow",
+          "text": "He walked slowly beside the grown-up. Look! A feather 🪶.",
+          "next": "more",
+          "image": "img/stories/fd-path-slow-walk-slow.jpg"
+        },
+        {
+          "id": "more",
+          "text": "A red leaf 🍂. And listen… a bird singing 🎶. Three things, noticed.",
+          "next": "end",
+          "image": "img/stories/fd-path-slow-walk-more.jpg"
+        },
+        {
+          "id": "end",
+          "text": "They sat still together, with soft eyes and slow breaths. Slow is how you notice 💛.",
+          "image": "img/stories/fd-path-slow-walk-end.jpg"
+        }
+      ],
+      "grownUp": {
+        "question": "Do walks turn into a rush to get there?",
+        "insight": "Slowing down lets a small child take in what's around them, and it gives the body time to settle.",
+        "getLow": "Ask them to find three things on the way: “What can you see, hear, and feel?”",
+        "thenSay": [
+          "“Let's walk slowly. What do you notice?”",
+          "“You found a feather! Look at that.”"
+        ]
+      },
+      "forChild": [
+        "Smidgeon went for a walk 🌳.",
+        "He ran ahead and missed everything, so he walked slowly instead 🚶.",
+        "He noticed a feather, a leaf, and a bird singing, and sat still."
+      ]
     },
     {
       "id": "fd-path-jays-squawk",
@@ -1611,6 +1749,87 @@
         "He waited for the pause and asked, “Can I play too?”"
       ],
       "source": "Jennie's Week 11"
+    },
+    {
+      "id": "fd-path-goodbye-morning",
+      "feeling": "sad",
+      "title": "Goodbye for today",
+      "lesson": "When a grown-up has to go",
+      "size": "Problem (medium)",
+      "beats": [
+        {
+          "id": "a",
+          "text": "It was morning at the nest. The grown-up had to go to work 💼.",
+          "next": "b",
+          "image": "img/stories/fd-path-goodbye-morning-a.jpg"
+        },
+        {
+          "id": "b",
+          "text": "Smidgeon didn't want them to go. His wings drooped 😢.",
+          "choices": [
+            {
+              "emoji": "🙈",
+              "label": "Hide, and not say goodbye",
+              "goes": "hide"
+            },
+            {
+              "emoji": "🤗",
+              "label": "Do a special goodbye",
+              "goes": "goodbye"
+            }
+          ],
+          "image": "img/stories/fd-path-goodbye-morning-b.jpg"
+        },
+        {
+          "id": "hide",
+          "text": "He hid under his wing. Hiding didn't make the sad go away 😔. The grown-up knelt down. “I'm still here. Shall we do a special goodbye?”",
+          "next": "goodbye",
+          "image": "img/stories/fd-path-goodbye-morning-hide.jpg"
+        },
+        {
+          "id": "goodbye",
+          "text": "A big hug, a wave, and “See you tonight!” 👋 Then the grown-up went.",
+          "next": "sad",
+          "image": "img/stories/fd-path-goodbye-morning-goodbye.jpg"
+        },
+        {
+          "id": "sad",
+          "text": "He felt sad. That's okay. Missing someone is a love feeling 💛.",
+          "next": "breathe",
+          "image": "img/stories/fd-path-goodbye-morning-sad.jpg"
+        },
+        {
+          "id": "breathe",
+          "text": "He took a slow breath in… and out. Then Pip came to play.",
+          "next": "pip",
+          "image": "img/stories/fd-path-goodbye-morning-breathe.jpg"
+        },
+        {
+          "id": "pip",
+          "text": "They played quietly together. The sad got softer 🐦.",
+          "next": "end",
+          "image": "img/stories/fd-path-goodbye-morning-pip.jpg"
+        },
+        {
+          "id": "end",
+          "text": "That evening, the grown-up came home. Smidgeon sat close, calm and happy 🌙.",
+          "image": "img/stories/fd-path-goodbye-morning-end.jpg"
+        }
+      ],
+      "grownUp": {
+        "question": "Do goodbyes at the door end in tears?",
+        "insight": "A special, predictable goodbye gives a small child something to hold on to. Sneaking away or hiding, even gently, can make the missing harder.",
+        "getLow": "Make a short goodbye ritual: a hug, a wave, and “I'll be back tonight.”",
+        "thenSay": [
+          "“I have to go, and I'll see you tonight.”",
+          "“You're sad. That's okay. I'll be back.”"
+        ]
+      },
+      "forChild": [
+        "The grown-up had to go to work 💼.",
+        "Smidgeon felt sad. A special goodbye helped, and so did a slow breath 😢.",
+        "He played with Pip, and the grown-up came home."
+      ]
     },
     {
       "id": "fd-path-jays-ruffle",
