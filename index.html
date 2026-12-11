@@ -46,6 +46,7 @@ section { display: flex; flex-direction: column; gap: 12px; }
 .task.done .title { text-decoration: line-through; text-decoration-color: var(--done); }
 .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--soft); }
 .kind { font: 700 11.5px var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.prio { font: 700 11.5px var(--body); letter-spacing: .06em; text-transform: uppercase; color: #fff; background: #d9480f; border-radius: 999px; padding: 1px 8px; }
 .who { font: 700 11.5px var(--body); padding: 2px 8px; border-radius: 999px; background: var(--chip); color: var(--ink); }
 .title { font: 700 17px var(--body); overflow-wrap: anywhere; }
 .detail { color: var(--soft); font-size: 15px; overflow-wrap: anywhere; white-space: pre-line; }
@@ -202,9 +203,19 @@ function render() {
   box.innerHTML = "";
   const shown = mine.filter(t => t.status !== "later" && (showDone || t.status !== "done"));
   if (!shown.length) box.innerHTML = '<p class="empty">Nothing open here.</p>';
-  const areas = [...new Set(shown.map(t => t.area || "Other"))];
+  // High priority (Seth, 11 Dec 2026): open cards marked priority "high" show first, in their own group.
+  const isHigh = t => t.priority === "high" && t.status !== "done";
+  const high = shown.filter(isHigh).sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+  if (high.length) {
+    const g = document.createElement("div"); g.className = "group";
+    g.innerHTML = `<h3>High priority</h3>`;
+    high.forEach(t => g.append(card(t)));
+    box.append(g);
+  }
+  const rest = shown.filter(t => !isHigh(t));
+  const areas = [...new Set(rest.map(t => t.area || "Other"))];
   for (const area of areas) {
-    const list = shown.filter(t => (t.area || "Other") === area)
+    const list = rest.filter(t => (t.area || "Other") === area)
       .sort((a, b) => (a.status === "done") - (b.status === "done") || (a.order ?? 99) - (b.order ?? 99));
     const g = document.createElement("div"); g.className = "group";
     g.innerHTML = `<h3>${esc(area)}</h3>`;
@@ -236,7 +247,7 @@ function card(t) {
   const mark = isDone ? (t.closed ? t.closed
     : t.doneBy ? `Marked done by ${t.doneBy}${t.doneAt ? " · " + when(t.doneAt) : ""}` : (t.doneAt ? "Done " + fmt(t.doneAt) : "")) : "";
   el.innerHTML = `
-    <div class="meta"><span class="kind">${esc(KIND[t.kind] || t.kind || "")}</span>
+    <div class="meta"><span class="kind">${esc(KIND[t.kind] || t.kind || "")}</span>${t.priority === "high" && !isDone ? `<span class="prio">High priority</span>` : ""}
       ${who === "all" ? `<span class="who">${emo(t.for)} ${esc(t.for)}</span>` : ""}
       <span>added ${esc(fmt(t.added))}</span></div>
     <div class="title"></div>

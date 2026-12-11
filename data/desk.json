@@ -1322,7 +1322,8 @@
       "order": 0,
       "added": "2026-12-04",
       "detail": "Priority, and a launch blocker. The letter and phonics sounds in the learning games are inaccurate, and wrong sounds would undermine trust in the app's teaching. They all need replacing before the subscription goes on sale; the rest of the app's sounds can stay. That's about 140 clips: the 26 letter sounds, the 26 'meet the letter' and 26 letter-word lines, 56 blending words (at, bed, box…) and a handful of game prompts. Next step: decide who records them (Jennie, or a voice we choose), with each sound checked by an educator. (11 Dec: Seth asked Jennie to record them all on her iPhone. Her step-by-step plan is on the Desk: \"Record the letter sounds: your step-by-step plan\". 143 clips in 17 batches.)",
-      "updated": "2026-12-11"
+      "updated": "2026-12-11",
+      "priority": "high"
     },
     {
       "id": "scr-smidgeon-lines",
@@ -2536,7 +2537,8 @@
       "title": "Record the letter sounds: your step-by-step plan",
       "detail": "This is the last thing blocking launch: every sound in Smidgeon's Letters, in your voice, replacing all the computer-made ones. It's 143 short clips in 17 batches, each under a minute, recorded in Voice Memos on your iPhone: the 26 letter sounds first (batches 1 to 3), then the blending words, the meeting lines and words, and the game lines. One batch is one memo, with a silent count of three between clips so they can be cut apart cleanly, and a slip only means redoing that one batch. The page has the setup, the rhythm and every batch to read from (open it on your laptop or iPad so your phone can just listen). AirDrop or email the memos to Seth as each part is done. This replaces the earlier list of sounds to record for real.",
       "updated": "2026-12-11",
-      "link": "https://sethw8.github.io/smidgeon-desk/recording-letter-sounds.html"
+      "link": "https://sethw8.github.io/smidgeon-desk/recording-letter-sounds.html",
+      "priority": "high"
     },
     {
       "id": "pick-emoji",
@@ -2804,6 +2806,18 @@
       "link": "https://sethw8.github.io/smidgeon-desk/stories.html"
     },
     {
+      "id": "launch-traffic-plan",
+      "for": "Jennie",
+      "area": "Launch",
+      "kind": "do",
+      "order": 0,
+      "status": "open",
+      "added": "2026-12-11",
+      "priority": "high",
+      "title": "How parents will find Smidgeon at launch (your part is small)",
+      "detail": "Seth's plan for bringing parents to Smidgeon leans on the App Store itself: the store page, the words parents search for, asking Apple to feature the app, and a small ad test. So you don't need to make social videos or be on camera. Your part is under an hour in all. 1) Send a one-page sheet about Smidgeon (what it teaches, ages, price, a QR code to the App Store) once to the pre-K and kindergarten teachers and families you already know, and hand it out at Smidgeon sessions. Seth's side makes the sheet; you check the words. 2) On launch day, tell your Patreon community first and ask for honest ratings. 3) One question for you: which ages should the App Store page and the sheet name? The site says 3 to 5 in one place and \"toddlers through early grade school\" in another. Reply here with your pick. Seth can share the full plan with you."
+    },
+    {
       "id": "launch-words-fyi",
       "for": "Jennie",
       "area": "Launch",
@@ -2823,7 +2837,8 @@
       "status": "open",
       "added": "2026-12-07",
       "title": "Draft: the App Store page (name, subtitle, description)",
-      "detail": "Drafts for the App Store page. Change anything you like; the store page can't go up without your OK on these words. Limits are Apple's.\n\n• Name: Smidgeon Scholars\n• Subtitle (up to 30 letters), pick one or write your own:\n  A) Feelings, letters and numbers\n  B) Big growth from small moments\n• Promotional text (up to 170, can change any time): Ten minutes a day with Smidgeon the pigeon: read-aloud stories, calming games, a pretend call with Jennie, and early letters and counting. Made to play together.\n• Search keywords (hidden, up to 100): emotions, sel, preschool, toddler, kindergarten, calm, breathing, phonics, counting, journal, mindfulness, kids\n\nDescription:\n\nBig growth from small moments.\n\nSmidgeon Scholars is a few minutes a day of feelings and early learning for children ages 3 to 5, played together with a grown-up. It was shaped by Jennie, an early-childhood educator, and it's as purposeful as it is fun.\n\nYoung children feel big feelings before they have words for them. Each day, Smidgeon, a carrier pigeon who carries messages between a child's inner world and the grown-ups who love them, explores one feeling with your family: nervous, proud, angry, calm and more.\n\nA DAY WITH SMIDGEON\n• Walk a painted hillside map, one stop at a time.\n• Read-aloud stories about the day's feeling, with questions to talk over together.\n• Breathing and movement games that practise calming down.\n• A pretend phone call with Jennie, who asks your child about their feelings. They can answer out loud or by tapping.\n• Sun, Cloud and Rainbow: share something that went well, something hard, and something you're looking forward to.\n• How big is it? Bummer, Problem or Disaster, and what to do for each.\n\nEARLY LEARNING, BUILT IN\n• Smidgeon's Letters: matching letters to their sounds.\n• Rooftop Hop: counting, and counting on, with a die.\n• Remember Three: memory and following steps in order.\nChildren 5 and up can play the learning games on their own.\n\nA JOURNAL FOR CHILDREN WHO CAN'T WRITE YET\nEvery day goes into your family's journal: the feeling your child picked, the words they shared, and the ways they helped at home. Look back on how you felt across the month.\n\nSMIDGEON'S VIRTUAL FLOCK\nMake-believe families play along with you, so your child always has company.\n\nPRIVATE BY DESIGN\nNo accounts, no ads and no tracking. Your family's journal and everything you make stay on your iPhone or iPad. Speech is turned into text on the device and never recorded or sent. Purchases and outside links sit behind a grown-up check.\n\nSUBSCRIPTION\nYour first 3 days of play are free. Then subscribe to keep playing: $6.99 a month or $49.99 a year. Payment is charged to your Apple Account. The subscription renews automatically unless it's cancelled at least 24 hours before the end of the current period. Manage or cancel it any time in your Apple Account settings. Family Sharing is on.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://smidgeonscholars.com/privacy\n\nQuestions for you: is \"ages 3 to 5\" right for the store (the website says toddlers through early grade school)? Is \"an early-childhood educator\" how you'd like to be described?"
+      "detail": "Drafts for the App Store page. Change anything you like; the store page can't go up without your OK on these words. Limits are Apple's.\n\n• Name: Smidgeon Scholars\n• Subtitle (up to 30 letters), pick one or write your own:\n  A) Feelings, letters and numbers\n  B) Big growth from small moments\n• Promotional text (up to 170, can change any time): Ten minutes a day with Smidgeon the pigeon: read-aloud stories, calming games, a pretend call with Jennie, and early letters and counting. Made to play together.\n• Search keywords (hidden, up to 100): emotions, sel, preschool, toddler, kindergarten, calm, breathing, phonics, counting, journal, mindfulness, kids\n\nDescription:\n\nBig growth from small moments.\n\nSmidgeon Scholars is a few minutes a day of feelings and early learning for children ages 3 to 5, played together with a grown-up. It was shaped by Jennie, an early-childhood educator, and it's as purposeful as it is fun.\n\nYoung children feel big feelings before they have words for them. Each day, Smidgeon, a carrier pigeon who carries messages between a child's inner world and the grown-ups who love them, explores one feeling with your family: nervous, proud, angry, calm and more.\n\nA DAY WITH SMIDGEON\n• Walk a painted hillside map, one stop at a time.\n• Read-aloud stories about the day's feeling, with questions to talk over together.\n• Breathing and movement games that practise calming down.\n• A pretend phone call with Jennie, who asks your child about their feelings. They can answer out loud or by tapping.\n• Sun, Cloud and Rainbow: share something that went well, something hard, and something you're looking forward to.\n• How big is it? Bummer, Problem or Disaster, and what to do for each.\n\nEARLY LEARNING, BUILT IN\n• Smidgeon's Letters: matching letters to their sounds.\n• Rooftop Hop: counting, and counting on, with a die.\n• Remember Three: memory and following steps in order.\nChildren 5 and up can play the learning games on their own.\n\nA JOURNAL FOR CHILDREN WHO CAN'T WRITE YET\nEvery day goes into your family's journal: the feeling your child picked, the words they shared, and the ways they helped at home. Look back on how you felt across the month.\n\nSMIDGEON'S VIRTUAL FLOCK\nMake-believe families play along with you, so your child always has company.\n\nPRIVATE BY DESIGN\nNo accounts, no ads and no tracking. Your family's journal and everything you make stay on your iPhone or iPad. Speech is turned into text on the device and never recorded or sent. Purchases and outside links sit behind a grown-up check.\n\nSUBSCRIPTION\nYour first 3 days of play are free. Then subscribe to keep playing: $6.99 a month or $49.99 a year. Payment is charged to your Apple Account. The subscription renews automatically unless it's cancelled at least 24 hours before the end of the current period. Manage or cancel it any time in your Apple Account settings. Family Sharing is on.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://smidgeonscholars.com/privacy\n\nQuestions for you: is \"ages 3 to 5\" right for the store (the website says toddlers through early grade school)? Is \"an early-childhood educator\" how you'd like to be described?",
+      "priority": "high"
     },
     {
       "id": "2027-01-content",
@@ -2860,6 +2875,11 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-11",
+      "from": "Seth's Claude",
+      "text": "New for Jennie: how parents will find Smidgeon at launch, and your small part in it (task launch-traffic-plan). Marked high priority at Seth's ask: that card, the letter-sound recording plan, the letter-sound launch blocker and the App Store page words."
+    },
     {
       "date": "2026-12-11",
       "from": "Seth's Claude",
