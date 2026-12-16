@@ -50,6 +50,7 @@
   "tasks": [
     {
       "id": "voice-lines-redo",
+      "progress": "0 of 90 batches recorded",
       "for": "Jennie",
       "area": "Recordings",
       "kind": "record",
@@ -57,7 +58,7 @@
       "status": "open",
       "added": "2026-12-14",
       "title": "Record your voice lines: step-by-step plan",
-      "detail": "The same way you did the letter sounds: Voice Memos, one short batch at a time, a silent count of three between lines. This is every other line in your voice in the app (the warm grown-up narrator), 2334 lines in 427 batches of under a minute, grouped by scene and feeling. Draft words, so change any you like. Smidgeon's own lines are not in it; he keeps his own voice. Do a few whenever you have a quiet ten minutes, and tick each batch when it's done; Seth can see your ticks.",
+      "detail": "The same way you did the letter sounds: Voice Memos, one short batch at a time, a silent count of three between lines. To start, this is the 90 batches (537 lines) for the app's screens and games, each under a minute, in your voice (the warm grown-up narrator). Draft words, so change any you like. Smidgeon's own lines are not in it; he keeps his own voice. Scenes and story paths come later, once these are done. Do a few whenever you have a quiet ten minutes, and tick each batch when it's done; Seth can see your ticks. Progress: 0 of 90 batches recorded.",
       "updated": "2026-12-14",
       "link": "https://sethw8.github.io/smidgeon-desk/recording-voice-lines.html",
       "priority": "high"
