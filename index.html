@@ -64,13 +64,6 @@ label.chk input { width: 20px; height: 20px; accent-color: var(--done); }
 .btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--line); }
 .saved { font-size: 13px; color: var(--done); min-height: 1em; }
 button:focus-visible, textarea:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-.tally { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 12px 0 0; }
-@media (min-width: 620px) { .tally { grid-template-columns: repeat(4, 1fr); } }
-.tally div { background: var(--bg); border-radius: 14px; padding: 10px 12px; }
-.tally b { display: block; font: 600 30px/1.1 var(--display); color: var(--accent); }
-.tally span { font-size: 13px; color: var(--soft); }
-.tally-note { margin: 12px 0 0; font-size: 13px; color: var(--soft); }
-.tally-off { margin: 0; color: var(--soft); }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 16px; }
 .status { white-space: pre-wrap; font-size: 15.5px; overflow-wrap: anywhere; }
 .links { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
@@ -116,11 +109,6 @@ footer { color: var(--soft); font-size: 13px; }
     <div class="steam" aria-hidden="true"><span style="background:var(--teal)"></span><span style="background:var(--amber)"></span><span style="background:var(--coral)"></span></div>
     <div class="summary" id="summary"><span class="pill">Loading…</span></div>
   </header>
-
-  <section aria-labelledby="h-subs">
-    <h2 id="h-subs">Subscribers</h2>
-    <div class="card" id="tally"><p class="tally-off">Loading…</p></div>
-  </section>
 
   <section aria-labelledby="h-feedback" class="feedback">
     <h2 id="h-feedback">Anything on your mind?</h2>
@@ -363,31 +351,6 @@ fetch("data/desk.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new 
     } finally { send.disabled = false; }
   });
 })();
-</script>
-<script>
-/* Subscriber tally: anonymous counts from the Worker. If it can't be reached, say so calmly;
-   nothing else on the Desk depends on it. */
-const TALLY_URL = "https://smidgeonscholars.com/api/subscribers";
-async function loadTally() {
-  const box = document.getElementById("tally");
-  try {
-    const r = await fetch(TALLY_URL, { cache: "no-store" });
-    if (!r.ok) throw new Error(r.status);
-    const d = await r.json();
-    const n = v => (Number.isFinite(v) ? v : 0);
-    const when = d.lastUpdated ? new Date(d.lastUpdated).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : "";
-    box.innerHTML =
-      '<div class="tally">' +
-      `<div><b>${n(d.active && d.active.monthly)}</b><span>Monthly, active</span></div>` +
-      `<div><b>${n(d.active && d.active.annual)}</b><span>Annual, active</span></div>` +
-      `<div><b>${n(d.newThisWeek)}</b><span>New this week</span></div>` +
-      `<div><b>${n(d.newSinceStart)}</b><span>New since launch</span></div></div>` +
-      `<p class="tally-note">${when ? "Updated " + when + ". " : "No subscriptions counted yet. "}Counting started the day alerts were switched on, so anything earlier isn't included. Active numbers are estimates.</p>`;
-  } catch (e) {
-    box.innerHTML = '<p class="tally-off">Not connected yet.</p>';
-  }
-}
-loadTally();
 </script>
 </body>
 </html>
