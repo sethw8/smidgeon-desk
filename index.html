@@ -64,9 +64,15 @@ label.chk input { width: 20px; height: 20px; accent-color: var(--done); }
 .btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--line); }
 .saved { font-size: 13px; color: var(--done); min-height: 1em; }
 button:focus-visible, textarea:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.tally { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 12px 0 0; }
+@media (min-width: 620px) { .tally { grid-template-columns: repeat(4, 1fr); } }
+.tally div { background: var(--bg); border-radius: 14px; padding: 10px 12px; }
+.tally b { display: block; font: 600 30px/1.1 var(--display); color: var(--accent); }
+.tally span { font-size: 13px; color: var(--soft); }
+.tally-note { margin: 12px 0 0; font-size: 13px; color: var(--soft); }
+.tally-off { margin: 0; color: var(--soft); }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 16px; }
 .status { white-space: pre-wrap; font-size: 15.5px; overflow-wrap: anywhere; }
-.links { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
 .owners { display: grid; grid-template-columns: 1fr; gap: 10px; }
 @media (min-width: 620px) { .owners { grid-template-columns: 1fr 1fr; } }
 .owners p { margin: 4px 0 0; color: var(--soft); font-size: 15px; }
@@ -94,6 +100,42 @@ details.later > .group { margin-top: 10px; }
 .toggle { font: 700 14px var(--body); color: var(--soft); background: none; border: 0; cursor: pointer; padding: 4px 0; align-self: flex-start; }
 .steam { display: inline-flex; gap: 6px; margin-top: 10px; }
 .steam span { width: 14px; height: 14px; border-radius: 50%; }
+/* Link containers: every page or resource a card points to, inline in that card. */
+.lk { display: grid; grid-template-columns: 44px 1fr; gap: 2px 12px; align-items: start; margin-top: 6px; padding: 14px;
+  border-radius: 16px; border: 1.5px solid color-mix(in srgb, var(--accent) 35%, var(--surface));
+  background: color-mix(in srgb, var(--accent) 9%, var(--surface)); }
+.lk.ref { border-color: var(--line); background: color-mix(in srgb, var(--ink) 6%, var(--surface)); }
+.lk .ic { grid-row: span 3; width: 44px; height: 44px; border-radius: 14px; background: var(--surface); display: grid; place-items: center; font-size: 24px; }
+.lk .lt { font: 700 16px var(--body); display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; overflow-wrap: anywhere; }
+.lk .ld { color: var(--soft); font-size: 14.5px; margin: 0; }
+.lk .ls { font: 700 13px var(--body); color: var(--done); }
+.lk .cta { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 10px; padding: 10px 18px;
+  border-radius: 999px; background: var(--accent); color: #fff; font: 700 16px var(--body); text-decoration: none; }
+.lk.ref .cta { background: var(--ink); color: var(--bg); }
+.new { font: 700 11px var(--body); letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; background: var(--accent); color: #fff; }
+/* Resources: evergreen links, collapsed by default. Data: "resources" in data/desk.json. */
+.res { padding: 0; overflow: hidden; }
+.res-head { all: unset; box-sizing: border-box; width: 100%; min-height: 64px; display: grid; grid-template-columns: 44px 1fr 24px; gap: 12px; align-items: center;
+  padding: 10px 16px; cursor: pointer; }
+.res-head:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; border-radius: 18px; }
+.res-head .ic { width: 44px; height: 44px; border-radius: 14px; background: var(--chip); display: grid; place-items: center; font-size: 22px; }
+.res-head .rt { font: 600 20px var(--display); display: block; }
+.res-head .rs { font-size: 14px; color: var(--soft); display: block; line-height: 1.35; }
+.res-head .chev { width: 10px; height: 10px; border-right: 2.5px solid var(--soft); border-bottom: 2.5px solid var(--soft); transform: rotate(45deg); transition: transform .25s; justify-self: center; margin-top: -4px; }
+.res-head[aria-expanded="true"] .chev { transform: rotate(-135deg); margin-top: 4px; }
+.res-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .28s ease; }
+.res-body.open { grid-template-rows: 1fr; }
+.res-body > div { overflow: hidden; min-height: 0; }
+.res-body:not(.open) > div { visibility: hidden; }
+.res-in { padding: 0 16px 14px; }
+.res-in h3 { margin: 12px 0 4px; }
+.rrow { display: grid; grid-template-columns: 36px 1fr auto; gap: 10px; align-items: center; min-height: 56px; padding: 8px 0; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 400; }
+.rrow .ic { width: 36px; height: 36px; border-radius: 11px; background: var(--chip); display: grid; place-items: center; font-size: 19px; }
+.rrow .rn { font: 700 15.5px var(--body); display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; overflow-wrap: anywhere; }
+.rrow .rb { display: block; font-size: 13.5px; color: var(--soft); font-weight: 400; overflow-wrap: anywhere; }
+.rrow .rst { display: block; font: 700 12.5px var(--body); color: var(--done); }
+.rrow .open { font: 700 14px var(--body); padding: 0 16px; min-height: 44px; display: inline-flex; align-items: center; border-radius: 999px; background: var(--ink); color: var(--bg); }
+@media (prefers-reduced-motion: reduce) { .res-body, .res-head .chev { transition: none; } }
 footer { color: var(--soft); font-size: 13px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
@@ -109,6 +151,22 @@ footer { color: var(--soft); font-size: 13px; }
     <div class="steam" aria-hidden="true"><span style="background:var(--teal)"></span><span style="background:var(--amber)"></span><span style="background:var(--coral)"></span></div>
     <div class="summary" id="summary"><span class="pill">Loading…</span></div>
   </header>
+
+  <section aria-labelledby="h-subs">
+    <h2 id="h-subs">Subscribers</h2>
+    <div class="card" id="tally"><p class="tally-off">Loading…</p></div>
+  </section>
+
+  <section aria-labelledby="h-res">
+    <div class="card res">
+      <button class="res-head" id="resHead" type="button" aria-expanded="false" aria-controls="resBody">
+        <span class="ic" aria-hidden="true">🗂️</span>
+        <span><span class="rt" id="h-res">Resources</span><span class="rs">Scripts, promo images and reference pages, always here</span></span>
+        <span class="chev" aria-hidden="true"></span>
+      </button>
+      <div class="res-body" id="resBody"><div><div class="res-in" id="resList"></div></div></div>
+    </div>
+  </section>
 
   <section aria-labelledby="h-feedback" class="feedback">
     <h2 id="h-feedback">Anything on your mind?</h2>
@@ -137,7 +195,6 @@ footer { color: var(--soft); font-size: 13px; }
   <section aria-labelledby="h-app">
     <h2 id="h-app">Where the app is now</h2>
     <div class="card"><div class="status" id="status">Loading…</div></div>
-    <ul class="links" id="links"></ul>
     <button class="btn" id="copy" type="button">Copy everything for my Claude</button>
     <span class="saved" id="copied" role="status"></span>
   </section>
@@ -186,7 +243,30 @@ function withTicks(t) {
 }
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const fmt = d => { try { return new Date(d + "T12:00:00").toLocaleDateString(undefined, { month: "short", day: "numeric" }); } catch (e) { return d || ""; } };
-const safeUrl = u => /^https:\/\//.test(u || "") ? u : "";
+const safeUrl = u => /^https:\/\//.test(u || "") || /^[a-z0-9-]+(\/[a-z0-9._-]+)*\.html$/i.test(u || "") ? u : "";
+// Known Desk pages: icon, title, what she does there, button verb. Others get a generic container.
+const PAGE_INFO = {
+  "recording-voice-lines.html": { icon: "🎙️", title: "Voice-line scripts", does: "Record the lines in short batches and tick each one off.", cta: "Open the scripts",
+    status: () => { let n = 0; try { for (let i = 1; i <= 90; i++) if (localStorage.getItem("voicelines-V" + String(i).padStart(3, "0")) === "1") n++; } catch (e) {} return n + " of 90 batches recorded (counted on this phone)"; } },
+  "recording-letter-sounds.html": { icon: "🔤", title: "Letter-sound scripts", does: "Record the letter and phonics sounds, batch by batch.", cta: "Record the letter sounds" },
+  "recording-your-voice.html": { icon: "🗣️", title: "Your voice sample", does: "Record a clean sample of your voice.", cta: "Open the voice sample" },
+  "stories.html": { icon: "📖", title: "Story Path stories", does: "Read the stories and tell us what to change.", cta: "Read the stories" },
+  "app-icon.html": { icon: "🎨", title: "App icon options", does: "Look at options A to F and tell us your pick.", cta: "Pick the icon" },
+  "smidgeon-voice.html": { icon: "🐦", title: "Smidgeon's new voice", does: "Listen to the voice options.", cta: "Open the voice page" },
+  "promo/index.html": { icon: "📣", title: "Promo kit", does: "Ready-made images for Instagram, Facebook groups and email.", cta: "Open the promo kit", isNew: true },
+};
+// One container for every link in a to-do card.
+function linkBox(url, o = {}) {
+  const u = safeUrl(url); if (!u) return "";
+  const key = u.split("/smidgeon-desk/")[1] || u;
+  const p = PAGE_INFO[key] || { icon: "🔗", title: o.label || o.title || "Open it", does: o.label ? "" : "A page made for this task.", cta: "Open the page" };
+  const st = p.status ? p.status() : "";
+  const ext = /^https:\/\//.test(u) && !u.includes("/smidgeon-desk/");
+  return `<div class="lk${o.ref ? " ref" : ""}"><div class="ic" aria-hidden="true">${p.icon}</div>
+    <div class="lt">${esc(o.label && !PAGE_INFO[key] ? o.label : p.title)}${p.isNew ? ' <span class="new">New</span>' : ""}</div>
+    ${p.does ? `<p class="ld">${esc(p.does)}</p>` : ""}${st ? `<div class="ls">${esc(st)}</div>` : ""}
+    <a class="cta" href="${esc(u)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${esc(p.cta)}</a></div>`;
+}
 
 function render() {
   const all = (desk.tasks || []).map(withTicks);
@@ -244,7 +324,7 @@ function card(t) {
     <div class="detail"></div>
     ${facts}
     ${t.action && !isDone && t.status !== "later" ? `<div class="call">${t.for === "Seth" ? "Seth" : "Your call"}: <span class="f-act"></span></div>` : ""}
-    ${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">Open it</a>` : ""}
+    ${link ? linkBox(link, { title: t.title, ref: isDone }) : ""}
     ${t.answer ? `<div class="detail"><b>Answer:</b> <span class="ans"></span></div>` : ""}
     ${mark ? `<div class="donemark">✓ <span class="f-mark"></span></div>` : ""}
     ${!isDone ? `<details class="reply"><summary>Reply or mark done</summary>
@@ -264,6 +344,30 @@ function card(t) {
   if (re) re.addEventListener("click", () => reopen(t, re));
   return el;
 }
+
+// Resources: grouped evergreen links from desk.resources; icon, status and wording fall back to PAGE_INFO.
+const RES_GROUPS = ["Share", "Record", "Reference"];
+function renderResources() {
+  const items = desk.resources || [];
+  const groups = [...RES_GROUPS, ...new Set(items.map(r => r.group).filter(g => g && !RES_GROUPS.includes(g)))];
+  document.getElementById("resList").innerHTML = groups.map(g => {
+    const rows = items.filter(r => (r.group || "Reference") === g && safeUrl(r.url)).map(r => {
+      const key = r.url.split("/smidgeon-desk/")[1] || r.url, p = PAGE_INFO[key] || {};
+      const ext = /^https:\/\//.test(r.url) && !r.url.includes("/smidgeon-desk/");
+      const st = p.status ? p.status() : "";
+      return `<a class="rrow" href="${esc(r.url)}"${ext ? ' target="_blank" rel="noopener"' : ""}><span class="ic" aria-hidden="true">${r.icon || p.icon || "📄"}</span>
+        <span><span class="rn">${esc(r.title || p.title)}${r.isNew ? ' <span class="new">New</span>' : ""}</span><span class="rb">${esc(r.blurb || p.does || "")}</span>${st ? `<span class="rst">${esc(st)}</span>` : ""}</span>
+        <span class="open">Open</span></a>`;
+    }).join("");
+    return rows ? `<h3>${esc(g)}</h3>${rows}` : "";
+  }).join("");
+}
+(() => {
+  const head = document.getElementById("resHead"), body = document.getElementById("resBody");
+  const set = o => { head.setAttribute("aria-expanded", String(o)); body.classList.toggle("open", o); body.inert = !o; store.set("deskResOpen", o); };
+  head.addEventListener("click", () => set(head.getAttribute("aria-expanded") !== "true"));
+  const o = store.get("deskResOpen", false); head.setAttribute("aria-expanded", String(o)); body.classList.toggle("open", o); body.inert = !o;
+})();
 
 async function reopen(t, btn) {
   const out = btn.nextElementSibling;
@@ -296,8 +400,6 @@ async function send(e, t, f) {
 
 function renderRest() {
   document.getElementById("status").textContent = (desk.app && desk.app.summary) || "Not written yet.";
-  document.getElementById("links").innerHTML = ((desk.app && desk.app.links) || [])
-    .filter(l => safeUrl(l.url)).map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`).join("");
   const log = document.getElementById("log");
   const rows = (desk.log || []).slice().sort((a, b) => (b.date || "").localeCompare(a.date || "")).slice(0, 15);
   log.innerHTML = rows.length ? "" : '<p class="empty">Nothing logged yet.</p>';
@@ -327,7 +429,7 @@ document.getElementById("copy").addEventListener("click", async () => {
 });
 
 fetch("data/desk.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => { desk = d; document.querySelectorAll(".tabs button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.who === who))); render(); renderRest(); })
+  .then(d => { desk = d; document.querySelectorAll(".tabs button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.who === who))); render(); renderRest(); renderResources(); })
   .catch(() => { document.getElementById("tasks").innerHTML = '<p class="empty">Couldn\'t load the Desk. Try reloading.</p>'; });
 
 // General feedback (Seth, 19 Nov 2026): saved like replies, under the task
@@ -351,6 +453,31 @@ fetch("data/desk.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new 
     } finally { send.disabled = false; }
   });
 })();
+</script>
+<script>
+/* Subscriber tally: anonymous counts from the Worker. If it can't be reached, say so calmly;
+   nothing else on the Desk depends on it. */
+const TALLY_URL = "https://smidgeonscholars.com/api/subscribers";
+async function loadTally() {
+  const box = document.getElementById("tally");
+  try {
+    const r = await fetch(TALLY_URL, { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    const d = await r.json();
+    const n = v => (Number.isFinite(v) ? v : 0);
+    const when = d.lastUpdated ? new Date(d.lastUpdated).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : "";
+    box.innerHTML =
+      '<div class="tally">' +
+      `<div><b>${n(d.active && d.active.monthly)}</b><span>Monthly, active</span></div>` +
+      `<div><b>${n(d.active && d.active.annual)}</b><span>Annual, active</span></div>` +
+      `<div><b>${n(d.newThisWeek)}</b><span>New this week</span></div>` +
+      `<div><b>${n(d.newSinceStart)}</b><span>New since launch</span></div></div>` +
+      `<p class="tally-note">${when ? "Updated " + when + ". " : "No subscriptions counted yet. "}Counting started the day alerts were switched on, so anything earlier isn't included. Active numbers are estimates.</p>`;
+  } catch (e) {
+    box.innerHTML = '<p class="tally-off">Not connected yet.</p>';
+  }
+}
+loadTally();
 </script>
 </body>
 </html>
