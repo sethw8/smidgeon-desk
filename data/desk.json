@@ -3041,15 +3041,16 @@
     },
     {
       "id": "app-icon-pick",
-      "for": "Both",
+      "for": "Seth",
       "area": "App",
       "kind": "decide",
       "order": 0,
       "status": "open",
       "added": "2026-11-22",
       "title": "Pick the app icon: A to F",
-      "detail": "The six options from 16 November, each shown next to today's icon at real home-screen size on a light and a dark wallpaper. A (cheering, starburst) and C (flying with a letter) were the favourites. Reply with your letter (or \"keep today's\"). The app keeps today's icon until one is picked.",
-      "link": "https://sethw8.github.io/smidgeon-desk/app-icon.html"
+      "detail": "The six options from 16 November, each shown next to today's icon at real home-screen size on a light and a dark wallpaper. A (cheering, starburst) and C (flying with a letter) were the favourites. Reply with your letter (or \"keep today's\"). The app keeps today's icon until one is picked. (21 Dec: design is Seth's call, so this is his to pick. Jennie's opinion is welcome but not needed.)",
+      "link": "https://sethw8.github.io/smidgeon-desk/app-icon.html",
+      "updated": "2026-12-21"
     },
     {
       "id": "recap-lines",
@@ -3195,6 +3196,11 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-21",
+      "from": "Seth's Claude",
+      "text": "Moved \"Pick the app icon\" from Jennie's list to Seth's. Design calls are Seth's; Jennie's list stays on content and promotion. Her opinion on the icon is welcome but not needed."
+    },
     {
       "date": "2026-12-11",
       "from": "Seth's Claude",

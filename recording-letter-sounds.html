@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Recording the letter sounds · Smidgeon Desk</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/header.css">
 <style>
 /* Jennie's step-by-step guide to recording the 143 letter and phonics clips in Voice Memos (7 Dec 2026).
    Generated from smidgeon-scholars tools/narration/jennie_batches.json; the slicing rules are in docs/PHONICS-RECORDING.md. */
@@ -38,9 +39,9 @@ ul, ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; g
 .note { background: var(--card); border-left: 4px solid var(--accent); border-radius: 12px; padding: 12px 14px; }
 </style>
 </head>
-<body>
+<body data-page="sub" data-root="" data-crumb="Letter-sound scripts">
+<div class="dk-top" id="dk-top"></div>
 <div class="wrap">
-  <a class="back" href="./">‹ Smidgeon Desk</a>
   <h1>Recording the letter sounds</h1>
   <p class="lede">These are the last recordings standing between Smidgeon and the App Store: every sound in Smidgeon&#x27;s Letters, in your voice. It&#x27;s 143 short clips in 17 little batches, each under a minute. One batch is one voice memo, so a slip only means redoing that one minute, never the whole thing.</p>
   <h2>Before you start</h2>
@@ -276,5 +277,7 @@ document.querySelectorAll('.tick input').forEach(cb => {
   cb.addEventListener('change', () => { localStorage.setItem(k, cb.checked ? '1' : '0'); card.classList.toggle('done', cb.checked); });
 });
 </script>
+<script src="reply.js"></script>
+<script src="assets/desk.js"></script>
 </body>
 </html>
