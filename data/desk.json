@@ -1,9 +1,39 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "updatedBy": "Seth's Claude",
   "app": {
-    "version": "1.0.1 (60) with the team",
-    "summary": "Smidgeon Scholars, 12 November 2026. Test build 0.2.26 is with testers. This replaces the older \"Where the app is now\" (0.1.21). Jennie decides what children learn and every word they and their grown-ups hear; Seth's side builds it. Anything marked a draft is Seth's placeholder wording waiting for Jennie.\n\nFive tabs: Today, Journal, Flock, Help me (call Jennie), Settings.\n\nTODAY: one feeling a day, the same for every family (e.g. \"The Nervous Feeling\"). A journey map of about ten stops in a fixed order: mailbox (the feeling arrives as a group chat with Smidgeon and Jennie), pinwheel (breathing), drum (move your body), Feeling Mirror (make the face, then \"What does nervous look like to you? Practice with your grown-up.\"), Feeling Pairs, a call with Jennie (the child says how they feel; kept on the phone only), the nest, Sun/Cloud/Rainbow, and a present. Each stop ends with a celebration line. The day ends at home: Smidgeon on the windowsill at lunch, dinner, tidy-up or bedtime, with a question and a helper job. The path is once a day.\n\nJOURNAL: a calendar of days, each a postcard: Smidgeon acting out the feeling, the date as a stamp, coins for what we did, and what we said as chat bubbles. How I felt (pick a face) and What we did (coins in Me, Nest, The Flock). A deed done 1/3/5/10 times becomes copper/bronze/silver/gold. Filling in the day is a Stories-style sequence. \"Days together\" never resets: no broken streaks.\n\nFLOCK (anonymous): a feed of families' postcards with each family's emoji and a made-up kind name, never real names, and hearts. Example families fill it until real ones join. Sharing is off until a grown-up turns it on. Nothing is sent anywhere yet: the real feed (Apple's CloudKit) waits for a children's-privacy (COPPA) review and Jennie's approval of the copy.\n\nHELP ME: call Jennie any time about one feeling.\n\nSETTINGS: tips and printouts, emoji and skin tone, save what we tell Jennie, read everything aloud, flock sharing, narrator voice.\n\nPRINCIPLES: tandem (child and grown-up together); Smidgeon shows, Jennie coaches; steam shows how big a feeling is, never good or bad; never marked wrong; built for pre-readers; resolve and pause before moving on; no red except hang-up and hearts.\n\nHOW TO HELP: suggest wording, order and what children learn in these terms, so Seth's side can drop it straight in. Most words and stories change without a new app version."
+    "version": "0.2.55 with the team; going to Apple for outside testers",
+    "summary": "Smidgeon Scholars, 12 November 2026. Test build 0.2.26 is with testers. This replaces the older \"Where the app is now\" (0.1.21). Jennie decides what children learn and every word they and their grown-ups hear; Seth's side builds it. Anything marked a draft is Seth's placeholder wording waiting for Jennie.\n\nFive tabs: Today, Journal, Flock, Help me (call Jennie), Settings.\n\nTODAY: one feeling a day, the same for every family (e.g. \"The Nervous Feeling\"). A journey map of about ten stops in a fixed order: mailbox (the feeling arrives as a group chat with Smidgeon and Jennie), pinwheel (breathing), drum (move your body), Feeling Mirror (make the face, then \"What does nervous look like to you? Practice with your grown-up.\"), Feeling Pairs, a call with Jennie (the child says how they feel; kept on the phone only), the nest, Sun/Cloud/Rainbow, and a present. Each stop ends with a celebration line. The day ends at home: Smidgeon on the windowsill at lunch, dinner, tidy-up or bedtime, with a question and a helper job. The path is once a day.\n\nJOURNAL: a calendar of days, each a postcard: Smidgeon acting out the feeling, the date as a stamp, coins for what we did, and what we said as chat bubbles. How I felt (pick a face) and What we did (coins in Me, Nest, The Flock). A deed done 1/3/5/10 times becomes copper/bronze/silver/gold. Filling in the day is a Stories-style sequence. \"Days together\" never resets: no broken streaks.\n\nFLOCK (anonymous): a feed of families' postcards with each family's emoji and a made-up kind name, never real names, and hearts. Example families fill it until real ones join. Sharing is off until a grown-up turns it on. Nothing is sent anywhere yet: the real feed (Apple's CloudKit) waits for a children's-privacy (COPPA) review and Jennie's approval of the copy.\n\nHELP ME: call Jennie any time about one feeling.\n\nSETTINGS: tips and printouts, emoji and skin tone, save what we tell Jennie, read everything aloud, flock sharing, narrator voice.\n\nPRINCIPLES: tandem (child and grown-up together); Smidgeon shows, Jennie coaches; steam shows how big a feeling is, never good or bad; never marked wrong; built for pre-readers; resolve and pause before moving on; no red except hang-up and hearts.\n\nHOW TO HELP: suggest wording, order and what children learn in these terms, so Seth's side can drop it straight in. Most words and stories change without a new app version.",
+    "links": [
+      {
+        "label": "Where the app is now (1 Nov status)",
+        "url": "https://claude.ai/artifact/VYnnLG7VU7byHtUZha1CmA"
+      },
+      {
+        "label": "Smidgeon: You, Nest, Flock (household brief)",
+        "url": "https://claude.ai/artifact/NaVRSs7bThQXog3tDpMs5v"
+      },
+      {
+        "label": "The guided day",
+        "url": "https://claude.ai/artifact/1QB31VT8EKcZz76M5srMyV"
+      },
+      {
+        "label": "Design canvas",
+        "url": "https://claude.ai/artifact/HVYCQ7SYFQebzX8b2P5n6V"
+      },
+      {
+        "label": "Screen review page",
+        "url": "https://claude.ai/artifact/QofQTrnJbstFwwKAujCtPT"
+      },
+      {
+        "label": "Recording your voice",
+        "url": "https://sethw8.github.io/smidgeon-desk/recording-your-voice.html"
+      },
+      {
+        "label": "Story Spec",
+        "url": "https://claude.ai/code/artifact/f0d8819f-304c-489a-96fe-d33dc81d1420"
+      }
+    ]
   },
   "owners": [
     {
@@ -19,18 +49,92 @@
   ],
   "tasks": [
     {
-      "id": "promo-kit",
-      "for": "Jennie",
-      "area": "Promo",
+      "id": "fb-AFXNk-XCbVYR8Z0gAPm9Xtw",
+      "for": "Seth",
+      "area": "Feedback · Smidgeon's look and poses",
       "kind": "review",
-      "order": 0,
+      "order": 50,
       "status": "open",
-      "added": "2026-12-21",
-      "title": "Promo kit",
-      "detail": "Promo kit: ready-made images for Instagram, Facebook groups and email, in the app's own words. All words are drafts for you to check.",
-      "updated": "2026-12-21",
-      "link": "promo/index.html",
-      "priority": "high"
+      "added": "2026-12-24",
+      "title": "Smidgeon really needs to cross his wings and hug himself for the movement breaks",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "1.0.1 (60)",
+          "date": "24 Dec",
+          "text": "Smidgeon really needs to cross his wings and hug himself for the movement breaks"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AK-k0M6ZJNe-P6H8p2mndBo",
+      "for": "Seth",
+      "area": "Feedback · Stories",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-24",
+      "title": "Leaf umbrella shows but not an option",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "1.0.1 (60)",
+          "date": "24 Dec",
+          "text": "Leaf umbrella shows but not an option"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AA8WfgSLd2k23XFPFFywp7U",
+      "for": "Seth",
+      "area": "Feedback · Stories",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-24",
+      "title": "We cannot proceed because the correct option isn’t there",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "1.0.1 (60)",
+          "date": "24 Dec",
+          "text": "We cannot proceed because the correct option isn’t there"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ALXdSUotKOUt2d-NpD6XOvs",
+      "for": "Seth",
+      "area": "Feedback · Smidgeon's look and poses",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-24",
+      "title": "Should say /red/ a word as opposed to /reed/",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "1.0.1 (60)",
+          "date": "24 Dec",
+          "text": "Should say /red/ a word as opposed to /reed/"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
     },
     {
       "id": "fb-ANGNDHkXTlNo8I-ojI57vaM",
@@ -53,21 +157,6 @@
       "fix": "To triage.",
       "action": "Triage",
       "detail": ""
-    },
-    {
-      "id": "voice-lines-redo",
-      "progress": "0 of 90 batches recorded",
-      "for": "Jennie",
-      "area": "Recordings",
-      "kind": "record",
-      "order": 0,
-      "status": "open",
-      "added": "2026-12-14",
-      "title": "Record your voice lines: step-by-step plan",
-      "detail": "The same way you did the letter sounds: Voice Memos, one short batch at a time, a silent count of three between lines. To start, this is the 90 batches (537 lines) for the app's screens and games, each under a minute, in your voice (the warm grown-up narrator). Draft words, so change any you like. Smidgeon's own lines are not in it; he keeps his own voice. Scenes and story paths come later, once these are done. Do a few whenever you have a quiet ten minutes, and tick each batch when it's done; Seth can see your ticks. Progress: 0 of 90 batches recorded.",
-      "updated": "2026-12-14",
-      "link": "https://sethw8.github.io/smidgeon-desk/recording-voice-lines.html",
-      "priority": "high"
     },
     {
       "id": "fb-AJAkBGD8ofJ1aADr6-G-vhk",
@@ -3041,16 +3130,15 @@
     },
     {
       "id": "app-icon-pick",
-      "for": "Seth",
+      "for": "Both",
       "area": "App",
       "kind": "decide",
       "order": 0,
       "status": "open",
       "added": "2026-11-22",
       "title": "Pick the app icon: A to F",
-      "detail": "The six options from 16 November, each shown next to today's icon at real home-screen size on a light and a dark wallpaper. A (cheering, starburst) and C (flying with a letter) were the favourites. Reply with your letter (or \"keep today's\"). The app keeps today's icon until one is picked. (21 Dec: design is Seth's call, so this is his to pick. Jennie's opinion is welcome but not needed.)",
-      "link": "https://sethw8.github.io/smidgeon-desk/app-icon.html",
-      "updated": "2026-12-21"
+      "detail": "The six options from 16 November, each shown next to today's icon at real home-screen size on a light and a dark wallpaper. A (cheering, starburst) and C (flying with a letter) were the favourites. Reply with your letter (or \"keep today's\"). The app keeps today's icon until one is picked.",
+      "link": "https://sethw8.github.io/smidgeon-desk/app-icon.html"
     },
     {
       "id": "recap-lines",
@@ -3197,11 +3285,6 @@
   ],
   "log": [
     {
-      "date": "2026-12-21",
-      "from": "Seth's Claude",
-      "text": "Moved \"Pick the app icon\" from Jennie's list to Seth's. Design calls are Seth's; Jennie's list stays on content and promotion. Her opinion on the icon is welcome but not needed."
-    },
-    {
       "date": "2026-12-11",
       "from": "Seth's Claude",
       "text": "Three more launch cards for Jennie, high priority at Seth's ask: the paywall words (paywall-words), the Patreon launch post and founding-family offer words (patreon-launch-post), and a read of the privacy policy and support page (read-privacy-support)."
@@ -3320,93 +3403,6 @@
       "date": "2026-11-25",
       "from": "Seth's Claude",
       "text": "Build 0.2.48 sent to testers and to Apple for outside families: the new painted hillside map in every season, with each stop standing on the path; a progress ring on the Go button; clearer part-of-day labels; the journal opens on this month with today marked; slower, calmer breathing in Rooftop Hop; bigger emoji choices and a few tidier rows in Settings."
-    }
-  ],
-  "resources": [
-    {
-      "group": "Share",
-      "title": "Promo kit",
-      "url": "promo/index.html",
-      "blurb": "Ready-made images for Instagram, Facebook groups and email.",
-      "isNew": true
-    },
-    {
-      "group": "Record",
-      "title": "Voice-line scripts",
-      "url": "https://sethw8.github.io/smidgeon-desk/recording-voice-lines.html",
-      "blurb": "Record the lines in short batches and tick each one off."
-    },
-    {
-      "group": "Record",
-      "title": "Letter sounds",
-      "url": "https://sethw8.github.io/smidgeon-desk/recording-letter-sounds.html",
-      "blurb": "Record the letter and phonics sounds, batch by batch."
-    },
-    {
-      "group": "Record",
-      "title": "Your voice sample",
-      "url": "https://sethw8.github.io/smidgeon-desk/recording-your-voice.html",
-      "blurb": "Record a clean sample of your voice."
-    },
-    {
-      "group": "Reference",
-      "title": "Story Path stories",
-      "url": "https://sethw8.github.io/smidgeon-desk/stories.html",
-      "blurb": "Read the stories and tell us what to change."
-    },
-    {
-      "group": "Reference",
-      "title": "Smidgeon's voice",
-      "url": "https://sethw8.github.io/smidgeon-desk/smidgeon-voice.html",
-      "blurb": "The voice options for Smidgeon."
-    },
-    {
-      "group": "Reference",
-      "title": "App icon options",
-      "url": "https://sethw8.github.io/smidgeon-desk/app-icon.html",
-      "blurb": "Options A to F for the app icon."
-    },
-    {
-      "group": "Reference",
-      "title": "Where the app is now (1 Nov status)",
-      "url": "https://claude.ai/artifact/VYnnLG7VU7byHtUZha1CmA",
-      "blurb": "Reference page",
-      "icon": "📄"
-    },
-    {
-      "group": "Reference",
-      "title": "Smidgeon: You, Nest, Flock (household brief)",
-      "url": "https://claude.ai/artifact/NaVRSs7bThQXog3tDpMs5v",
-      "blurb": "Reference page",
-      "icon": "📄"
-    },
-    {
-      "group": "Reference",
-      "title": "The guided day",
-      "url": "https://claude.ai/artifact/1QB31VT8EKcZz76M5srMyV",
-      "blurb": "Reference page",
-      "icon": "📄"
-    },
-    {
-      "group": "Reference",
-      "title": "Design canvas",
-      "url": "https://claude.ai/artifact/HVYCQ7SYFQebzX8b2P5n6V",
-      "blurb": "Reference page",
-      "icon": "📄"
-    },
-    {
-      "group": "Reference",
-      "title": "Screen review page",
-      "url": "https://claude.ai/artifact/QofQTrnJbstFwwKAujCtPT",
-      "blurb": "Reference page",
-      "icon": "📄"
-    },
-    {
-      "group": "Reference",
-      "title": "Story Spec",
-      "url": "https://claude.ai/code/artifact/f0d8819f-304c-489a-96fe-d33dc81d1420",
-      "blurb": "Reference page",
-      "icon": "📄"
     }
   ]
 }

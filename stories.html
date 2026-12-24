@@ -6,7 +6,6 @@
 <meta name="robots" content="noindex, nofollow">
 <title>New stories · Smidgeon Desk</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="assets/header.css">
 <style>
 /* Smidgeon Desk: Jennie <-> Seth. Content lives in data/desk.json; this page only renders it.
    Replies go to Seth's Google Sheet through reply.js. See README.md. */
@@ -105,10 +104,10 @@ details.more ul { padding-left: 20px; }
 </style>
 <script src="reply.js"></script>
 </head>
-<body data-page="sub" data-root="" data-crumb="Story Path stories">
-<div class="dk-top" id="dk-top"></div>
+<body>
 <div class="wrap">
   <header>
+    <a class="back" href="./">← Back to the Desk</a>
     <h1 style="margin-top:10px">New stories to review</h1>
     <p class="lede" id="intro">Loading…</p>
     <div class="tabs" id="tabs" role="group" aria-label="Show stories for"></div>
@@ -183,6 +182,5 @@ fetch("data/stories.json", { cache: "no-store" }).then(r => r.json()).then(d => 
   render();
 }).catch(() => { document.getElementById("list").innerHTML = '<p class="empty">Couldn\'t load the stories.</p>'; });
 </script>
-<script src="assets/desk.js"></script>
 </body>
 </html>
