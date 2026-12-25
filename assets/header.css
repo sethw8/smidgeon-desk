@@ -1,0 +1,44 @@
+/* Smidgeon Desk shared header: wordmark, person switch, Send a note, nav, breadcrumb, note dialog.
+   Every selector starts with .dk-, so it can sit on any page (the sub-pages have their own styles). */
+.dk-top {
+  --dk-card: #FFFFFF; --dk-ink: #1E2A44; --dk-soft: #5E6678; --dk-line: #E6E3DE; --dk-bg: #F6F5F3;
+  --dk-tint: #EEEBE6; --dk-magenta: #C2337A; --dk-teal: #2E8F84; --dk-on-ink: #FFFFFF;
+  --dk-font: "Nunito", "Inter", system-ui, -apple-system, sans-serif; --dk-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+  background: var(--dk-card); color: var(--dk-ink); border-bottom: 1px solid var(--dk-line);
+  font: 400 15px/22px var(--dk-font); text-align: left; -webkit-text-size-adjust: 100%;
+}
+@media (prefers-color-scheme: dark) { .dk-top {
+  --dk-card: #1B2130; --dk-ink: #EEF0F5; --dk-soft: #A7AEBF; --dk-line: #2A3142; --dk-bg: #121620;
+  --dk-tint: #262D3F; --dk-magenta: #F06AAA; --dk-teal: #5CC9B9; --dk-on-ink: #121620; } }
+.dk-top *, .dk-top *::before, .dk-top *::after { box-sizing: border-box; }
+.dk-top button, .dk-top textarea { font-family: var(--dk-font); }
+.dk-top :focus-visible { outline: 3px solid var(--dk-ink); outline-offset: 2px; }
+.dk-bar, .dk-nav-in, .dk-crumb-in { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+.dk-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding-top: 10px; padding-bottom: 6px; }
+.dk-mark { font: 600 18px/24px var(--dk-display); color: var(--dk-ink); text-decoration: none; margin-right: auto; }
+.dk-seg { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--dk-tint); order: 3; width: 100%; }
+.dk-seg button { flex: 1; min-height: 44px; border: 0; border-radius: 999px; background: transparent; color: var(--dk-ink); font: 700 14px var(--dk-font); cursor: pointer; padding: 0 14px; }
+.dk-seg button[aria-pressed="true"] { background: var(--dk-card); box-shadow: 0 0 0 1px var(--dk-line); }
+.dk-btn { font: 700 15px var(--dk-font); min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: var(--dk-ink); color: var(--dk-on-ink); cursor: pointer; align-self: flex-start; display: inline-flex; align-items: center; text-decoration: none; }
+.dk-btn.dk-ghost { background: transparent; color: var(--dk-ink); border: 1.5px solid var(--dk-line); }
+.dk-btn:disabled { opacity: .6; }
+@media (min-width: 560px) { .dk-seg { order: 0; width: auto; } .dk-seg button { flex: none; } }
+.dk-nav-in { display: flex; overflow-x: auto; scrollbar-width: none; gap: 4px; }
+.dk-nav-in::-webkit-scrollbar { display: none; }
+.dk-nav-in a { flex: none; min-height: 44px; display: inline-flex; align-items: center; padding: 0 12px; color: var(--dk-soft); text-decoration: none; font: 700 15px var(--dk-font); border-bottom: 3px solid transparent; white-space: nowrap; }
+.dk-nav-in a[aria-current="page"] { color: var(--dk-ink); border-bottom-color: var(--dk-magenta); }
+/* breadcrumb under the nav, on sub-pages */
+.dk-crumb { border-top: 1px solid var(--dk-line); background: var(--dk-bg); }
+.dk-crumb-in { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; font: 700 14px var(--dk-font); color: var(--dk-soft); }
+.dk-crumb a { min-height: 44px; display: inline-flex; align-items: center; color: var(--dk-ink); text-decoration: none; font-weight: 700; }
+.dk-crumb a:hover { text-decoration: underline; }
+.dk-crumb .dk-here { color: var(--dk-soft); }
+/* note dialog */
+.dk-dlg { border: 1px solid var(--dk-line); border-radius: 14px; background: var(--dk-card); color: var(--dk-ink); width: min(440px, calc(100vw - 32px)); padding: 20px; font: 400 15px/22px var(--dk-font); }
+.dk-dlg::backdrop { background: rgba(0,0,0,.4); }
+.dk-dlg form { display: flex; flex-direction: column; gap: 10px; margin: 0; }
+.dk-dlg h2 { font: 600 20px/26px var(--dk-display); margin: 0; text-transform: none; letter-spacing: 0; color: var(--dk-ink); }
+.dk-dlg textarea { width: 100%; min-height: 110px; resize: vertical; font: 400 16px/22px var(--dk-font); color: var(--dk-ink); background: var(--dk-bg); border: 1.5px solid var(--dk-line); border-radius: 12px; padding: 10px 12px; }
+.dk-dlg .dk-acts { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.dk-saved { font-size: 13px; color: var(--dk-teal); min-height: 1em; }
+.dk-saved.dk-err { color: var(--dk-ink); font-weight: 700; }

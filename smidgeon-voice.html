@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Smidgeon's New Voice · Smidgeon Desk</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/header.css">
 <style>
 /* The voice comparison, on the Desk so it opens on any phone (moved from a private page, 16 Nov 2026). */
 :root { --bg:#F3F0FC; --card:#FFFFFF; --ink:#1F3566; --soft:#55658F; --line:#DCD6F0; --accent:#E0408F; --chip:#EAE5FA;
@@ -32,9 +33,9 @@ audio { width: 100%; height: 36px; min-width: 0; }
 .lines ol { margin: 4px 0 0; padding-left: 20px; }
 </style>
 </head>
-<body>
+<body data-page="sub" data-root="" data-crumb="Smidgeon&#39;s new voice">
+<div class="dk-top" id="dk-top"></div>
 <div class="wrap">
-  <a class="back" href="./">← Back to the Desk</a>
   <h1>Smidgeon's new voice</h1>
   <p class="lede">Eight young-sounding candidates. Each says the same three lines. Today's voice is first, so you can compare.</p>
   <div class="ask"><b>Your pick:</b> on the Desk, reply on the task "Pick Smidgeon's new voice" with the letter you like, or two letters to mix. Then all of Smidgeon's lines are re-recorded in that voice.</div>
@@ -60,5 +61,7 @@ for (const [id, name, note] of voices) {
 }
 document.addEventListener("play", e => { document.querySelectorAll("audio").forEach(a => { if (a !== e.target) a.pause(); }); }, true);
 </script>
+<script src="reply.js"></script>
+<script src="assets/desk.js"></script>
 </body>
 </html>
