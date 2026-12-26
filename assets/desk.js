@@ -51,6 +51,7 @@ const PAGE_INFO = {
     status: () => { let n = 0; try { for (let i = 1; i <= 90; i++) if (localStorage.getItem("voicelines-V" + String(i).padStart(3, "0")) === "1") n++; } catch (e) {} return n + " of 90 batches recorded (counted on this phone)"; } },
   "recording-letter-sounds.html": { icon: "🔤", title: "Letter-sound scripts", does: "Record the letter and phonics sounds, batch by batch.", cta: "Record the letter sounds" },
   "recording-your-voice.html": { icon: "🗣️", title: "Your voice sample", does: "Record a clean sample of your voice.", cta: "Open the voice sample" },
+  "letters-words.html": { icon: "✉️", title: "Letters home words", does: "Read the draft words and tell us what to change.", cta: "Read the words", isNew: true },
   "stories.html": { icon: "📖", title: "Story Path stories", does: "Read the stories and tell us what to change.", cta: "Read the stories" },
   "app-icon.html": { icon: "🎨", title: "App icon options", does: "Look at options A to F and tell us your pick.", cta: "Pick the icon" },
   "smidgeon-voice.html": { icon: "🐦", title: "Smidgeon's new voice", does: "Listen to the voice options.", cta: "Open the voice page" },

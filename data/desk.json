@@ -19,6 +19,19 @@
   ],
   "tasks": [
     {
+      "id": "letters-words",
+      "for": "Jennie",
+      "area": "Grown-ups",
+      "kind": "review",
+      "order": 1,
+      "status": "open",
+      "added": "2026-12-26",
+      "updated": "2026-12-26",
+      "title": "Check the words in Smidgeon's letters home",
+      "detail": "New for grown-ups: a letter from Smidgeon each Sunday about their child's week, a first look after the third free day, and an optional reminder. All the words are drafts. The \"Try this week\" ideas need your eye most, because they are advice to parents. Reply on each part of the page, or here.",
+      "link": "https://sethw8.github.io/smidgeon-desk/letters-words.html"
+    },
+    {
       "id": "fb-AFXNk-XCbVYR8Z0gAPm9Xtw",
       "for": "Seth",
       "area": "Feedback · Smidgeon's look and poses",
@@ -3289,6 +3302,11 @@
     {
       "date": "2026-12-26",
       "from": "Seth's Claude",
+      "text": "New for Jennie: the draft words for Smidgeon's letters home, with a page to read and reply on (task letters-words)."
+    },
+    {
+      "date": "2026-12-26",
+      "from": "Seth's Claude",
       "text": "1.0.1 (61) is on TestFlight for the team. Fixes the Remember Three round where the right answer was off the edge of the screen (Jennie, 24 Dec)."
     },
     {
@@ -3423,6 +3441,13 @@
       "title": "Promo kit",
       "url": "promo/index.html",
       "blurb": "Ready-made images for Instagram, Facebook groups and email.",
+      "isNew": true
+    },
+    {
+      "group": "Reference",
+      "title": "Letters home words",
+      "url": "https://sethw8.github.io/smidgeon-desk/letters-words.html",
+      "blurb": "Draft words for the Sunday letter and first look.",
       "isNew": true
     },
     {

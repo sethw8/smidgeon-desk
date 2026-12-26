@@ -1,0 +1,335 @@
+{
+ "updated": "2026-12-26",
+ "updatedBy": "Seth's Claude",
+ "intro": "Smidgeon now writes to the grown-up: a letter each Sunday evening about their child's week, and a first look after the third free day. Only grown-ups see these words; children never hear them. Every line is a draft for you to keep, change or cut. Words in [brackets] are filled in by the app.",
+ "sections": [
+  {
+   "id": "letter",
+   "title": "The Sunday letter",
+   "where": "Opens from the Grown-ups page. The pictures use made-up days.",
+   "groups": [
+    {
+     "label": "At the top",
+     "lines": [
+      "Your week, [December 14 to 20]"
+     ]
+    },
+    {
+     "label": "Headline, when one feeling came up more than once",
+     "lines": [
+      "[Nervous] came up twice this week.",
+      "[Nervous] came up twice, and they mentioned “[school]” both times.",
+      "[Nervous] came up [three times], and they mentioned “[school]” every time.",
+      "[Nervous] came up [three times], and they mentioned “[school]” on [two] of those days."
+     ]
+    },
+    {
+     "label": "Headline, other weeks",
+     "lines": [
+      "A mix of feelings this week.",
+      "[Three] days together this week.",
+      "Two days together this week.",
+      "One day together this week."
+     ]
+    },
+    {
+     "label": "Under the week's faces",
+     "lines": [
+      "How they said they felt on [6] days."
+     ]
+    },
+    {
+     "label": "The child's own words",
+     "lines": [
+      "In their words",
+      "[Thursday], to Jennie",
+      "[Thursday], at Sun / at Cloud / at Rainbow"
+     ]
+    },
+    {
+     "label": "A good moment",
+     "lines": [
+      "A bright spot",
+      "On [Friday] they picked [proud]."
+     ]
+    },
+    {
+     "label": "One idea (the full list is further down)",
+     "lines": [
+      "Try this week"
+     ]
+    },
+    {
+     "label": "The week ahead",
+     "lines": [
+      "Coming up",
+      "[Sunday] is a [nervous] day.",
+      "A good time to talk about it.",
+      "Monday starts with [calm]."
+     ]
+    },
+    {
+     "label": "Sharing it",
+     "lines": [
+      "Share this letter",
+      "Smidgeon’s letter"
+     ]
+    }
+   ],
+   "img": "img/letters/letter.jpg"
+  },
+  {
+   "id": "first-look",
+   "title": "The first look, after the third free day",
+   "where": "Shown once, just before the plans.",
+   "groups": [
+    {
+     "label": "At the top",
+     "lines": [
+      "Your first three days",
+      "Your first days"
+     ]
+    },
+    {
+     "label": "Headline",
+     "lines": [
+      "You’re starting to hear what’s on their mind.",
+      "Your first days together."
+     ]
+    },
+    {
+     "label": "The child's own words",
+     "lines": [
+      "They told Jennie",
+      "[Friday], [a nervous day]"
+     ]
+    },
+    {
+     "label": "If a feeling came up more than once",
+     "lines": [
+      "Too soon to call it a pattern",
+      "[Nervous] came up twice in three days. After a full week, Smidgeon’s letter can show you if it keeps coming up."
+     ]
+    },
+    {
+     "label": "If not",
+     "lines": [
+      "What comes next",
+      "After a full week, Smidgeon’s letter shows you which feelings keep coming up."
+     ]
+    },
+    {
+     "label": "Buttons",
+     "lines": [
+      "See the plans",
+      "Not now"
+     ]
+    }
+   ],
+   "img": "img/letters/first-look.jpg"
+  },
+  {
+   "id": "card",
+   "title": "The Letters card, reminder and plans",
+   "where": "On the Grown-ups page, the lock screen and the subscribe screen.",
+   "groups": [
+    {
+     "label": "Before the first letter",
+     "lines": [
+      "After you play together, Smidgeon brings a letter about your week on Sunday evening."
+     ]
+    },
+    {
+     "label": "Without a subscription",
+     "lines": [
+      "Weekly letters come on Sunday evenings, with a subscription.",
+      "Smidgeon has a letter for you"
+     ]
+    },
+    {
+     "label": "The reminder switch",
+     "lines": [
+      "Tell me when a letter arrives",
+      "Sundays at [7 pm]",
+      "To get it, allow notifications for Smidgeon Scholars in your phone’s Settings."
+     ]
+    },
+    {
+     "label": "The notification on the phone",
+     "lines": [
+      "Smidgeon has a letter for you."
+     ]
+    },
+    {
+     "label": "On the subscribe screen",
+     "lines": [
+      "✉️ A weekly letter about how they’re feeling"
+     ]
+    },
+    {
+     "label": "“Our feelings”, before there is anything to show",
+     "lines": [
+      "Pick how you felt at the end of a day and it shows up here."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ideas-feelings",
+   "title": "“Try this week”, by feeling",
+   "where": "The letter shows one, matched to a feeling from that week.",
+   "groups": [
+    {
+     "label": "Happy",
+     "lines": [
+      "At dinner, each share the best minute of your day. Go first, so they hear how it’s done.",
+      "Draw one happy thing from this week together and put it where you’ll both see it.",
+      "When you catch them happy, say what you see: “Your whole face is smiling.”"
+     ]
+    },
+    {
+     "label": "Excited",
+     "lines": [
+      "Before something big, jump ten times together, then take one slow breath.",
+      "Make a paper chain for the next thing they’re looking forward to, and take off one link a day.",
+      "Ask where excited lives in their body. Tummy? Feet? Show them where yours is."
+     ]
+    },
+    {
+     "label": "Proud",
+     "lines": [
+      "Instead of “good job”, say what they did: “You kept trying until it zipped.”",
+      "Ask them to teach you something they can do now that they couldn’t do before.",
+      "Let them tell someone else in the family about it, in their own words."
+     ]
+    },
+    {
+     "label": "Calm",
+     "lines": [
+      "Notice what helped: “You look calm. Was it the book or the blanket?”",
+      "Pick one calm spot at home together. Let them choose what goes in it.",
+      "Try five slow breaths together at bedtime, one for each finger."
+     ]
+    },
+    {
+     "label": "Surprised",
+     "lines": [
+      "Tell them about a time you were surprised, and if it was a nice one or not.",
+      "Before a change of plan, give a small heads-up: “Something different is happening today.”",
+      "Play peek with a toy under a cup, and name the feeling when it appears."
+     ]
+    },
+    {
+     "label": "Sad",
+     "lines": [
+      "Sit close and say, “That’s sad. I’m here.” It’s fine to leave it there for a while.",
+      "Ask, “Do you want a hug, a story, or some quiet?” and let them choose.",
+      "Tell them about a small sad moment of your own and what helped."
+     ]
+    },
+    {
+     "label": "Nervous",
+     "lines": [
+      "Walk through what will happen, in order: first, next, then. Keep it to three steps.",
+      "Ask, “What part feels wobbly?” and listen before you help.",
+      "Practise the tricky part at home with toys, and let them play the grown-up."
+     ]
+    },
+    {
+     "label": "Frustrated",
+     "lines": [
+      "Try “This is hard, and you can take a break.” Then come back to it together.",
+      "Offer help with one small piece, and let them do the rest.",
+      "Squeeze your fists tight together, count to three, and let go."
+     ]
+    },
+    {
+     "label": "Angry",
+     "lines": [
+      "Name it first: “You’re angry.” Talk about what happened later, when it’s quieter.",
+      "Choose together, at a calm time, what’s okay to do when angry: stomp, squeeze, or roar into a pillow.",
+      "Afterwards, tell them what stays true: “I love you when you’re angry, too.”"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ideas-topics",
+   "title": "“Try this week”, by what the child talked about",
+   "where": "Used instead when the child mentions one of these words on more than one day.",
+   "groups": [
+    {
+     "label": "If they mention school, preschool, daycare, teacher, class, kindergarten",
+     "lines": [
+      "Make a goodbye that’s always the same: one hug, one wave, one “I’ll be back after snack.”",
+      "On the way home, ask, “Who did you sit next to?” It’s easier than “How was school?”"
+     ]
+    },
+    {
+     "label": "If they mention friend",
+     "lines": [
+      "Act it out with two toys. Let your child decide what the friends say to each other.",
+      "Ask, “What do you like to play together?” before asking what went wrong."
+     ]
+    },
+    {
+     "label": "If they mention brother, sister, sibling, baby",
+     "lines": [
+      "Set aside ten minutes with just the two of you, and give it a name, like “our time.”",
+      "When things get tricky, say what each child wants before you help: “You want the truck. He does, too.”"
+     ]
+    },
+    {
+     "label": "If they mention bed, bedtime, sleep, dream, dark",
+     "lines": [
+      "Do the same three things in the same order each night, and let them tell you what’s next.",
+      "Ask what would make the room feel cosy, and pick one thing together."
+     ]
+    },
+    {
+     "label": "If they mention toy, truck, doll, block, tower",
+     "lines": [
+      "Before a friend comes over, let them choose one toy to put away and not share.",
+      "When something breaks or falls, wait a moment, then ask, “Fix it, start again, or take a break?”"
+     ]
+    },
+    {
+     "label": "If they mention mommy, mom, mama, daddy, dad, papa",
+     "lines": [
+      "Draw a small heart on both your hands in the morning, to look at when you’re apart.",
+      "Say when you’ll be back in their time, not clock time: “after nap”, “before dinner”."
+     ]
+    },
+    {
+     "label": "If they mention grandma, grandpa, nana, granny, grandmother, grandfather",
+     "lines": [
+      "Send a drawing or a short voice message together this week.",
+      "Look at a photo together and ask, “What do you remember about this day?”"
+     ]
+    },
+    {
+     "label": "If they mention dog, cat, pet, puppy, kitten",
+     "lines": [
+      "Ask, “How do you think they’re feeling? How can you tell?” Animals are good practice.",
+      "Give them one small job looking after a pet, real or toy."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ideas-any",
+   "title": "“Try this week”, for any week",
+   "where": "Used when nothing else fits.",
+   "groups": [
+    {
+     "label": "Any week",
+     "lines": [
+      "At bedtime, each share one easy part and one hard part of the day.",
+      "Name one of your own feelings out loud today, and say what helped.",
+      "Look at faces in a picture book and take turns guessing how each one feels."
+     ]
+    }
+   ]
+  }
+ ]
+}
