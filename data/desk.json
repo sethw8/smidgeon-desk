@@ -19,6 +19,19 @@
   ],
   "tasks": [
     {
+      "id": "letters-words-month",
+      "for": "Jennie",
+      "area": "Grown-ups",
+      "kind": "review",
+      "order": 1,
+      "status": "open",
+      "added": "2026-12-27",
+      "updated": "2026-12-27",
+      "title": "Check the words in Smidgeon's monthly letter",
+      "detail": "New for grown-ups: on the 1st, Smidgeon's letter looks back at the whole month: how they said they felt, what changed, what they talked about, what they got right in the games, and one thing to try. All the words are drafts. The \"Learning\" lines need your eye most, because they tell parents what their child can do. It's three new parts on the same page as the Sunday letter. Reply on each part, or here.",
+      "link": "https://sethw8.github.io/smidgeon-desk/letters-words.html#month"
+    },
+    {
       "id": "gf-20261226-161324",
       "for": "Seth",
       "area": "Feedback · Later",
@@ -3433,6 +3446,11 @@
   ],
   "log": [
     {
+      "date": "2026-12-27",
+      "from": "Seth's Claude",
+      "text": "New for Jennie: the draft words for Smidgeon's monthly letter, added to the letters home page (task letters-words-month)."
+    },
+    {
       "date": "2026-12-26",
       "from": "Seth's Claude",
       "text": "1.0.1 (65) is on TestFlight for the team: everything in 64, plus a monthly letter for grown-ups (how they said they felt, what changed, what the games saw, one thing to try). Its words are drafts; nothing to do yet."
@@ -3600,7 +3618,7 @@
       "group": "Reference",
       "title": "Letters home words",
       "url": "https://sethw8.github.io/smidgeon-desk/letters-words.html",
-      "blurb": "Draft words for the Sunday letter and first look.",
+      "blurb": "Draft words for the Sunday letter, first look and monthly letter.",
       "isNew": true
     },
     {

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "updatedBy": "Seth's Claude",
- "intro": "Smidgeon now writes to the grown-up: a letter each Sunday evening about their child's week, and a first look after the third free day. Only grown-ups see these words; children never hear them. Every line is a draft for you to keep, change or cut. Words in [brackets] are filled in by the app.",
+ "intro": "Smidgeon now writes to the grown-up: a letter each Sunday evening about their child's week, a first look after the third free day, and now a monthly letter on the 1st. Only grown-ups see these words; children never hear them. Every line is a draft for you to keep, change or cut. Words in [brackets] are filled in by the app.",
  "sections": [
   {
    "id": "letter",
@@ -150,7 +150,7 @@
      "label": "The reminder switch",
      "lines": [
       "Tell me when a letter arrives",
-      "Sundays at [7 pm]",
+      "Sundays and the 1st of the month, at [7 pm]",
       "To get it, allow notifications for Smidgeon Scholars in your phone’s Settings."
      ]
     },
@@ -175,9 +175,142 @@
    ]
   },
   {
+   "id": "month",
+   "title": "New: the monthly letter",
+   "where": "Arrives on the 1st of the month and looks back at the month before. Opens from the Grown-ups page. The pictures use made-up days.",
+   "groups": [
+    {
+     "label": "At the top",
+     "lines": [
+      "[January], [23] days together",
+      "Your month"
+     ]
+    },
+    {
+     "label": "Headline, when one feeling changed the most",
+     "lines": [
+      "[Nervous] came up on [6] days. In [December] it was [1].",
+      "[Nervous] came up on [6] days. In [December] it didn’t come up.",
+      "[Angry] didn’t come up this month. In [December] it came up on [5] days."
+     ]
+    },
+    {
+     "label": "Headline, other months",
+     "lines": [
+      "They picked [7] different feelings this month.",
+      "[12] days together in [January]."
+     ]
+    },
+    {
+     "label": "Above and below the feelings",
+     "lines": [
+      "How they said they felt",
+      "How they said they felt on [21] days.",
+      "[Happy], [8] days. (read aloud for grown-ups who use VoiceOver)"
+     ]
+    },
+    {
+     "label": "What the child kept mentioning",
+     "lines": [
+      "What they talked about",
+      "They mentioned “[school]” on [4] days.",
+      "They mentioned “[school]” on [4] days. On [3] of them they picked [nervous].",
+      "They mentioned “[school]” on [4] days. Each time, they picked [nervous]."
+     ]
+    },
+    {
+     "label": "The child's own words",
+     "lines": [
+      "In their words",
+      "[January 14], to Jennie",
+      "[January 14], at Sun / at Cloud / at Rainbow"
+     ]
+    },
+    {
+     "label": "One idea",
+     "lines": [
+      "Try this month"
+     ]
+    }
+   ],
+   "img": "img/letters/month.jpg"
+  },
+  {
+   "id": "month-learning",
+   "title": "New: “Learning”, in the monthly letter",
+   "where": "What the child got right in the games. A line only shows when there is something true to say, and mistakes are never listed (“How big is it?” comes closest, with “6 of 9 times”). Please check these say what you’d want a parent to take from them.",
+   "groups": [
+    {
+     "label": "Section title",
+     "lines": [
+      "Learning"
+     ]
+    },
+    {
+     "label": "Letters",
+     "lines": [
+      "Matched [5] on the first try, on two days or more: [A, M, P, S and T].",
+      "Matched [S] on the first try, on two days or more."
+     ]
+    },
+    {
+     "label": "Counting",
+     "lines": [
+      "Counted [8] things, right on the first try."
+     ]
+    },
+    {
+     "label": "Numbers and shapes (the skills are filled in from this list)",
+     "lines": [
+      "Right on the first try, on three days or more: how many at a glance, house numbers, more and less, patterns, shapes and one more."
+     ]
+    },
+    {
+     "label": "Memory",
+     "lines": [
+      "Remembered [4] things with no mix-ups."
+     ]
+    },
+    {
+     "label": "How big is it?",
+     "lines": [
+      "Picked the same size as Jennie on the first try, [6] of [9] times."
+     ]
+    },
+    {
+     "label": "Added to a line when the number went up",
+     "lines": [
+      "In [December] it was [3]."
+     ]
+    }
+   ],
+   "img": "img/letters/month-learning.jpg"
+  },
+  {
+   "id": "month-card",
+   "title": "New: around the monthly letter",
+   "where": "The reminder on the Grown-ups page, and sharing the letter as a picture. The notification is the same as Sunday’s.",
+   "groups": [
+    {
+     "label": "The reminder time, now that there are two letters",
+     "lines": [
+      "Sundays and the 1st of the month, at [7 pm]"
+     ]
+    },
+    {
+     "label": "Sharing it",
+     "lines": [
+      "Share",
+      "Share this letter",
+      "Share without their words"
+     ]
+    }
+   ]
+  },
+  {
    "id": "ideas-feelings",
    "title": "“Try this week”, by feeling",
-   "where": "The letter shows one, matched to a feeling from that week.",
+   "where": "Each Sunday letter shows one, matched to a feeling from that week. The monthly letter picks from the same ideas, under “Try this month”, so the ones that say “this week” may need new words.",
    "groups": [
     {
      "label": "Happy",
@@ -256,7 +389,7 @@
   {
    "id": "ideas-topics",
    "title": "“Try this week”, by what the child talked about",
-   "where": "Used instead when the child mentions one of these words on more than one day.",
+   "where": "Used instead when the child mentions one of these words on more than one day (three or more days for the monthly letter).",
    "groups": [
     {
      "label": "If they mention school, preschool, daycare, teacher, class, kindergarten",
