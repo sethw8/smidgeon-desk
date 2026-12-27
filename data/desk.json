@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "updatedBy": "Seth's Claude",
   "app": {
     "version": "1.0.1 (65) with the team",
@@ -18,6 +18,138 @@
     }
   ],
   "tasks": [
+    {
+      "id": "gf-20261226-161324",
+      "for": "Seth",
+      "area": "Feedback · Later",
+      "kind": "review",
+      "order": 50,
+      "status": "later",
+      "added": "2026-12-26",
+      "title": "We should create features for parents that help drive retention like the daily note about…",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "the Desk",
+          "date": "26 Dec",
+          "text": "We should create features for parents that help drive retention like the daily note about their child and how they felt as well as weekly and monthly analysis of how they've been feeling overall and progressing with the learnings exercises and proper emotion identification. The reports going to the grown-ups should provide real insight and value that drives subscriptions and retention of the app."
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "gf-20261226-161225",
+      "for": "Seth",
+      "area": "Feedback · Journal and progress",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-26",
+      "title": "Thinking about future promotional content for socials emails etc are screenshots of the o…",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "the Desk",
+          "date": "26 Dec",
+          "text": "Thinking about future promotional content for socials emails etc are screenshots of the opening of smidgeon journals with the group hellos, chore of the day, getting coins and accomplishing tasks"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AMvip50tM2YowZeMffRiLRU",
+      "for": "Seth",
+      "area": "Feedback · Stories",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-26",
+      "title": "Period is on the wrong line",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "1.0.1 (60)",
+          "date": "26 Dec",
+          "text": "Period is on the wrong line"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AP10RkDuErE0BOzmqNogVQw",
+      "for": "Seth",
+      "area": "Feedback · Learning games",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-26",
+      "title": "Should be lah lah lah not two separate letters L A L A",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "1.0.1 (60)",
+          "date": "26 Dec",
+          "text": "Should be lah lah lah not two separate letters L A L A"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-ABMYQeRHxeMMc8X6aQkDSZ0",
+      "for": "Seth",
+      "area": "Feedback · Today's journey",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-26",
+      "title": "There is a lag here between the number he says and the number he is on",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "1.0.1 (60)",
+          "date": "26 Dec",
+          "text": "There is a lag here between the number he says and the number he is on"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
+    {
+      "id": "fb-AJ12RigIxo-aeD7b7nybFMc",
+      "for": "Seth",
+      "area": "Feedback · Stories",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-26",
+      "title": "Major glitches in here- said find four things only three flags, then the options didn’t h…",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "1.0.1 (60)",
+          "date": "26 Dec",
+          "text": "Major glitches in here- said find four things only three flags, then the options didn’t have what we saw"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
     {
       "id": "letters-words",
       "for": "Jennie",
