@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "updatedBy": "Seth's Claude",
   "app": {
     "version": "1.0.1 (65) with the team",
@@ -18,6 +18,28 @@
     }
   ],
   "tasks": [
+    {
+      "id": "fb-AKzHlpAvH9-0QCTtQyr5Qi8",
+      "for": "Seth",
+      "area": "Feedback · Reading aloud and voices",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2026-12-27",
+      "title": "Selecting an emotion of the day needs to say the selected emotion with voiceover.",
+      "quotes": [
+        {
+          "who": "Seth",
+          "build": "1.0.1 (65)",
+          "date": "27 Dec",
+          "text": "Selecting an emotion of the day needs to say the selected emotion with voiceover. “You had a <emotion> day.”"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
     {
       "id": "letters-words-month",
       "for": "Jennie",
