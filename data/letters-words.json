@@ -310,13 +310,13 @@
   {
    "id": "ideas-feelings",
    "title": "“Try this week”, by feeling",
-   "where": "Each Sunday letter shows one, matched to a feeling from that week. The monthly letter picks from the same ideas, under “Try this month”, so the ones that say “this week” may need new words.",
+   "where": "Each Sunday letter shows one, matched to a feeling from that week. The monthly letter picks from the same ideas, under “Try this month”.",
    "groups": [
     {
      "label": "Happy",
      "lines": [
       "At dinner, each share the best minute of your day. Go first, so they hear how it’s done.",
-      "Draw one happy thing from this week together and put it where you’ll both see it.",
+      "Draw a recent happy moment together and put it where you’ll both see it.",
       "When you catch them happy, say what you see: “Your whole face is smiling.”"
      ]
     },
@@ -436,7 +436,7 @@
     {
      "label": "If they mention grandma, grandpa, nana, granny, grandmother, grandfather",
      "lines": [
-      "Send a drawing or a short voice message together this week.",
+      "Send a drawing or a short voice message together.",
       "Look at a photo together and ask, “What do you remember about this day?”"
      ]
     },
