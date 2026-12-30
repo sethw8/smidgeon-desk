@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "updatedBy": "Seth's Claude",
   "app": {
     "version": "1.0.1 (67) with the team",
@@ -229,7 +229,7 @@
       "area": "Feedback · Smidgeon's look and poses",
       "kind": "review",
       "order": 50,
-      "status": "open",
+      "status": "done",
       "added": "2026-12-24",
       "title": "Smidgeon really needs to cross his wings and hug himself for the movement breaks",
       "quotes": [
@@ -240,10 +240,13 @@
           "text": "Smidgeon really needs to cross his wings and hug himself for the movement breaks"
         }
       ],
-      "relevant": "Not checked yet.",
-      "fix": "To triage.",
-      "action": "Triage",
-      "detail": ""
+      "relevant": "Yes: he had no wing hug before build 66.",
+      "fix": "In the movement break, Smidgeon now holds his wings crossed over his chest on \"HUG!\", and hugs himself once on \"Wiggles out!\".",
+      "action": "Nothing",
+      "detail": "",
+      "doneBy": "Seth",
+      "doneAt": "2026-12-30T05:50-05:00",
+      "closed": "Fixed: on TestFlight for the team since 1.0.1 (66)"
     },
     {
       "id": "fb-AK-k0M6ZJNe-P6H8p2mndBo",
