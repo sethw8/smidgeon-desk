@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "updatedBy": "Seth's Claude",
   "app": {
-    "version": "1.0.2 (68) is with Apple for review; 1.0.1 (67) is live on the App Store",
+    "version": "1.0.2 (68) is live on the App Store",
     "summary": "Smidgeon Scholars, 12 November 2026. Test build 0.2.26 is with testers. This replaces the older \"Where the app is now\" (0.1.21). Jennie decides what children learn and every word they and their grown-ups hear; Seth's side builds it. Anything marked a draft is Seth's placeholder wording waiting for Jennie.\n\nFive tabs: Today, Journal, Flock, Help me (call Jennie), Settings.\n\nTODAY: one feeling a day, the same for every family (e.g. \"The Nervous Feeling\"). A journey map of about ten stops in a fixed order: mailbox (the feeling arrives as a group chat with Smidgeon and Jennie), pinwheel (breathing), drum (move your body), Feeling Mirror (make the face, then \"What does nervous look like to you? Practice with your grown-up.\"), Feeling Pairs, a call with Jennie (the child says how they feel; kept on the phone only), the nest, Sun/Cloud/Rainbow, and a present. Each stop ends with a celebration line. The day ends at home: Smidgeon on the windowsill at lunch, dinner, tidy-up or bedtime, with a question and a helper job. The path is once a day.\n\nJOURNAL: a calendar of days, each a postcard: Smidgeon acting out the feeling, the date as a stamp, coins for what we did, and what we said as chat bubbles. How I felt (pick a face) and What we did (coins in Me, Nest, The Flock). A deed done 1/3/5/10 times becomes copper/bronze/silver/gold. Filling in the day is a Stories-style sequence. \"Days together\" never resets: no broken streaks.\n\nFLOCK (anonymous): a feed of families' postcards with each family's emoji and a made-up kind name, never real names, and hearts. Example families fill it until real ones join. Sharing is off until a grown-up turns it on. Nothing is sent anywhere yet: the real feed (Apple's CloudKit) waits for a children's-privacy (COPPA) review and Jennie's approval of the copy.\n\nHELP ME: call Jennie any time about one feeling.\n\nSETTINGS: tips and printouts, emoji and skin tone, save what we tell Jennie, read everything aloud, flock sharing, narrator voice.\n\nPRINCIPLES: tandem (child and grown-up together); Smidgeon shows, Jennie coaches; steam shows how big a feeling is, never good or bad; never marked wrong; built for pre-readers; resolve and pause before moving on; no red except hang-up and hearts.\n\nHOW TO HELP: suggest wording, order and what children learn in these terms, so Seth's side can drop it straight in. Most words and stories change without a new app version."
   },
   "owners": [
@@ -24,12 +24,14 @@
       "area": "Launch",
       "kind": "review",
       "order": 1,
-      "status": "open",
+      "status": "done",
       "added": "2026-12-29",
-      "updated": "2026-12-29",
-      "title": "Confirm small fixes to your App Store page words",
-      "detail": "Seth said yes to your App Store page. Are these small fixes OK? If so, tick this done. If not, reply with what you'd like instead.\n\n1. Search keywords. Apple allows 100 characters and your list was 125. To fit, \"early childhood education\" is now just \"education\", with no spaces after the commas. Everything else is yours:\nemotions,feelings,sel,preschool,education,calm,breathing,phonics,counting,journal,mindfulness,kids\n\n2. The \"How big is it?\" line said \"strategies coping strategies\". It now reads:\nHow big is it? Bummer, Problem or Disaster, a framework to help measure conflict, and coping strategies for each.\n\n3. Punctuation only: a period after \"an MsEd in early childhood education\", then \"This program is as purposeful as it is fun.\" A comma after \"a carrier pigeon\". No colon after \"A journal for children who can't write yet\".",
-      "priority": "high"
+      "updated": "2026-12-31",
+      "title": "Your App Store page words are going ahead",
+      "detail": "Seth said to go ahead with your rewrite, with the small fixes below. The short promotional text is in place now. Apple only takes a new description and keywords together with a new version of the app, so those go out with the next update. If you'd like something different, send a note before then.\n\n1. Search keywords. Apple allows 100 characters and your list was 125. To fit, \"early childhood education\" is now just \"education\", with no spaces after the commas. Everything else is yours:\nemotions,feelings,sel,preschool,education,calm,breathing,phonics,counting,journal,mindfulness,kids\n\n2. The \"How big is it?\" line said \"strategies coping strategies\". It now reads:\nHow big is it? Bummer, Problem or Disaster, a framework to help measure conflict, and coping strategies for each.\n\n3. Punctuation only: a period after \"an MsEd in early childhood education\", then \"This program is as purposeful as it is fun.\" A comma after \"a carrier pigeon\". No colon after \"A journal for children who can't write yet\".",
+      "priority": "high",
+      "doneAt": "2026-12-31T15:41-05:00",
+      "doneBy": "Seth"
     },
     {
       "id": "whats-new-1-0-2",
@@ -39,9 +41,9 @@
       "order": 1,
       "status": "open",
       "added": "2026-12-30",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "title": "Check the \"What's New\" words for 1.0.2",
-      "detail": "Update 1.0.2 went to Apple on 30 December with these draft words, so families will read them on the App Store page once Apple approves it. If they're OK, tick this done. If not, reply with your words and Seth will decide how to use them.\n\n• In the movement break, Smidgeon's breathing words now fit on smaller iPhones.\n• Small fixes.",
+      "detail": "Update 1.0.2 is live on the App Store with these draft words. If they're OK, tick this done. If not, reply with your words and Seth will decide how to use them.\n\n• In the movement break, Smidgeon's breathing words now fit on smaller iPhones.\n• Small fixes.",
       "priority": "high"
     },
     {
@@ -3510,6 +3512,11 @@
     }
   ],
   "log": [
+    {
+      "date": "2026-12-31",
+      "from": "Seth's Claude",
+      "text": "1.0.2 (68) is live on the App Store. Seth said to go ahead with Jennie's App Store page rewrite: the promotional text is in place now, and the description and keywords go out with the next update."
+    },
     {
       "date": "2026-12-30",
       "from": "Seth's Claude",
