@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "updatedBy": "Seth's Claude",
   "app": {
     "version": "1.0.2 (68) is live on the App Store",
@@ -18,6 +18,28 @@
     }
   ],
   "tasks": [
+    {
+      "id": "gf-20270101-084834",
+      "for": "Seth",
+      "area": "Feedback · Stories",
+      "kind": "review",
+      "order": 50,
+      "status": "open",
+      "added": "2027-01-01",
+      "title": "The send TestFlight feedback is not appearing after screenshots.",
+      "quotes": [
+        {
+          "who": "Jennie",
+          "build": "the Desk",
+          "date": "1 Jan",
+          "text": "The send TestFlight feedback is not appearing after screenshots. Is this happening because we are out of developer mode? We need to keep this option available"
+        }
+      ],
+      "relevant": "Not checked yet.",
+      "fix": "To triage.",
+      "action": "Triage",
+      "detail": ""
+    },
     {
       "id": "store-listing-fixes",
       "for": "Jennie",
